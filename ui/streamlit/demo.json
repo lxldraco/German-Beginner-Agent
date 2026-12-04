@@ -1,0 +1,16 @@
+{
+  "day": 2,
+  "activeUser": "alex",
+  "defaults": {"quantity": 20, "newRatio": 50},
+  "users": [
+    {"id": "alex", "name": "Alex", "level": "A1", "days": 8, "accuracy": [90, 72, 83], "weaknesses": "Artikel, Akkusativ, Verbkonjugation"},
+    {"id": "sam", "name": "Sam", "level": "A1", "days": 3, "accuracy": [76, 80, 68], "weaknesses": "Artikel, Plural"}
+  ],
+  "initial": {"completed": 5, "dialogProgress": 68, "grammarProgress": 100, "totalAccuracy": 80, "accuracy": [60, 60, 60], "review": [44, 18, 68]},
+  "questions": [
+    {"id": "door", "prompt": "Translate 'the door' into German (include the definite article).", "initialAnswer": "die Tuer", "answer": "die Tür", "hint": "The noun is feminine. It contains an umlaut.", "topic": "articles and nouns", "isNew": true},
+    {"id": "window", "prompt": "Translate 'the window' into German (include the definite article).", "answer": "das Fenster", "hint": "The noun is neuter.", "topic": "articles and nouns", "isNew": false},
+    {"id": "foot", "prompt": "Translate 'the foot' into German (include the definite article).", "answer": "der Fuß", "hint": "The noun is masculine. It ends in ß.", "topic": "articles and nouns", "isNew": false},
+    {"id": "books", "prompt": "Translate 'the books' into German (include the definite article).", "answer": "die Bücher", "hint": "This plural takes the article die.", "topic": "plural nouns", "isNew": true}
+  ]
+}

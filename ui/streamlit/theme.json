@@ -1,0 +1,13 @@
+{
+  "accent": "#0088FF",
+  "canvas": "#F0F0F5",
+  "surface": "#FFFFFF",
+  "field": "#F0F0F5",
+  "control": "#EDEDED",
+  "segment": "#E8E8ED",
+  "text": "#080808",
+  "muted": "#61616B",
+  "track": "#E2E2E4",
+  "success": "#187944",
+  "error": "#B42318"
+}

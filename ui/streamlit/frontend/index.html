@@ -1,0 +1,95 @@
+<div class="practice-demo ios">
+  <nav class="navigation" aria-label="Main navigation">
+    <span class="brand icon" data-icon="logo" role="img" aria-label="German Beginner Agent"></span>
+    <div class="navigation-items">
+      <button type="button" class="nav-button" data-route="practice" aria-current="page"><span class="icon" data-icon="practice" aria-hidden="true"></span>Practice</button>
+      <button type="button" class="nav-button" data-route="notebook"><span class="icon" data-icon="notebook" aria-hidden="true"></span>Notebook</button>
+      <button type="button" class="nav-button" data-route="dashboard"><span class="icon" data-icon="dashboard" aria-hidden="true"></span>Dashboard</button>
+    </div>
+    <button type="button" class="nav-button profile" data-route="profile" aria-label="Profile"><span class="icon" data-icon="profile" aria-hidden="true"></span></button>
+  </nav>
+
+  <div class="workspace">
+    <main class="learning">
+      <header class="page-heading"><h1 data-role="title">Practice</h1><span class="level" data-role="level">A1</span></header>
+      <div class="segmented segmented-strong module-tabs" role="tablist" aria-label="Practice modules">
+        <button type="button" id="practice-tab-vocabulary" class="button button-active" data-module="vocabulary" role="tab" aria-selected="true" aria-controls="practice-module-content">Vocabulary</button>
+        <button type="button" id="practice-tab-dialog" class="button" data-module="dialog" role="tab" aria-selected="false" aria-controls="practice-module-content" tabindex="-1">Dialog</button>
+        <button type="button" id="practice-tab-grammar" class="button" data-module="grammar" role="tab" aria-selected="false" aria-controls="practice-module-content" tabindex="-1">Grammar</button>
+      </div>
+
+      <div id="practice-module-content" role="tabpanel" aria-labelledby="practice-tab-vocabulary" data-role="module-content">
+        <section class="card exercise" data-role="exercise" aria-label="Vocabulary question">
+          <div class="exercise-meta"><strong data-role="module-level"></strong><span data-role="progress"></span></div>
+          <div class="prompt">
+            <h2 data-role="question"></h2>
+            <p data-role="topic"></p>
+          </div>
+          <form data-role="answer-form">
+            <div class="answer-row">
+              <input class="answer" data-role="answer" aria-label="German answer" autocomplete="off" spellcheck="false">
+              <button type="button" class="icon-button" data-action="bookmark" aria-label="Bookmark question" aria-pressed="false"><span class="icon" data-icon="bookmark" aria-hidden="true"></span></button>
+            </div>
+            <button type="button" class="hint" data-action="hint" aria-expanded="false" aria-controls="practice-hint">Hint<span class="icon" data-icon="hint-hidden" aria-hidden="true"></span></button>
+            <p class="hint-copy" id="practice-hint" hidden></p>
+            <div class="answer-actions">
+              <button type="submit" class="button button-fill primary" data-role="check">Check Answer</button>
+              <button type="button" class="button secondary" data-action="skip">Skip</button>
+            </div>
+          </form>
+          <p class="feedback" data-role="feedback" aria-live="polite"></p>
+        </section>
+
+        <section class="card day" data-role="day-panel" aria-label="Daily practice progress">
+          <div>
+            <h2>Day <span data-role="day"></span></h2>
+            <div class="completion" data-role="completion"></div>
+          </div>
+          <div class="accuracy">
+            <h3>Total Accuracy</h3>
+            <strong data-role="total-accuracy"></strong>
+            <div class="accuracy-grid" data-role="session-accuracy"></div>
+          </div>
+        </section>
+      </div>
+      <section class="card placeholder" data-role="placeholder" aria-live="polite" hidden>
+        <h2 data-role="placeholder-title"></h2>
+        <p>Unavailable in this demo.</p>
+      </section>
+    </main>
+
+    <aside class="insights" aria-label="Practice settings and insights">
+      <section class="card dev">
+        <h2>Dev Handler</h2>
+        <label class="user-select"><span>User</span><select data-role="user"></select></label>
+        <div class="settings">
+          <label class="range-control"><span>Quantity of Practice</span><output data-role="quantity-display"></output><input type="range" min="4" max="24" step="2" data-setting="quantity" aria-label="Quantity of Practice"><small>4</small><small>24</small></label>
+          <label class="range-control"><span>New Practice Ratio</span><output data-role="newRatio-display"></output><input type="range" min="0" max="100" step="5" data-setting="newRatio" aria-label="New Practice Ratio"><small>0%</small><small>100%</small></label>
+        </div>
+        <div class="settings-actions">
+          <button type="button" class="button button-fill primary" data-action="confirm">Confirm</button>
+          <button type="button" class="button secondary" data-action="reset">Reset</button>
+          <button type="button" class="button secondary next-day" data-action="next-day">Next Day</button>
+        </div>
+        <p class="settings-status" data-role="settings-status" aria-live="polite"></p>
+      </section>
+
+      <section class="card user-data">
+        <h2>User Data</h2>
+        <dl class="user-summary">
+          <div><dt>User</dt><dd data-role="user-name"></dd></div>
+          <div><dt>Level</dt><dd data-role="user-level"></dd></div>
+          <div><dt>Days</dt><dd data-role="user-days"></dd></div>
+        </dl>
+        <dl class="user-accuracy" data-role="user-accuracy"></dl>
+        <dl class="weaknesses"><dt>Weaknesses</dt><dd data-role="weaknesses"></dd></dl>
+      </section>
+
+      <section class="card plan">
+        <h2>Agent's Plan</h2>
+        <div class="plan-progress" data-role="plan"></div>
+        <ul class="legend"><li>Review</li><li>New Practice</li></ul>
+      </section>
+    </aside>
+  </div>
+</div>
