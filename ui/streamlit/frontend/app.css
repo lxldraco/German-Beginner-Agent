@@ -250,6 +250,7 @@
 @media (min-width: 800px) {
   .practice-demo {
     --desktop-column-height: 1200px;
+    --desktop-extra-space: clamp(0px, calc((var(--desktop-column-height) - 500px) * 0.035), 24px);
     grid-template-columns: 80px minmax(0, 1fr);
     --f7-card-border-radius: 22px;
     --f7-button-height: 34px;
@@ -267,12 +268,15 @@
     gap: 14px;
     padding: 12px 16px;
   }
-  .learning, .insights { height: var(--desktop-column-height); }
+  .learning, .insights {
+    height: var(--desktop-column-height);
+    overflow-y: auto;
+  }
   .learning { display: flex; flex-direction: column; }
   .learning > [role="tabpanel"]:has(.exercise:not([hidden])) {
     display: grid;
     flex: 1;
-    grid-template-rows: 510px minmax(0, 1fr);
+    grid-template-rows: clamp(268px, calc(var(--desktop-column-height) * .425), 510px) minmax(114px, 1fr);
     gap: 10px;
   }
   .page-heading { min-height: 30px; margin-bottom: 10px; }
@@ -287,24 +291,24 @@
     justify-content: center;
     min-height: 0;
     margin-bottom: 0;
-    padding-block: 28px;
+    padding-block: calc(11px + var(--desktop-extra-space) * 0.7);
   }
   .exercise-meta strong { font-size: 13px; }
   .exercise-meta span, .prompt p { font-size: 11px; }
-  .prompt { margin: 26px 0; }
+  .prompt { margin: calc(7px + var(--desktop-extra-space) * 0.8) 0; }
   .prompt h2 { font-size: 18px; }
   .prompt p { margin-top: 3px; }
   .answer { height: 36px; padding: 0 12px; border-radius: 10px; }
   .practice-demo .icon-button { width: 36px; height: 36px; }
   .practice-demo .icon-button .icon, .practice-demo .hint .icon { width: 18px; height: 18px; }
-  .practice-demo .hint { margin-top: 24px; padding: 2px 0; font-size: 12px; }
+  .practice-demo .hint { margin-top: calc(4px + var(--desktop-extra-space) * 0.83); padding: 2px 0; font-size: 12px; }
   .hint-copy, .practice-demo .feedback { font-size: 12px; }
   .practice-demo .feedback { margin-top: 5px; }
-  .answer-actions { gap: 10px; margin-top: 24px; }
+  .answer-actions { gap: 10px; margin-top: calc(7px + var(--desktop-extra-space) * 0.7); }
   .practice-demo .day { min-height: 0; gap: 14px; grid-template-columns: minmax(0, 1fr) minmax(155px, 27%); }
   .day > div { display: flex; flex-direction: column; justify-content: center; }
   .day h2 { font-size: 17px; margin-bottom: 7px; }
-  .completion { gap: 30px; }
+  .completion { gap: calc(5px + var(--desktop-extra-space)); }
   .completion .progress-row { grid-template-columns: 82px minmax(0, 1fr); gap: 8px; font-size: 10px; }
   .accuracy { padding: 8px 10px; border-radius: 14px; line-height: 1.2; }
   .accuracy h3 { font-size: 11px; margin-bottom: 2px; }
@@ -314,7 +318,7 @@
   .accuracy-grid strong { font-size: 12px; margin-top: 1px; }
   .insights {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: 440px 402px minmax(0, 1fr);
+    grid-template-rows: minmax(170px, 440fr) minmax(140px, 402fr) minmax(100px, 344fr);
     gap: 7px;
     line-height: 1.2;
   }
@@ -322,9 +326,9 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 22px;
+    gap: calc(4px + var(--desktop-extra-space) * 0.75);
     min-height: 0;
-    padding: 18px 12px;
+    padding: calc(8px + var(--desktop-extra-space) * 0.42) 12px;
   }
   .insights h2 { font-size: 14px; margin-bottom: 0; }
   .user-select { margin-bottom: 0; }
@@ -339,7 +343,7 @@
   .range-control input::-moz-range-thumb { width: 14px; height: 14px; }
   .range-control input[data-setting="newRatio"]::-webkit-slider-thumb { width: 26px; height: 16px; }
   .range-control input[data-setting="newRatio"]::-moz-range-thumb { width: 24px; height: 14px; }
-  .settings-actions { margin-top: 0; gap: 22px 4px; --f7-button-height: 25px; --f7-button-font-size: 12px; }
+  .settings-actions { margin-top: 0; gap: calc(4px + var(--desktop-extra-space) * 0.75) 4px; --f7-button-height: 25px; --f7-button-font-size: 12px; }
   .practice-demo .settings-status { margin-top: 4px; font-size: 11px; }
   .insights dt { font-size: 10px; }
   .user-summary dd { margin-top: 0; font-size: 13px; }
@@ -348,7 +352,7 @@
   .user-accuracy dd { font-size: 11px; }
   .weaknesses { margin-top: 0 !important; }
   .weaknesses dd { max-width: none; margin-top: 0; font-size: 11px; }
-  .plan-progress { gap: 16px; }
+  .plan-progress { gap: calc(2px + var(--desktop-extra-space) * 0.58); }
   .plan-progress .progress-row { grid-template-columns: 65px minmax(0, 1fr); gap: 8px; font-size: 11px; }
   .plan-progress .progressbar { height: 4px; }
   .legend { margin-top: 0 !important; font-size: 10px; }

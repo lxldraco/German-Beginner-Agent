@@ -298,6 +298,28 @@ function initialize(root, model) {
   renderSettings();
 }
 
+function setDesktopDisplayHeight(root) {
+  const displayHeight = 1200;
+  let resolution;
+
+  function update() {
+    const pixelRatio = window.devicePixelRatio || 1;
+    const query = `(resolution: ${pixelRatio}dppx)`;
+    root.style.setProperty("--desktop-column-height", `${displayHeight / pixelRatio}px`);
+    if (resolution?.media === query) return;
+    resolution?.removeEventListener("change", update);
+    resolution = window.matchMedia(query);
+    resolution.addEventListener("change", update);
+  }
+
+  window.addEventListener("resize", update);
+  update();
+  return () => {
+    window.removeEventListener("resize", update);
+    resolution?.removeEventListener("change", update);
+  };
+}
+
 export default function mount({ parentElement, data, setTriggerValue }) {
   const root = parentElement.querySelector(".practice-demo");
   if (!root || data?.schemaVersion !== 1) return;
@@ -316,4 +338,6 @@ export default function mount({ parentElement, data, setTriggerValue }) {
     initialize(root, data.practice);
     root.practiceInitialized = true;
   }
+
+  return setDesktopDisplayHeight(root);
 }
