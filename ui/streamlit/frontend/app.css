@@ -246,3 +246,91 @@
   .prompt h2 { font-size: 20px; }
   .answer-actions { gap: 8px; }
 }
+
+@media (min-width: 800px) and (max-height: 600px) {
+  .practice-demo {
+    grid-template-columns: 80px minmax(0, 1fr);
+    --f7-card-border-radius: 22px;
+    --f7-button-height: 34px;
+    --f7-button-font-size: 13px;
+    font-size: 14px;
+  }
+  .navigation { min-height: 0; padding: 16px 6px 12px; }
+  .navigation .brand { width: 26px; height: 26px; margin-bottom: 20px; }
+  .navigation-items { gap: 6px; }
+  .practice-demo .nav-button { min-height: 54px; border-radius: 15px; font-size: 11px; }
+  .nav-button .icon { width: 23px; height: 23px; }
+  .practice-demo .profile { min-height: 36px; width: 52px; }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr) clamp(252px, 20vw, 288px);
+    gap: 14px;
+    padding: 12px 16px;
+  }
+  .page-heading { min-height: 30px; margin-bottom: 10px; }
+  .page-heading h1 { font-size: 26px; }
+  .level { padding: 3px 10px; font-size: 11px; }
+  .practice-demo .module-tabs { height: 34px; margin-bottom: 12px; }
+  .practice-demo .module-tabs .button { font-size: 11px; }
+  .practice-demo .card { padding: 11px 18px; }
+  .practice-demo .exercise { min-height: 0; margin-bottom: 12px; }
+  .exercise-meta strong { font-size: 13px; }
+  .exercise-meta span, .prompt p { font-size: 11px; }
+  .prompt { margin: 7px 0 8px; }
+  .prompt h2 { font-size: 18px; }
+  .prompt p { margin-top: 3px; }
+  .answer { height: 36px; padding: 0 12px; border-radius: 10px; }
+  .practice-demo .icon-button { width: 36px; height: 36px; }
+  .practice-demo .icon-button .icon, .practice-demo .hint .icon { width: 18px; height: 18px; }
+  .practice-demo .hint { margin-top: 4px; padding: 2px 0; font-size: 12px; }
+  .hint-copy, .practice-demo .feedback { font-size: 12px; }
+  .practice-demo .feedback { margin-top: 5px; }
+  .answer-actions { gap: 10px; margin-top: 7px; }
+  .practice-demo .day { min-height: 0; gap: 14px; grid-template-columns: minmax(0, 1fr) minmax(155px, 27%); }
+  .day h2 { font-size: 17px; margin-bottom: 7px; }
+  .completion { gap: 5px; }
+  .completion .progress-row { grid-template-columns: 82px minmax(0, 1fr); gap: 8px; font-size: 10px; }
+  .accuracy { padding: 8px 10px; border-radius: 14px; line-height: 1.2; }
+  .accuracy h3 { font-size: 11px; margin-bottom: 2px; }
+  .accuracy > strong { font-size: 25px; margin-bottom: 3px; }
+  .accuracy-grid { gap: 4px; }
+  .accuracy-grid span { display: block; font-size: 10px; }
+  .accuracy-grid strong { font-size: 12px; margin-top: 1px; }
+  .insights { grid-template-columns: minmax(0, 1fr); gap: 7px; line-height: 1.2; }
+  .practice-demo .insights .card { min-height: 0; padding: 8px 12px; }
+  .insights h2 { font-size: 14px; margin-bottom: 4px; }
+  .user-select { margin-bottom: 4px; }
+  .user-select select { font-size: 13px; }
+  .user-select > span, .range-control > span, .range-control output { font-size: 11px; }
+  .settings { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .range-control { column-gap: 3px; }
+  .range-control > span { font-size: 10px; }
+  .range-control small { font-size: 10px; }
+  .range-control input { height: 18px; }
+  .range-control input::-webkit-slider-thumb { width: 16px; height: 16px; }
+  .range-control input::-moz-range-thumb { width: 14px; height: 14px; }
+  .range-control input[data-setting="newRatio"]::-webkit-slider-thumb { width: 26px; height: 16px; }
+  .range-control input[data-setting="newRatio"]::-moz-range-thumb { width: 24px; height: 14px; }
+  .settings-actions { margin-top: 5px; gap: 4px; --f7-button-height: 25px; --f7-button-font-size: 12px; }
+  .practice-demo .settings-status { margin-top: 4px; font-size: 11px; }
+  .insights dt { font-size: 10px; }
+  .user-summary dd { margin-top: 0; font-size: 13px; }
+  .user-accuracy { margin-top: 4px !important; }
+  .user-accuracy div { margin-top: 1px; }
+  .user-accuracy dd { font-size: 11px; }
+  .weaknesses { margin-top: 4px !important; }
+  .weaknesses dd { max-width: none; margin-top: 0; font-size: 11px; }
+  .plan-progress { gap: 2px; }
+  .plan-progress .progress-row { grid-template-columns: 65px minmax(0, 1fr); gap: 8px; font-size: 11px; }
+  .plan-progress .progressbar { height: 4px; }
+  .legend { margin-top: 4px !important; font-size: 10px; }
+}
+
+@media (min-width: 800px) and (max-height: 480px) {
+  .practice-demo { --f7-button-height: 32px; }
+  .workspace { padding-block: 6px; }
+  .page-heading { margin-bottom: 8px; }
+  .practice-demo .module-tabs, .practice-demo .exercise { margin-bottom: 9px; }
+  .practice-demo .learning .card { padding-block: 9px; }
+  .prompt h2 { font-size: 17px; }
+  .answer, .practice-demo .icon-button { height: 32px; }
+}
