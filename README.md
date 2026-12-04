@@ -1,6 +1,8 @@
 # German Beginner Agent
 
-A German practice app for beginners. The first demo implements the desktop [Vocabulary practice design](https://www.figma.com/design/lvtM3uciFbDalZFVIxBqpz/German-Beginner?node-id=9765-784) and adapts the layout for narrower screens.
+A German practice app for beginners. The demo implements vocabulary practice and adapts the layout for narrower screens.
+
+[Open the Streamlit demo](https://german-beginner-agent.streamlit.app/)
 
 | Path | Purpose |
 | --- | --- |
@@ -20,4 +22,4 @@ python -m streamlit run ui/streamlit/app.py
 
 The demo uses sample data. Answers, bookmarks and Developer Handler settings work in the current browser session. Dialog, Grammar, Notebook, Dashboard and Profile are placeholders. Confirm saves the draft settings for the next demo day. Reset restores the last confirmed settings.
 
-The UI uses selected MIT-licensed Framework7 9.4.0 styles for buttons, segmented controls, cards and progress bars. The license is in `ui/streamlit/frontend/vendor/LICENSE`. The SVGs come from the linked Figma artboard.
+The UI uses selected MIT-licensed Framework7 9.4.0 styles for buttons, segmented controls, cards and progress bars. The license is in `ui/streamlit/frontend/vendor/LICENSE`. The SVGs come from the original Figma artwork.
