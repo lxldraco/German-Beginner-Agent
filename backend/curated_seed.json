@@ -1,0 +1,1088 @@
+{
+  "vocabulary": [
+    [
+      "apple",
+      "der Apfel"
+    ],
+    [
+      "train",
+      "der Zug"
+    ],
+    [
+      "book",
+      "das Buch"
+    ],
+    [
+      "table",
+      "der Tisch"
+    ],
+    [
+      "chair",
+      "der Stuhl"
+    ],
+    [
+      "door",
+      "die Tür"
+    ],
+    [
+      "window",
+      "das Fenster"
+    ],
+    [
+      "house",
+      "das Haus"
+    ],
+    [
+      "water",
+      "das Wasser"
+    ],
+    [
+      "milk",
+      "die Milch"
+    ],
+    [
+      "bread",
+      "das Brot"
+    ],
+    [
+      "cheese",
+      "der Käse"
+    ],
+    [
+      "banana",
+      "die Banane"
+    ],
+    [
+      "potato",
+      "die Kartoffel"
+    ],
+    [
+      "tomato",
+      "die Tomate"
+    ],
+    [
+      "egg",
+      "das Ei"
+    ],
+    [
+      "coffee",
+      "der Kaffee"
+    ],
+    [
+      "tea",
+      "der Tee"
+    ],
+    [
+      "soup",
+      "die Suppe"
+    ],
+    [
+      "rice",
+      "der Reis"
+    ],
+    [
+      "dog",
+      "der Hund"
+    ],
+    [
+      "cat",
+      "die Katze"
+    ],
+    [
+      "bird",
+      "der Vogel"
+    ],
+    [
+      "fish",
+      "der Fisch"
+    ],
+    [
+      "school",
+      "die Schule"
+    ],
+    [
+      "teacher (male)",
+      "der Lehrer"
+    ],
+    [
+      "student (female, university)",
+      "die Studentin"
+    ],
+    [
+      "pen",
+      "der Stift"
+    ],
+    [
+      "bag",
+      "die Tasche"
+    ],
+    [
+      "computer",
+      "der Computer"
+    ],
+    [
+      "phone (mobile)",
+      "das Handy"
+    ],
+    [
+      "clock",
+      "die Uhr"
+    ],
+    [
+      "day",
+      "der Tag"
+    ],
+    [
+      "week",
+      "die Woche"
+    ],
+    [
+      "month",
+      "der Monat"
+    ],
+    [
+      "year",
+      "das Jahr"
+    ],
+    [
+      "morning (noun)",
+      "der Morgen"
+    ],
+    [
+      "evening",
+      "der Abend"
+    ],
+    [
+      "night",
+      "die Nacht"
+    ],
+    [
+      "city",
+      "die Stadt"
+    ],
+    [
+      "street",
+      "die Straße"
+    ],
+    [
+      "station (railway)",
+      "der Bahnhof"
+    ],
+    [
+      "bus",
+      "der Bus"
+    ],
+    [
+      "bicycle",
+      "das Fahrrad"
+    ],
+    [
+      "car",
+      "das Auto"
+    ],
+    [
+      "ticket (admission)",
+      "die Eintrittskarte"
+    ],
+    [
+      "airport",
+      "der Flughafen"
+    ],
+    [
+      "supermarket",
+      "der Supermarkt"
+    ],
+    [
+      "hospital",
+      "das Krankenhaus"
+    ],
+    [
+      "pharmacy",
+      "die Apotheke"
+    ],
+    [
+      "doctor (female)",
+      "die Ärztin"
+    ],
+    [
+      "library",
+      "die Bibliothek"
+    ],
+    [
+      "garden",
+      "der Garten"
+    ],
+    [
+      "flower",
+      "die Blume"
+    ],
+    [
+      "tree",
+      "der Baum"
+    ],
+    [
+      "mountain",
+      "der Berg"
+    ],
+    [
+      "river",
+      "der Fluss"
+    ],
+    [
+      "sea",
+      "das Meer"
+    ],
+    [
+      "rain",
+      "der Regen"
+    ],
+    [
+      "snow",
+      "der Schnee"
+    ],
+    [
+      "sun",
+      "die Sonne"
+    ],
+    [
+      "coat",
+      "der Mantel"
+    ],
+    [
+      "shirt",
+      "das Hemd"
+    ],
+    [
+      "trousers (one pair)",
+      "die Hose"
+    ],
+    [
+      "shoe",
+      "der Schuh"
+    ],
+    [
+      "hat",
+      "der Hut"
+    ],
+    [
+      "key",
+      "der Schlüssel"
+    ],
+    [
+      "money",
+      "das Geld"
+    ],
+    [
+      "friend (female)",
+      "die Freundin"
+    ],
+    [
+      "child",
+      "das Kind"
+    ],
+    [
+      "family",
+      "die Familie"
+    ],
+    [
+      "mother",
+      "die Mutter"
+    ],
+    [
+      "father",
+      "der Vater"
+    ],
+    [
+      "sister",
+      "die Schwester"
+    ],
+    [
+      "brother",
+      "der Bruder"
+    ],
+    [
+      "name",
+      "der Name"
+    ],
+    [
+      "language",
+      "die Sprache"
+    ],
+    [
+      "question",
+      "die Frage"
+    ],
+    [
+      "answer",
+      "die Antwort"
+    ],
+    [
+      "work (noun)",
+      "die Arbeit"
+    ],
+    [
+      "room",
+      "das Zimmer"
+    ],
+    [
+      "kitchen",
+      "die Küche"
+    ],
+    [
+      "bathroom",
+      "das Badezimmer"
+    ],
+    [
+      "bed",
+      "das Bett"
+    ],
+    [
+      "glass (drinking vessel)",
+      "das Glas"
+    ],
+    [
+      "plate",
+      "der Teller"
+    ],
+    [
+      "fork",
+      "die Gabel"
+    ],
+    [
+      "spoon",
+      "der Löffel"
+    ],
+    [
+      "knife",
+      "das Messer"
+    ],
+    [
+      "salt",
+      "das Salz"
+    ]
+  ],
+  "dialogue": [
+    [
+      "Complete the reply: Guten Morgen! — Guten ___!",
+      "Morgen|Guten Morgen",
+      "Repeat the morning greeting.",
+      "Guten Morgen means 'good morning'."
+    ],
+    [
+      "How do you say 'Thank you' in German?",
+      "Danke|Danke schön|Dankeschön|Vielen Dank",
+      "It begins with D (or you can use Vielen Dank).",
+      "Danke and Vielen Dank are common ways to thank someone."
+    ],
+    [
+      "Complete: Guten ___! (Good evening)",
+      "Abend|Guten Abend",
+      "The noun means evening.",
+      "Guten Abend is an evening greeting."
+    ],
+    [
+      "Complete: Gute ___! (Good night)",
+      "Nacht|Gute Nacht",
+      "Use the word for night.",
+      "Gute Nacht is used before bedtime."
+    ],
+    [
+      "Say 'Goodbye' formally.",
+      "Auf Wiedersehen",
+      "Two words, starting with Auf.",
+      "Auf Wiedersehen is a polite farewell."
+    ],
+    [
+      "Say 'See you later'.",
+      "Bis später",
+      "Start with Bis.",
+      "Bis später means see you later."
+    ],
+    [
+      "Reply to Danke with 'You're welcome'.",
+      "Bitte|Bitte schön|Bitteschön|Gern geschehen|Gerne",
+      "Use Bitte or Gern.",
+      "Bitte and Gern geschehen are polite replies."
+    ],
+    [
+      "Say 'Excuse me' in one word.",
+      "Entschuldigung",
+      "It starts with Ent-.",
+      "Entschuldigung means excuse me or sorry."
+    ],
+    [
+      "Ask informally 'How are you?'",
+      "Wie geht es dir|Wie geht's dir|Wie geht es dir denn",
+      "Use dir for a familiar person.",
+      "Wie geht es dir? is informal."
+    ],
+    [
+      "Ask formally 'How are you?'",
+      "Wie geht es Ihnen|Wie geht's Ihnen",
+      "Use Ihnen.",
+      "Ihnen is the formal dative pronoun."
+    ],
+    [
+      "Say 'I am fine'.",
+      "Mir geht es gut|Mir geht's gut|Es geht mir gut",
+      "Start with Mir.",
+      "Mir geht es gut expresses how you feel."
+    ],
+    [
+      "Say 'My name is Anna'.",
+      "Ich heiße Anna|Mein Name ist Anna",
+      "Use heißen or Name.",
+      "Ich heiße introduces your name."
+    ],
+    [
+      "Ask informally 'What is your name?'",
+      "Wie heißt du|Wie ist dein Name",
+      "Use du.",
+      "Wie heißt du? asks a familiar person's name."
+    ],
+    [
+      "Ask formally 'What is your name?'",
+      "Wie heißen Sie|Wie ist Ihr Name",
+      "Use Sie.",
+      "Wie heißen Sie? is the formal version."
+    ],
+    [
+      "Say 'I come from Germany'.",
+      "Ich komme aus Deutschland",
+      "Use aus for origin.",
+      "Aus Deutschland means from Germany."
+    ],
+    [
+      "Ask formally 'Where are you from?'",
+      "Woher kommen Sie",
+      "Use woher.",
+      "Woher asks about origin."
+    ],
+    [
+      "Say 'I live in Berlin'.",
+      "Ich wohne in Berlin|Ich lebe in Berlin",
+      "Use wohnen or leben.",
+      "In Berlin expresses location."
+    ],
+    [
+      "Ask 'Where is the station?'",
+      "Wo ist der Bahnhof|Wo befindet sich der Bahnhof",
+      "Use wo.",
+      "Wo ist ...? asks about a location."
+    ],
+    [
+      "Say 'I don't understand'.",
+      "Ich verstehe nicht|Ich verstehe es nicht|Das verstehe ich nicht",
+      "Use verstehen and nicht.",
+      "Nicht negates verstehen."
+    ],
+    [
+      "Ask for help formally: 'Can you help me?'",
+      "Können Sie mir helfen",
+      "Use mir with helfen.",
+      "Helfen takes the dative mir."
+    ],
+    [
+      "Say 'Please speak slowly' formally.",
+      "Sprechen Sie bitte langsam|Bitte sprechen Sie langsam",
+      "Use langsam.",
+      "Bitte softens the request."
+    ],
+    [
+      "Ask formally 'Can you repeat that?'",
+      "Können Sie das wiederholen",
+      "Use wiederholen.",
+      "Wiederholen means repeat."
+    ],
+    [
+      "Say 'I speak a little German'.",
+      "Ich spreche ein bisschen Deutsch|Ich spreche etwas Deutsch",
+      "Use ein bisschen.",
+      "Ein bisschen means a little."
+    ],
+    [
+      "Ask 'How much does it cost?'",
+      "Wie viel kostet es|Wie viel kostet das|Was kostet das|Was kostet es",
+      "Use kosten.",
+      "Wie viel asks about quantity or price."
+    ],
+    [
+      "Order: 'I would like a coffee'.",
+      "Ich möchte einen Kaffee|Ich hätte gern einen Kaffee|Ich hätte gerne einen Kaffee",
+      "Kaffee takes einen here.",
+      "Möchte is a polite way to order."
+    ],
+    [
+      "Ask for the bill: 'The bill, please'.",
+      "Die Rechnung bitte|Bitte die Rechnung|Die Rechnung, bitte",
+      "Use Rechnung.",
+      "Rechnung means bill."
+    ],
+    [
+      "Say 'I am hungry'.",
+      "Ich habe Hunger",
+      "Use haben.",
+      "German expresses hunger with haben."
+    ],
+    [
+      "Say 'I am thirsty'.",
+      "Ich habe Durst",
+      "Use haben.",
+      "Durst means thirst."
+    ],
+    [
+      "Say 'I am tired'.",
+      "Ich bin müde",
+      "Use sein.",
+      "Müde means tired."
+    ],
+    [
+      "Ask 'What time is it?'",
+      "Wie spät ist es|Wie viel Uhr ist es",
+      "Use spät or Uhr.",
+      "Both forms ask the time."
+    ],
+    [
+      "Say 'See you tomorrow'.",
+      "Bis morgen",
+      "Use morgen.",
+      "Bis morgen is a farewell."
+    ],
+    [
+      "Say 'Happy birthday!'",
+      "Alles Gute zum Geburtstag|Herzlichen Glückwunsch zum Geburtstag",
+      "Use Geburtstag.",
+      "Both are birthday wishes."
+    ],
+    [
+      "Say 'Good luck!'",
+      "Viel Glück",
+      "Use Glück.",
+      "Viel Glück wishes someone luck."
+    ],
+    [
+      "Say 'Get well soon!'",
+      "Gute Besserung",
+      "Use Besserung.",
+      "Gute Besserung is a recovery wish."
+    ],
+    [
+      "Say 'Have a nice weekend!'",
+      "Schönes Wochenende|Ein schönes Wochenende|Ich wünsche dir ein schönes Wochenende|Ich wünsche Ihnen ein schönes Wochenende",
+      "Use Wochenende.",
+      "Schönes Wochenende is a common wish."
+    ],
+    [
+      "Say 'No problem'.",
+      "Kein Problem",
+      "Use kein.",
+      "Kein negates a noun without a definite article."
+    ],
+    [
+      "Say 'Of course'.",
+      "Natürlich|Klar|Selbstverständlich",
+      "One-word replies are fine.",
+      "Natürlich and Klar express agreement."
+    ],
+    [
+      "Say 'Maybe'.",
+      "Vielleicht",
+      "It begins with V.",
+      "Vielleicht expresses uncertainty."
+    ],
+    [
+      "Say 'I don't know'.",
+      "Ich weiß nicht|Ich weiß es nicht",
+      "Use weiß.",
+      "Weiß is the ich-form of wissen."
+    ],
+    [
+      "Ask 'Where is the toilet?'",
+      "Wo ist die Toilette|Wo sind die Toiletten|Wo befindet sich die Toilette",
+      "Use Toilette.",
+      "Wo questions ask location."
+    ],
+    [
+      "Say 'I need a ticket'.",
+      "Ich brauche eine Fahrkarte|Ich brauche ein Ticket",
+      "Use brauchen.",
+      "Fahrkarte is a travel ticket."
+    ],
+    [
+      "Ask 'Is this seat free?'",
+      "Ist dieser Platz frei|Ist der Platz frei|Ist hier noch frei",
+      "Use frei.",
+      "Frei means available here."
+    ],
+    [
+      "Say 'I have an appointment'.",
+      "Ich habe einen Termin",
+      "Use Termin.",
+      "Termin is masculine, hence einen."
+    ],
+    [
+      "Say 'I am learning German'.",
+      "Ich lerne Deutsch",
+      "Use lernen.",
+      "Lernen means learn."
+    ],
+    [
+      "Say 'I am a student' (female, university).",
+      "Ich bin Studentin|Ich bin eine Studentin",
+      "Use Studentin.",
+      "German often omits the article with professions."
+    ],
+    [
+      "Say 'I am 20 years old'.",
+      "Ich bin 20 Jahre alt|Ich bin zwanzig Jahre alt",
+      "Use bin and alt.",
+      "German expresses age with sein."
+    ],
+    [
+      "Say 'I like music'.",
+      "Ich mag Musik|Ich höre gern Musik|Ich höre gerne Musik",
+      "Use mag or gern.",
+      "Mag expresses liking."
+    ],
+    [
+      "Ask informally 'Do you have time?'",
+      "Hast du Zeit",
+      "Use hast.",
+      "Hast is the du-form of haben."
+    ],
+    [
+      "Say 'I am sorry'.",
+      "Es tut mir leid|Tut mir leid|Entschuldigung",
+      "Use leid.",
+      "Es tut mir leid is an apology."
+    ],
+    [
+      "Say 'Welcome!'",
+      "Willkommen|Herzlich willkommen",
+      "Use willkommen.",
+      "Herzlich willkommen is a warm welcome."
+    ],
+    [
+      "Say 'Enjoy your meal!'",
+      "Guten Appetit",
+      "Use Appetit.",
+      "Guten Appetit is said before a meal."
+    ],
+    [
+      "Say 'Cheers!' when drinking.",
+      "Prost|Zum Wohl",
+      "Use Prost.",
+      "Prost is a common toast."
+    ],
+    [
+      "Say 'I need water'.",
+      "Ich brauche Wasser",
+      "Use brauchen.",
+      "Wasser is normally uncountable here."
+    ],
+    [
+      "Say 'I have no time'.",
+      "Ich habe keine Zeit",
+      "Use keine.",
+      "Zeit is feminine."
+    ],
+    [
+      "Ask formally 'Where do you live?'",
+      "Wo wohnen Sie|Wo leben Sie",
+      "Use wo and Sie.",
+      "Wohnen asks where someone lives."
+    ],
+    [
+      "Say 'I am cold'.",
+      "Mir ist kalt",
+      "Start with Mir.",
+      "German uses mir ist for this feeling."
+    ],
+    [
+      "Say 'I am hot'.",
+      "Mir ist heiß|Mir ist warm",
+      "Start with Mir.",
+      "Mir ist heiß describes how warm you feel."
+    ],
+    [
+      "Ask 'Is that correct?'",
+      "Ist das richtig|Stimmt das",
+      "Use richtig or stimmen.",
+      "Both ask for confirmation."
+    ],
+    [
+      "Say 'I agree'.",
+      "Ich stimme zu|Ich bin einverstanden",
+      "Use zustimmen or einverstanden.",
+      "Both convey agreement."
+    ],
+    [
+      "Say 'One moment, please'.",
+      "Einen Moment bitte|Einen Moment, bitte|Bitte einen Moment",
+      "Use einen Moment.",
+      "A polite request to wait."
+    ]
+  ],
+  "grammar": [
+    [
+      "Fill in the blank: Ich ___ aus China. (kommen)",
+      "komme|Ich komme aus China",
+      "For ich, the verb ending is usually -e.",
+      "Ich komme aus China means 'I come from China'."
+    ],
+    [
+      "Choose the correct article: ___ Schule (der/die/das)",
+      "die|die Schule",
+      "Schule is feminine.",
+      "Use die with the feminine noun Schule."
+    ],
+    [
+      "Du ___ in Berlin. (wohnen)",
+      "wohnst|Du wohnst in Berlin",
+      "du → -st",
+      "Du wohnst in Berlin."
+    ],
+    [
+      "Er ___ Deutsch. (lernen)",
+      "lernt|Er lernt Deutsch",
+      "er → -t",
+      "Er lernt Deutsch."
+    ],
+    [
+      "Wir ___ Musik. (hören)",
+      "hören|Wir hören Musik",
+      "wir → -en",
+      "Wir hören Musik."
+    ],
+    [
+      "Ihr ___ Fußball. (spielen)",
+      "spielt|Ihr spielt Fußball",
+      "ihr → -t",
+      "Ihr spielt Fußball."
+    ],
+    [
+      "Sie (they) ___ in Bonn. (arbeiten)",
+      "arbeiten|Sie arbeiten in Bonn",
+      "sie (plural) → -en",
+      "Sie arbeiten in Bonn."
+    ],
+    [
+      "Ich ___ müde. (sein)",
+      "bin|Ich bin müde",
+      "Irregular form of sein.",
+      "Ich bin müde."
+    ],
+    [
+      "Du ___ nett. (sein)",
+      "bist|Du bist nett",
+      "Irregular du-form.",
+      "Du bist nett."
+    ],
+    [
+      "Er ___ zu Hause. (sein)",
+      "ist|Er ist zu Hause",
+      "Irregular er-form.",
+      "Er ist zu Hause."
+    ],
+    [
+      "Wir ___ bereit. (sein)",
+      "sind|Wir sind bereit",
+      "Plural wir-form.",
+      "Wir sind bereit."
+    ],
+    [
+      "Ihr ___ hier. (sein)",
+      "seid|Ihr seid hier",
+      "Irregular ihr-form.",
+      "Ihr seid hier."
+    ],
+    [
+      "Ich ___ ein Buch. (haben)",
+      "habe|Ich habe ein Buch",
+      "ich → habe",
+      "Ich habe ein Buch."
+    ],
+    [
+      "Du ___ Hunger. (haben)",
+      "hast|Du hast Hunger",
+      "du → hast",
+      "Du hast Hunger."
+    ],
+    [
+      "Sie (she) ___ Durst. (haben)",
+      "hat|Sie hat Durst",
+      "sie (singular) → hat",
+      "Sie hat Durst."
+    ],
+    [
+      "Wir ___ Zeit. (haben)",
+      "haben|Wir haben Zeit",
+      "wir → haben",
+      "Wir haben Zeit."
+    ],
+    [
+      "Ich sehe ___ Hund. (ein/einen/eine)",
+      "einen",
+      "Masculine accusative.",
+      "Use einen with Hund as the direct object."
+    ],
+    [
+      "Ich kaufe ___ Buch. (ein/einen/eine)",
+      "ein",
+      "Neuter accusative.",
+      "Use ein with Buch."
+    ],
+    [
+      "Ich esse ___ Banane. (ein/einen/eine)",
+      "eine",
+      "Feminine accusative.",
+      "Use eine with Banane."
+    ],
+    [
+      "Das ist ___ Tisch. (ein/einen/eine)",
+      "ein",
+      "Masculine nominative.",
+      "Use ein with Tisch as a nominative noun."
+    ],
+    [
+      "Das ist ___ Tasche. (ein/einen/eine)",
+      "eine",
+      "Feminine nominative.",
+      "Use eine with Tasche."
+    ],
+    [
+      "Ich trinke ___ Kaffee. (kein/keinen/keine)",
+      "keinen",
+      "Masculine accusative.",
+      "Keinen negates masculine Kaffee."
+    ],
+    [
+      "Ich habe ___ Zeit. (kein/keinen/keine)",
+      "keine",
+      "Feminine accusative.",
+      "Keine negates Zeit."
+    ],
+    [
+      "Das ist ___ Problem. (kein/keinen/keine)",
+      "kein",
+      "Neuter nominative.",
+      "Kein negates Problem."
+    ],
+    [
+      "Heute ___ ich Deutsch. (lernen)",
+      "lerne",
+      "The finite verb stays in position two.",
+      "Heute lerne ich Deutsch."
+    ],
+    [
+      "Morgen ___ wir nach Köln. (fahren)",
+      "fahren",
+      "The finite verb comes after Morgen.",
+      "Morgen fahren wir nach Köln."
+    ],
+    [
+      "Wo ___ du? (wohnen)",
+      "wohnst",
+      "Question word + finite verb + subject.",
+      "Wo wohnst du?"
+    ],
+    [
+      "___ du Deutsch? (sprechen)",
+      "Sprichst",
+      "Yes/no question starts with the verb; e → i.",
+      "Sprichst du Deutsch?"
+    ],
+    [
+      "Er ___ ein Buch. (lesen)",
+      "liest",
+      "lesen changes e to ie in third person singular.",
+      "Er liest ein Buch."
+    ],
+    [
+      "Du ___ nach Hause. (fahren)",
+      "fährst",
+      "fahren takes ä in the du-form.",
+      "Du fährst nach Hause."
+    ],
+    [
+      "Sie (she) ___ einen Apfel. (essen)",
+      "isst",
+      "essen changes e to i.",
+      "Sie isst einen Apfel."
+    ],
+    [
+      "Ich ___ gern schwimmen. (mögen)",
+      "mag",
+      "The singular of mögen is irregular.",
+      "Ich mag gern schwimmen."
+    ],
+    [
+      "Ich ___ einen Tee trinken. (möchten)",
+      "möchte",
+      "Use möchte for a polite wish.",
+      "Ich möchte einen Tee trinken."
+    ],
+    [
+      "Du ___ hier warten. (müssen)",
+      "musst",
+      "müssen → du musst.",
+      "Du musst hier warten."
+    ],
+    [
+      "Wir ___ Deutsch lernen. (wollen)",
+      "wollen",
+      "wir → wollen.",
+      "Wir wollen Deutsch lernen."
+    ],
+    [
+      "Er ___ gut schwimmen. (können)",
+      "kann",
+      "er → kann.",
+      "Er kann gut schwimmen."
+    ],
+    [
+      "Ich stehe um sieben Uhr ___. (aufstehen)",
+      "auf",
+      "Move the separable prefix to the end.",
+      "Ich stehe um sieben Uhr auf."
+    ],
+    [
+      "Wir kaufen morgen ___. (einkaufen)",
+      "ein",
+      "The separable prefix goes at the end.",
+      "Wir kaufen morgen ein."
+    ],
+    [
+      "Ruf mich bitte ___. (anrufen)",
+      "an",
+      "The prefix is an-.",
+      "Ruf mich bitte an."
+    ],
+    [
+      "Ich fahre ___ dem Bus. (mit/aus/zu)",
+      "mit",
+      "mit expresses means of transport.",
+      "Mit dem Bus means by bus."
+    ],
+    [
+      "Ich komme ___ Deutschland. (aus/mit/bei)",
+      "aus",
+      "Use aus for country of origin.",
+      "Aus Deutschland."
+    ],
+    [
+      "Ich gehe ___ Arzt. (zum/zur)",
+      "zum",
+      "zu + dem (masculine).",
+      "Zum Arzt combines zu and dem."
+    ],
+    [
+      "Ich gehe ___ Schule. (zum/zur)",
+      "zur",
+      "zu + der (feminine).",
+      "Zur Schule combines zu and der."
+    ],
+    [
+      "Das Buch gehört ___. (ich: mir/mich)",
+      "mir",
+      "gehören takes the dative.",
+      "Das Buch gehört mir."
+    ],
+    [
+      "Kannst du ___ helfen? (ich: mir/mich)",
+      "mir",
+      "helfen takes the dative.",
+      "Kannst du mir helfen?"
+    ],
+    [
+      "Er sieht ___. (ich: mir/mich)",
+      "mich",
+      "sehen takes the accusative.",
+      "Er sieht mich."
+    ],
+    [
+      "Ich habe gestern Deutsch ___. (lernen, Perfekt)",
+      "gelernt",
+      "ge- + stem + -t.",
+      "Ich habe gestern Deutsch gelernt."
+    ],
+    [
+      "Wir haben Pizza ___. (essen, Perfekt)",
+      "gegessen",
+      "Irregular participle of essen.",
+      "Wir haben Pizza gegessen."
+    ],
+    [
+      "Sie ist nach Berlin ___. (fahren, Perfekt)",
+      "gefahren",
+      "Irregular participle; motion uses sein.",
+      "Sie ist nach Berlin gefahren."
+    ],
+    [
+      "Ich ___ gestern im Kino gewesen. (sein, Perfekt)",
+      "bin",
+      "Use sein with gewesen.",
+      "Ich bin gestern im Kino gewesen."
+    ],
+    [
+      "Wir ___ einen Film gesehen. (haben, Perfekt)",
+      "haben",
+      "sehen uses haben.",
+      "Wir haben einen Film gesehen."
+    ],
+    [
+      "Er hat Brot ___. (kaufen, Perfekt)",
+      "gekauft",
+      "Regular past participle.",
+      "Er hat Brot gekauft."
+    ],
+    [
+      "Ich wohne ___ Berlin. (in/aus/zu)",
+      "in",
+      "Use in for location.",
+      "Ich wohne in Berlin."
+    ],
+    [
+      "Ich gehe ___ Hause. (nach/zu/aus)",
+      "nach",
+      "Fixed expression nach Hause.",
+      "Ich gehe nach Hause."
+    ],
+    [
+      "Ich bin ___ Hause. (nach/zu/aus)",
+      "zu",
+      "Fixed expression zu Hause.",
+      "Ich bin zu Hause."
+    ],
+    [
+      "Das ist ___ Auto. (der/die/das)",
+      "das|das Auto",
+      "Auto is neuter.",
+      "Das Auto."
+    ],
+    [
+      "___ Kinder spielen. (der/die/das)",
+      "die|die Kinder",
+      "Plural nominative uses die.",
+      "Die Kinder spielen."
+    ],
+    [
+      "Ich mag ___ Hund. (der/den/dem)",
+      "den|den Hund",
+      "Masculine accusative uses den.",
+      "Ich mag den Hund."
+    ],
+    [
+      "Ich helfe ___ Frau. (die/der/dem)",
+      "der|der Frau",
+      "helfen takes the dative.",
+      "Ich helfe der Frau."
+    ],
+    [
+      "Ich wohne bei ___ Mutter. (meine/meiner/meinem)",
+      "meiner",
+      "bei takes dative, Mutter is feminine.",
+      "Bei meiner Mutter."
+    ]
+  ]
+}

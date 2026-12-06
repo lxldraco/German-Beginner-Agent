@@ -1,14 +1,10 @@
-const MODULES = ["Vocabulary", "Dialog", "Grammar"];
+const SCHEMA_VERSION = 2;
+const MODULES = { vocabulary: "Vocabulary", dialogue: "Dialog", grammar: "Grammar" };
 const TITLES = { practice: "Practice", notebook: "Notebook", dashboard: "Dashboard", profile: "Profile" };
 const THEME_KEYS = ["accent", "canvas", "surface", "field", "control", "segment", "text", "muted", "track", "success", "error"];
 
 const percent = (value) => `${Math.min(100, Math.max(0, value))}%`;
-
-function normalizeAnswer(value) {
-  return value.trim().normalize("NFC").toLocaleLowerCase("de")
-    .replace(/[äöüß]/g, (letter) => ({ ä: "ae", ö: "oe", ü: "ue", ß: "ss" })[letter])
-    .replace(/\s+/g, " ");
-}
+const accuracyLabel = (value) => value === null ? "—" : percent(value);
 
 function makeElement(tag, value) {
   const element = document.createElement(tag);
@@ -31,8 +27,9 @@ function progressRow(name, value, label) {
   return row;
 }
 
-function initialize(root, model) {
+function initialize(root, initialModel) {
   const role = (name) => root.querySelector(`[data-role="${name}"]`);
+  const action = (name) => root.querySelector(`[data-action="${name}"]`);
   const settingFields = [...root.querySelectorAll("[data-setting]")];
   const tabButtons = [...root.querySelectorAll("[data-module]")];
   const routeButtons = [...root.querySelectorAll("[data-route]")];
@@ -40,194 +37,194 @@ function initialize(root, model) {
   const check = role("check");
   const hint = root.querySelector("#practice-hint");
   const userSelect = role("user");
-  const emit = (name, payload) => root.practiceEmit({ schemaVersion: 1, name, payload });
+  const drafts = new Map();
+  let model = initialModel;
+  let route = "practice";
+  let mode = "vocabulary";
+  let draftSettings = { ...model.settings.confirmed };
+  let pending = null;
+  let renderedKey;
+  const current = () => model.modules[mode];
+  const questionKey = () => JSON.stringify([model.activeUser, model.day, current().question?.id]);
 
-  const state = {
-    route: "practice",
-    module: "vocabulary",
-    userId: model.activeUser,
-    day: model.day,
-    completed: model.initial.completed,
-    questionIndex: 0,
-    draft: { ...model.defaults },
-    confirmed: { ...model.defaults },
-    active: { ...model.defaults },
-    correct: 0,
-    answered: 0,
-    bookmarks: new Set(),
-    feedback: null,
-  };
-  const question = () => model.questions[state.questionIndex % model.questions.length];
-  const currentUser = () => model.users.find((user) => user.id === state.userId);
-  const eventContext = () => ({ userId: state.userId, day: state.day });
-  const practiceEvent = () => ({ ...eventContext(), questionId: question().id, module: "vocabulary" });
-  const vocabularyDone = () => state.completed >= state.active.quantity;
+  function send(name, payload = {}, forQuestion = false) {
+    if (pending) return;
+    const requestId = model.requestId + 1;
+    const scope = forQuestion ? { module: mode, questionId: current().question.id } : {};
+    pending = { requestId, name, mode, route, key: questionKey() };
+    renderControls();
+    root.practiceEmit({ schemaVersion: SCHEMA_VERSION, requestId, name,
+      payload: { userId: model.activeUser, day: model.day, ...scope, ...payload } });
+  }
 
   for (const user of model.users) {
     const option = makeElement("option", user.name);
     option.value = user.id;
     userSelect.append(option);
   }
-  userSelect.value = state.userId;
 
   function renderNavigation() {
-    const isPractice = state.route === "practice";
-    const isVocabulary = state.module === "vocabulary";
-    role("title").textContent = TITLES[state.route];
+    const isPractice = route === "practice";
+    role("title").textContent = TITLES[route];
     role("level").hidden = !isPractice;
     root.querySelector(".module-tabs").hidden = !isPractice;
     role("module-content").hidden = !isPractice;
-    role("exercise").hidden = !isVocabulary;
-    role("day-panel").hidden = !isVocabulary;
-    const placeholder = role("placeholder");
-    if (isPractice && !isVocabulary) {
-      role("module-content").append(placeholder);
-    } else if (!isPractice) {
-      role("module-content").after(placeholder);
-    }
-    placeholder.hidden = isPractice && isVocabulary;
-    const placeholderTitle = role("placeholder-title");
-    placeholderTitle.hidden = !isPractice;
-    placeholderTitle.textContent = isPractice
-      ? MODULES.find((name) => name.toLowerCase() === state.module) : "";
-    role("module-content").setAttribute("aria-labelledby", `practice-tab-${state.module}`);
+    role("placeholder").hidden = isPractice;
+    role("placeholder-title").hidden = true;
+    role("module-content").setAttribute("aria-labelledby", `practice-tab-${mode}`);
     for (const tab of tabButtons) {
-      const active = tab.dataset.module === state.module;
+      const active = tab.dataset.module === mode;
       tab.setAttribute("aria-selected", String(active));
       tab.tabIndex = active ? 0 : -1;
       tab.classList.toggle("button-active", active);
     }
     for (const button of routeButtons) {
-      if (button.dataset.route === state.route) button.setAttribute("aria-current", "page");
+      if (button.dataset.route === route) button.setAttribute("aria-current", "page");
       else button.removeAttribute("aria-current");
     }
   }
 
-  function renderExercise() {
-    const item = question();
-    const level = currentUser().level;
-    const finished = vocabularyDone() && !state.feedback;
-    role("level").textContent = level;
-    role("module-level").textContent = `Vocabulary · ${level}`;
-    role("progress").textContent = `Module progress: ${state.completed} / ${state.active.quantity}`;
-    role("question").textContent = finished ? "Vocabulary practice complete" : item.prompt;
-    role("topic").textContent = finished ? "All questions for this day are complete." : `${item.isNew ? "New" : "Review"} · ${item.topic}`;
-    role("answer-form").hidden = finished;
-    answer.readOnly = Boolean(state.feedback);
-    check.textContent = state.feedback ? "Next Question" : "Check Answer";
-    check.disabled = !state.feedback && !answer.value.trim();
-    const bookmark = root.querySelector('[data-action="bookmark"]');
-    bookmark.setAttribute("aria-pressed", String(state.bookmarks.has(`${state.userId}:${item.id}`)));
-    const feedback = role("feedback");
-    feedback.textContent = state.feedback?.message ?? "";
-    feedback.classList.toggle("success", state.feedback?.correct === true);
-    feedback.classList.toggle("error", state.feedback?.correct === false);
-  }
-
   function setHint(open) {
     hint.hidden = !open;
-    hint.textContent = open ? question().hint : "";
-    root.querySelector('[data-action="hint"]').setAttribute("aria-expanded", String(open));
+    hint.textContent = open ? current().question.hint : "";
+    action("hint").setAttribute("aria-expanded", String(open));
+  }
+
+  function renderExercise() {
+    const { question, feedback, completed, quantity } = current();
+    const name = MODULES[mode];
+    const key = questionKey();
+    role("level").textContent = model.user.level;
+    role("exercise").setAttribute("aria-label", `${name} question`);
+    role("module-level").textContent = `${name} · ${question?.level ?? model.user.level}`;
+    role("progress").textContent = `Module progress: ${completed} / ${quantity}`;
+    role("question").textContent = question?.prompt ?? `${name} practice complete`;
+    role("topic").textContent = question
+      ? `${question.isNew ? "New" : "Review"} · ${question.topic}` : "All questions for this day are complete.";
+    role("answer-form").hidden = !question;
+    if (key !== renderedKey) {
+      answer.value = drafts.get(key) ?? "";
+      setHint(false);
+      renderedKey = key;
+    }
+    if (feedback) answer.value = feedback.answer;
+    check.textContent = feedback ? "Next Question" : "Check Answer";
+    action("bookmark").setAttribute("aria-pressed", String(Boolean(question?.bookmarked)));
+    const status = role("feedback");
+    const message = feedback?.correct ? "Correct." : "Correct answer:";
+    status.textContent = feedback ? `${message} ${feedback.reference} · ${feedback.explanation}` : "";
+    status.classList.toggle("success", feedback?.correct === true);
+    status.classList.toggle("error", feedback?.correct === false);
   }
 
   function renderProgress() {
-    const inSession = state.answered ? Math.round((100 * state.correct) / state.answered) : null;
-    const initial = model.initial;
-    const dailyValues = [(100 * state.completed) / state.active.quantity, initial.dialogProgress, initial.grammarProgress];
-    role("day").textContent = state.day;
-    role("total-accuracy").textContent = percent(inSession ?? initial.totalAccuracy);
-    role("completion").replaceChildren(...MODULES.map((name, i) => progressRow(name, dailyValues[i], "completion")));
-    role("session-accuracy").replaceChildren(...MODULES.map((name, i) => {
+    role("day").textContent = model.day;
+    role("total-accuracy").textContent = accuracyLabel(model.totalAccuracy);
+    role("completion").replaceChildren(...Object.entries(MODULES).map(([id, name]) => {
+      const { completed, quantity } = model.modules[id];
+      return progressRow(name, 100 * completed / quantity, "completion");
+    }));
+    role("session-accuracy").replaceChildren(...Object.entries(MODULES).map(([id, name]) => {
       const column = makeElement("div");
-      column.append(makeElement("span", name), makeElement("strong", percent(i === 0 && inSession !== null ? inSession : initial.accuracy[i])));
+      column.append(makeElement("span", name), makeElement("strong", accuracyLabel(model.modules[id].accuracy)));
       return column;
     }));
-    const ratioDifference = model.defaults.newRatio - state.active.newRatio;
-    role("plan").replaceChildren(...MODULES.map((name, i) => progressRow(name, initial.review[i] + ratioDifference, "review share")));
+    const checkpoint = current().checkpoint;
+    role("checkpoint").hidden = !checkpoint;
+    role("checkpoint").textContent = checkpoint
+      ? `${MODULES[mode]} ${checkpoint.start}–${checkpoint.end} · ${accuracyLabel(checkpoint.accuracy)}` : "";
+    role("plan").replaceChildren(...Object.entries(MODULES).map(([id, name]) =>
+      progressRow(name, model.modules[id].review, "review share")));
   }
 
   function renderUser() {
-    const user = currentUser();
+    const user = model.user;
+    userSelect.value = user.id;
     role("user-name").textContent = user.name;
     role("user-level").textContent = user.level;
-    role("user-days").textContent = user.days + state.day - model.day;
+    role("user-days").textContent = user.days;
     role("weaknesses").textContent = user.weaknesses;
-    role("user-accuracy").replaceChildren(...MODULES.map((name, i) => {
+    role("user-accuracy").replaceChildren(...Object.entries(MODULES).map(([id, name]) => {
       const row = makeElement("div");
-      row.append(makeElement("dt", name), makeElement("dd", percent(user.accuracy[i])));
+      row.append(makeElement("dt", name), makeElement("dd", accuracyLabel(user.accuracy[id])));
       return row;
     }));
+  }
+
+  function settingIsLocked(field) {
+    return field === "quantity" ? model.settings.quantityLocked : model.settings.ratioLocked;
   }
 
   function renderSettings() {
     for (const input of settingFields) {
       const field = input.dataset.setting;
-      const value = state.draft[field];
+      const value = draftSettings[field];
+      if (field === "quantity" && model.settings.quantityLocked) {
+        input.min = 1;
+        input.max = 50;
+        input.step = 1;
+        for (const [label, bound] of [...input.parentElement.querySelectorAll("small")].entries()) {
+          bound.textContent = label === 0 ? input.min : input.max;
+        }
+      } else if (field === "newRatio" && model.settings.ratioLocked) {
+        input.step = 1;
+      }
       input.value = value;
       input.style.setProperty("--fill", percent(100 * (value - Number(input.min)) / (Number(input.max) - Number(input.min))));
       role(`${field}-display`).textContent = field === "newRatio" ? percent(value) : value;
+      if (field === "newRatio") {
+        input.title = model.settings.automaticRatio ? "The review mix is automatic until you confirm a ratio." : "";
+      }
     }
   }
 
-  function advanceQuestion(focus = true) {
-    state.questionIndex += 1;
-    state.feedback = null;
-    answer.value = "";
-    setHint(false);
+  function renderControls() {
+    const { question, feedback } = current();
+    answer.readOnly = Boolean(feedback || pending);
+    check.disabled = Boolean(pending || !question || (!feedback && !answer.value.trim()));
+    action("skip").disabled = Boolean(pending || !question);
+    action("bookmark").disabled = Boolean(pending || !question);
+    userSelect.disabled = Boolean(pending);
+    for (const button of [action("confirm"), action("reset"), action("next-day")]) {
+      button.disabled = Boolean(pending);
+    }
+    for (const input of settingFields) input.disabled = Boolean(pending || settingIsLocked(input.dataset.setting));
+  }
+
+  function render() {
+    renderNavigation();
     renderExercise();
     renderProgress();
-    if (focus && !vocabularyDone()) answer.focus();
+    renderUser();
+    renderSettings();
+    renderControls();
+    role("settings-status").textContent = model.status;
   }
 
   role("answer-form").addEventListener("submit", (event) => {
     event.preventDefault();
-    if (state.feedback) {
-      emit("next_question", practiceEvent());
-      advanceQuestion();
-      return;
-    }
-    if (!answer.value.trim() || vocabularyDone()) return;
-    const correct = normalizeAnswer(answer.value) === normalizeAnswer(question().answer);
-    state.feedback = {
-      correct,
-      message: correct ? `Correct. ${question().answer}` : `Correct answer: ${question().answer}`,
-    };
-    state.completed += 1;
-    state.answered += 1;
-    state.correct += Number(correct);
-    emit("check_answer", { ...practiceEvent(), answer: answer.value });
-    renderExercise();
-    renderProgress();
-    check.focus();
+    const { question, feedback } = current();
+    if (!question) return;
+    if (feedback) send("next_question", {}, true);
+    else if (answer.value.trim()) send("check_answer", { answer: answer.value }, true);
   });
-  answer.addEventListener("input", () => { check.disabled = !answer.value.trim(); });
-  root.querySelector('[data-action="skip"]').addEventListener("click", () => {
-    if (state.feedback) emit("next_question", practiceEvent());
-    else if (!vocabularyDone()) {
-      state.completed += 1;
-      emit("skip_question", practiceEvent());
-    }
-    advanceQuestion();
+  answer.addEventListener("input", () => {
+    drafts.set(questionKey(), answer.value);
+    renderControls();
   });
-  root.querySelector('[data-action="bookmark"]').addEventListener("click", () => {
-    const id = `${state.userId}:${question().id}`;
-    const marked = !state.bookmarks.has(id);
-    if (marked) state.bookmarks.add(id);
-    else state.bookmarks.delete(id);
-    emit("toggle_bookmark", { ...practiceEvent(), marked });
-    renderExercise();
+  action("skip").addEventListener("click", () => {
+    send(current().feedback ? "next_question" : "skip_question", {}, true);
   });
-  root.querySelector('[data-action="hint"]').addEventListener("click", () => {
-    const open = hint.hidden;
-    setHint(open);
-    emit("toggle_hint", { ...practiceEvent(), open });
+  action("bookmark").addEventListener("click", () => {
+    send("toggle_bookmark", { marked: !current().question.bookmarked }, true);
   });
+  action("hint").addEventListener("click", () => setHint(hint.hidden));
 
   for (const button of routeButtons) {
-    button.addEventListener("click", () => { state.route = button.dataset.route; renderNavigation(); });
+    button.addEventListener("click", () => { route = button.dataset.route; renderNavigation(); });
   }
   for (const [index, tab] of tabButtons.entries()) {
-    tab.addEventListener("click", () => { state.module = tab.dataset.module; renderNavigation(); });
+    tab.addEventListener("click", () => { mode = tab.dataset.module; render(); });
     tab.addEventListener("keydown", (event) => {
       const targets = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: tabButtons.length - 1 };
       if (!Object.hasOwn(targets, event.key)) return;
@@ -239,63 +236,32 @@ function initialize(root, model) {
   }
   for (const input of settingFields) {
     input.addEventListener("input", () => {
-      state.draft[input.dataset.setting] = Number(input.value);
-      role("settings-status").textContent = "";
+      draftSettings[input.dataset.setting] = Number(input.value);
       renderSettings();
+      role("settings-status").textContent = "";
     });
   }
-  root.querySelector('[data-action="confirm"]').addEventListener("click", () => {
-    state.confirmed = { ...state.draft };
-    role("settings-status").textContent = "Settings saved for the next day.";
-    emit("confirm_settings", { ...eventContext(), ...state.confirmed });
-  });
-  root.querySelector('[data-action="reset"]').addEventListener("click", () => {
-    state.draft = { ...state.confirmed };
-    role("settings-status").textContent = "Restored saved settings.";
-    renderSettings();
-    emit("reset_settings", { ...eventContext(), ...state.draft });
-  });
-  root.querySelector('[data-action="next-day"]').addEventListener("click", () => {
-    const previousDay = state.day;
-    state.day += 1;
-    state.active = { ...state.confirmed };
-    state.draft = { ...state.confirmed };
-    state.completed = 0;
-    state.correct = 0;
-    state.answered = 0;
-    role("settings-status").textContent = `Day ${state.day} started.`;
-    renderSettings();
-    renderUser();
-    advanceQuestion(false);
-    emit("next_day", { ...eventContext(), previousDay, ...state.active });
-  });
-  userSelect.addEventListener("change", () => {
-    state.userId = userSelect.value;
-    state.day = model.day;
-    state.completed = model.initial.completed;
-    state.correct = 0;
-    state.answered = 0;
-    state.questionIndex = 0;
-    state.feedback = null;
-    state.active = { ...model.defaults };
-    state.confirmed = { ...model.defaults };
-    state.draft = { ...model.defaults };
-    role("settings-status").textContent = "";
-    answer.value = question().initialAnswer ?? "";
-    setHint(false);
-    renderSettings();
-    renderUser();
-    renderExercise();
-    renderProgress();
-    emit("change_user", eventContext());
-  });
+  action("confirm").addEventListener("click", () => send("confirm_settings", draftSettings));
+  action("reset").addEventListener("click", () => send("reset_settings"));
+  action("next-day").addEventListener("click", () => send("next_day"));
+  userSelect.addEventListener("change", () => send("change_user", { targetUserId: userSelect.value }));
 
-  answer.value = question().initialAnswer ?? "";
-  renderNavigation();
-  renderExercise();
-  renderProgress();
-  renderUser();
-  renderSettings();
+  render();
+  return (updated) => {
+    if (pending && updated.requestId < pending.requestId) return;
+    const acknowledged = pending;
+    pending = null;
+    model = updated;
+    if (["change_user", "confirm_settings", "reset_settings", "next_day"].includes(acknowledged?.name)) {
+      draftSettings = { ...model.settings.confirmed };
+    }
+    if (["next_question", "skip_question"].includes(acknowledged?.name)) drafts.delete(acknowledged.key);
+    if (acknowledged?.name === "next_day") drafts.clear();
+    render();
+    if (route !== "practice" || acknowledged?.route !== route || acknowledged.mode !== mode) return;
+    if (acknowledged.name === "check_answer" && current().feedback) check.focus();
+    if (["next_question", "skip_question"].includes(acknowledged.name) && current().question) answer.focus();
+  };
 }
 
 function setDesktopDisplayHeight(root) {
@@ -322,7 +288,7 @@ function setDesktopDisplayHeight(root) {
 
 export default function mount({ parentElement, data, setTriggerValue }) {
   const root = parentElement.querySelector(".practice-demo");
-  if (!root || data?.schemaVersion !== 1) return;
+  if (!root || data?.schemaVersion !== SCHEMA_VERSION) return;
   root.practiceEmit = (event) => setTriggerValue("event", event);
   for (const key of THEME_KEYS) {
     const color = data.theme?.[key];
@@ -334,10 +300,8 @@ export default function mount({ parentElement, data, setTriggerValue }) {
       element.style.setProperty("--icon", `url("${src}")`);
     }
   }
-  if (!root.practiceInitialized) {
-    initialize(root, data.practice);
-    root.practiceInitialized = true;
-  }
+  if (root.updatePractice) root.updatePractice(data.practice);
+  else root.updatePractice = initialize(root, data.practice);
 
   return setDesktopDisplayHeight(root);
 }

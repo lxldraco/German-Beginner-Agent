@@ -1,13 +1,13 @@
-"""Versioned boundary between the Streamlit component and a future backend."""
+"""Versioned boundary between the Streamlit component and Agent Core."""
 
 from typing import Any
 
+SCHEMA_VERSION = 2
 EVENTS = {
     "check_answer",
     "skip_question",
     "next_question",
     "toggle_bookmark",
-    "toggle_hint",
     "change_user",
     "confirm_settings",
     "reset_settings",
@@ -16,11 +16,11 @@ EVENTS = {
 
 
 def parse_event(value: Any) -> dict[str, Any] | None:
-    """Accept an event envelope and keep its JSON payload intact."""
-    if not isinstance(value, dict) or value.get("schemaVersion") != 1:
+    """Accept a versioned event envelope with a positive request ID."""
+    if not isinstance(value, dict) or value.get("schemaVersion") != SCHEMA_VERSION:
         return None
-    name = value.get("name")
-    payload = value.get("payload")
-    if not isinstance(name, str) or name not in EVENTS or not isinstance(payload, dict):
+    request_id, name, payload = value.get("requestId"), value.get("name"), value.get("payload")
+    if (type(request_id) is not int or not 1 <= request_id <= 2**53 - 1
+            or not isinstance(name, str) or name not in EVENTS or not isinstance(payload, dict)):
         return None
-    return {"schemaVersion": 1, "name": name, "payload": payload}
+    return {"requestId": request_id, "name": name, "payload": payload}

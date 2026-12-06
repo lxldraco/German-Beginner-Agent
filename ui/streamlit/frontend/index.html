@@ -14,7 +14,7 @@
       <header class="page-heading"><h1 data-role="title">Practice</h1><span class="level" data-role="level">A1</span></header>
       <div class="segmented segmented-strong module-tabs" role="tablist" aria-label="Practice modules">
         <button type="button" id="practice-tab-vocabulary" class="button button-active" data-module="vocabulary" role="tab" aria-selected="true" aria-controls="practice-module-content">Vocabulary</button>
-        <button type="button" id="practice-tab-dialog" class="button" data-module="dialog" role="tab" aria-selected="false" aria-controls="practice-module-content" tabindex="-1">Dialog</button>
+        <button type="button" id="practice-tab-dialogue" class="button" data-module="dialogue" role="tab" aria-selected="false" aria-controls="practice-module-content" tabindex="-1">Dialog</button>
         <button type="button" id="practice-tab-grammar" class="button" data-module="grammar" role="tab" aria-selected="false" aria-controls="practice-module-content" tabindex="-1">Grammar</button>
       </div>
 
@@ -27,7 +27,7 @@
           </div>
           <form data-role="answer-form">
             <div class="answer-row">
-              <input class="answer" data-role="answer" aria-label="German answer" autocomplete="off" spellcheck="false">
+              <input class="answer" data-role="answer" aria-label="German answer" maxlength="300" autocomplete="off" spellcheck="false">
               <button type="button" class="icon-button" data-action="bookmark" aria-label="Bookmark question" aria-pressed="false"><span class="icon" data-icon="bookmark" aria-hidden="true"></span></button>
             </div>
             <button type="button" class="hint" data-action="hint" aria-expanded="false" aria-controls="practice-hint">Hint<span class="icon" data-icon="hint-hidden" aria-hidden="true"></span></button>
@@ -49,6 +49,7 @@
             <h3>Total Accuracy</h3>
             <strong data-role="total-accuracy"></strong>
             <div class="accuracy-grid" data-role="session-accuracy"></div>
+            <p class="checkpoint" data-role="checkpoint" hidden></p>
           </div>
         </section>
       </div>

@@ -1,21 +1,26 @@
 # Agent Core integration
 
-Streamlit mounts the practice component with a versioned JSON object. Version 1 has `schemaVersion`, `practice`, `theme` and `icons` fields. The current source for the `practice` shape is `ui/streamlit/demo.json`.
+The Streamlit entry point keeps one `PracticeSession` per session. It adapts the v0.3 JSON exercise bank and Agent Core to the three practice tabs. Each sample learner has a separate temporary data directory. Python selects and grades questions, tracks history, computes progress and generates the next day's plan. Bookmarks persist within a sample learner's session.
 
-Each practice interaction emits an event through the Streamlit component trigger. The Python entry point validates the version, event name and payload shape, then places the most recent event in `st.session_state["practice_last_event"]` for the current session.
+The component receives a version 2 model with `schemaVersion`, `practice`, `theme` and `icons`. `practice` holds the current question and progress for each module, the active learner, settings and the last request ID. Reference answers and explanations are sent after the backend records a submission.
+
+The JavaScript component sends events through the Streamlit trigger. For example:
 
 ```json
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
+  "requestId": 1,
   "name": "check_answer",
   "payload": {
     "userId": "alex",
-    "day": 2,
-    "questionId": "door",
+    "day": 1,
+    "questionId": "voc_2caadda288041fed",
     "module": "vocabulary",
     "answer": "die Tuer"
   }
 }
 ```
 
-`ui/streamlit/interface.py` lists the supported event names. The demo currently evaluates and advances questions in the browser. When connecting Agent Core, call the backend from the Streamlit callback and use its responses to update the practice state. Treat browser events as untrusted input and keep answer keys server-side when switching to real learner data.
+The callback checks the envelope, then validates the active learner, day and question before applying the event. The returned model acknowledges that request ID. Tab navigation, answer drafts and hint visibility are handled in the component. The web demo uses one submission per item. The Agent Core's existing command flow still supports retrying a wrong answer before advancing.
+
+See [the integration notes](../V0.3_INTEGRATION_DEFAULTS.md) for settings, practice rules and pending product decisions.

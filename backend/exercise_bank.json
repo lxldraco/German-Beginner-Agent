@@ -1,0 +1,2022 @@
+{
+  "schema_version": 1,
+  "exercises": [
+    {
+      "prompt": "Translate 'the door' into German (include the definite article).",
+      "answers": [
+        "die Tür"
+      ],
+      "hint": "Article: die; the noun begins with T.",
+      "explanation": "The German noun with its article is die Tür.",
+      "id": "voc_2caadda288041fed",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "What is the German word for 'apple', including its article?",
+      "answers": [
+        "der Apfel"
+      ],
+      "hint": "It starts with 'der'.",
+      "explanation": "'Apfel' is masculine: der Apfel.",
+      "id": "voc_adc86505c4f4a183",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the train' into German.",
+      "answers": [
+        "der Zug"
+      ],
+      "hint": "The noun begins with Z.",
+      "explanation": "The German noun for train is der Zug.",
+      "id": "voc_2a3b47a489e18373",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Complete the reply: Guten Morgen! — Guten ___!",
+      "answers": [
+        "Morgen",
+        "Guten Morgen"
+      ],
+      "hint": "Repeat the morning greeting.",
+      "explanation": "Guten Morgen means 'good morning'.",
+      "id": "dia_b61b79ff85628fea",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "How do you say 'Thank you' in German?",
+      "answers": [
+        "Danke",
+        "Danke schön",
+        "Dankeschön",
+        "Vielen Dank"
+      ],
+      "hint": "It begins with D (or you can use Vielen Dank).",
+      "explanation": "Danke and Vielen Dank are common ways to thank someone.",
+      "id": "dia_a3fdac402faa4bfc",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Fill in the blank: Ich ___ aus China. (kommen)",
+      "answers": [
+        "komme",
+        "Ich komme aus China"
+      ],
+      "hint": "For ich, the verb ending is usually -e.",
+      "explanation": "Ich komme aus China means 'I come from China'.",
+      "id": "gra_b22c6258e64b39f6",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Choose the correct article: ___ Schule (der/die/das)",
+      "answers": [
+        "die",
+        "die Schule"
+      ],
+      "hint": "Schule is feminine.",
+      "explanation": "Use die with the feminine noun Schule.",
+      "id": "gra_82c750fd3e4182da",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the book' into German (include the definite article).",
+      "answers": [
+        "das Buch"
+      ],
+      "hint": "Article: das; the noun begins with B.",
+      "explanation": "The German noun with its article is das Buch.",
+      "id": "voc_fa79ee32679a2109",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the table' into German (include the definite article).",
+      "answers": [
+        "der Tisch"
+      ],
+      "hint": "Article: der; the noun begins with T.",
+      "explanation": "The German noun with its article is der Tisch.",
+      "id": "voc_6033e40b63b791b4",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the chair' into German (include the definite article).",
+      "answers": [
+        "der Stuhl"
+      ],
+      "hint": "Article: der; the noun begins with S.",
+      "explanation": "The German noun with its article is der Stuhl.",
+      "id": "voc_25b30cc0a0353fd0",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the window' into German (include the definite article).",
+      "answers": [
+        "das Fenster"
+      ],
+      "hint": "Article: das; the noun begins with F.",
+      "explanation": "The German noun with its article is das Fenster.",
+      "id": "voc_8fb3622506c13947",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the house' into German (include the definite article).",
+      "answers": [
+        "das Haus"
+      ],
+      "hint": "Article: das; the noun begins with H.",
+      "explanation": "The German noun with its article is das Haus.",
+      "id": "voc_da0479de401a120d",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the water' into German (include the definite article).",
+      "answers": [
+        "das Wasser"
+      ],
+      "hint": "Article: das; the noun begins with W.",
+      "explanation": "The German noun with its article is das Wasser.",
+      "id": "voc_42e8d53b49f623a0",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the milk' into German (include the definite article).",
+      "answers": [
+        "die Milch"
+      ],
+      "hint": "Article: die; the noun begins with M.",
+      "explanation": "The German noun with its article is die Milch.",
+      "id": "voc_9fc1dade12b7142d",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the bread' into German (include the definite article).",
+      "answers": [
+        "das Brot"
+      ],
+      "hint": "Article: das; the noun begins with B.",
+      "explanation": "The German noun with its article is das Brot.",
+      "id": "voc_b4c4f7d12c92b536",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the cheese' into German (include the definite article).",
+      "answers": [
+        "der Käse"
+      ],
+      "hint": "Article: der; the noun begins with K.",
+      "explanation": "The German noun with its article is der Käse.",
+      "id": "voc_b1a9f40583caa1ee",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the banana' into German (include the definite article).",
+      "answers": [
+        "die Banane"
+      ],
+      "hint": "Article: die; the noun begins with B.",
+      "explanation": "The German noun with its article is die Banane.",
+      "id": "voc_9734287e51b2c1ce",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the potato' into German (include the definite article).",
+      "answers": [
+        "die Kartoffel"
+      ],
+      "hint": "Article: die; the noun begins with K.",
+      "explanation": "The German noun with its article is die Kartoffel.",
+      "id": "voc_fb253313b6a87ded",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the tomato' into German (include the definite article).",
+      "answers": [
+        "die Tomate"
+      ],
+      "hint": "Article: die; the noun begins with T.",
+      "explanation": "The German noun with its article is die Tomate.",
+      "id": "voc_504e9494ce15423b",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the egg' into German (include the definite article).",
+      "answers": [
+        "das Ei"
+      ],
+      "hint": "Article: das; the noun begins with E.",
+      "explanation": "The German noun with its article is das Ei.",
+      "id": "voc_fe7af7e712d0c71c",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the coffee' into German (include the definite article).",
+      "answers": [
+        "der Kaffee"
+      ],
+      "hint": "Article: der; the noun begins with K.",
+      "explanation": "The German noun with its article is der Kaffee.",
+      "id": "voc_daddfe0bff55ac28",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the tea' into German (include the definite article).",
+      "answers": [
+        "der Tee"
+      ],
+      "hint": "Article: der; the noun begins with T.",
+      "explanation": "The German noun with its article is der Tee.",
+      "id": "voc_d1e31354281153b8",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the soup' into German (include the definite article).",
+      "answers": [
+        "die Suppe"
+      ],
+      "hint": "Article: die; the noun begins with S.",
+      "explanation": "The German noun with its article is die Suppe.",
+      "id": "voc_9bf45c017809b437",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the rice' into German (include the definite article).",
+      "answers": [
+        "der Reis"
+      ],
+      "hint": "Article: der; the noun begins with R.",
+      "explanation": "The German noun with its article is der Reis.",
+      "id": "voc_dc9718a07059f8fe",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the dog' into German (include the definite article).",
+      "answers": [
+        "der Hund"
+      ],
+      "hint": "Article: der; the noun begins with H.",
+      "explanation": "The German noun with its article is der Hund.",
+      "id": "voc_54134b26faa445ac",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the cat' into German (include the definite article).",
+      "answers": [
+        "die Katze"
+      ],
+      "hint": "Article: die; the noun begins with K.",
+      "explanation": "The German noun with its article is die Katze.",
+      "id": "voc_1e5f483efb6bfc66",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the bird' into German (include the definite article).",
+      "answers": [
+        "der Vogel"
+      ],
+      "hint": "Article: der; the noun begins with V.",
+      "explanation": "The German noun with its article is der Vogel.",
+      "id": "voc_cbba03bd8a420427",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the fish' into German (include the definite article).",
+      "answers": [
+        "der Fisch"
+      ],
+      "hint": "Article: der; the noun begins with F.",
+      "explanation": "The German noun with its article is der Fisch.",
+      "id": "voc_533db32ccdbf3546",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the school' into German (include the definite article).",
+      "answers": [
+        "die Schule"
+      ],
+      "hint": "Article: die; the noun begins with S.",
+      "explanation": "The German noun with its article is die Schule.",
+      "id": "voc_be26485df9d7cece",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the teacher (male)' into German (include the definite article).",
+      "answers": [
+        "der Lehrer"
+      ],
+      "hint": "Article: der; the noun begins with L.",
+      "explanation": "The German noun with its article is der Lehrer.",
+      "id": "voc_6fc438f67805a142",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the student (female, university)' into German (include the definite article).",
+      "answers": [
+        "die Studentin"
+      ],
+      "hint": "Article: die; the noun begins with S.",
+      "explanation": "The German noun with its article is die Studentin.",
+      "id": "voc_90c399b3b5c4ef0b",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the pen' into German (include the definite article).",
+      "answers": [
+        "der Stift"
+      ],
+      "hint": "Article: der; the noun begins with S.",
+      "explanation": "The German noun with its article is der Stift.",
+      "id": "voc_fe746ecb0e095a16",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the bag' into German (include the definite article).",
+      "answers": [
+        "die Tasche"
+      ],
+      "hint": "Article: die; the noun begins with T.",
+      "explanation": "The German noun with its article is die Tasche.",
+      "id": "voc_3a37a8a059b99fbb",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the computer' into German (include the definite article).",
+      "answers": [
+        "der Computer"
+      ],
+      "hint": "Article: der; the noun begins with C.",
+      "explanation": "The German noun with its article is der Computer.",
+      "id": "voc_4014f3e077733b2b",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the phone (mobile)' into German (include the definite article).",
+      "answers": [
+        "das Handy"
+      ],
+      "hint": "Article: das; the noun begins with H.",
+      "explanation": "The German noun with its article is das Handy.",
+      "id": "voc_1c9991435556d865",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the clock' into German (include the definite article).",
+      "answers": [
+        "die Uhr"
+      ],
+      "hint": "Article: die; the noun begins with U.",
+      "explanation": "The German noun with its article is die Uhr.",
+      "id": "voc_d3d63269a3e0fdb4",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the day' into German (include the definite article).",
+      "answers": [
+        "der Tag"
+      ],
+      "hint": "Article: der; the noun begins with T.",
+      "explanation": "The German noun with its article is der Tag.",
+      "id": "voc_e8277d4e628cb29d",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the week' into German (include the definite article).",
+      "answers": [
+        "die Woche"
+      ],
+      "hint": "Article: die; the noun begins with W.",
+      "explanation": "The German noun with its article is die Woche.",
+      "id": "voc_5490ce7f4329d6a2",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the month' into German (include the definite article).",
+      "answers": [
+        "der Monat"
+      ],
+      "hint": "Article: der; the noun begins with M.",
+      "explanation": "The German noun with its article is der Monat.",
+      "id": "voc_747b821efd6f7e40",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the year' into German (include the definite article).",
+      "answers": [
+        "das Jahr"
+      ],
+      "hint": "Article: das; the noun begins with J.",
+      "explanation": "The German noun with its article is das Jahr.",
+      "id": "voc_94998549660f8619",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the morning (noun)' into German (include the definite article).",
+      "answers": [
+        "der Morgen"
+      ],
+      "hint": "Article: der; the noun begins with M.",
+      "explanation": "The German noun with its article is der Morgen.",
+      "id": "voc_871ed46ae22e1630",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the evening' into German (include the definite article).",
+      "answers": [
+        "der Abend"
+      ],
+      "hint": "Article: der; the noun begins with A.",
+      "explanation": "The German noun with its article is der Abend.",
+      "id": "voc_a13d3f08d0a97c8b",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the night' into German (include the definite article).",
+      "answers": [
+        "die Nacht"
+      ],
+      "hint": "Article: die; the noun begins with N.",
+      "explanation": "The German noun with its article is die Nacht.",
+      "id": "voc_271233cafd3ef5fd",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the city' into German (include the definite article).",
+      "answers": [
+        "die Stadt"
+      ],
+      "hint": "Article: die; the noun begins with S.",
+      "explanation": "The German noun with its article is die Stadt.",
+      "id": "voc_99926a6aa73a38fe",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the street' into German (include the definite article).",
+      "answers": [
+        "die Straße"
+      ],
+      "hint": "Article: die; the noun begins with S.",
+      "explanation": "The German noun with its article is die Straße.",
+      "id": "voc_a22560b2145b49da",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the station (railway)' into German (include the definite article).",
+      "answers": [
+        "der Bahnhof"
+      ],
+      "hint": "Article: der; the noun begins with B.",
+      "explanation": "The German noun with its article is der Bahnhof.",
+      "id": "voc_a91ff7d5388296e5",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the bus' into German (include the definite article).",
+      "answers": [
+        "der Bus"
+      ],
+      "hint": "Article: der; the noun begins with B.",
+      "explanation": "The German noun with its article is der Bus.",
+      "id": "voc_f643d5c59591e2a6",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the bicycle' into German (include the definite article).",
+      "answers": [
+        "das Fahrrad"
+      ],
+      "hint": "Article: das; the noun begins with F.",
+      "explanation": "The German noun with its article is das Fahrrad.",
+      "id": "voc_f2cf7def97fc9d2f",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the car' into German (include the definite article).",
+      "answers": [
+        "das Auto"
+      ],
+      "hint": "Article: das; the noun begins with A.",
+      "explanation": "The German noun with its article is das Auto.",
+      "id": "voc_bbd314f247be4b6c",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the ticket (admission)' into German (include the definite article).",
+      "answers": [
+        "die Eintrittskarte"
+      ],
+      "hint": "Article: die; the noun begins with E.",
+      "explanation": "The German noun with its article is die Eintrittskarte.",
+      "id": "voc_dec71c12053b56a2",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the airport' into German (include the definite article).",
+      "answers": [
+        "der Flughafen"
+      ],
+      "hint": "Article: der; the noun begins with F.",
+      "explanation": "The German noun with its article is der Flughafen.",
+      "id": "voc_3d3454a70529b312",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the supermarket' into German (include the definite article).",
+      "answers": [
+        "der Supermarkt"
+      ],
+      "hint": "Article: der; the noun begins with S.",
+      "explanation": "The German noun with its article is der Supermarkt.",
+      "id": "voc_d2507d94395c1f74",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the hospital' into German (include the definite article).",
+      "answers": [
+        "das Krankenhaus"
+      ],
+      "hint": "Article: das; the noun begins with K.",
+      "explanation": "The German noun with its article is das Krankenhaus.",
+      "id": "voc_150ae1d0c2c78737",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Translate 'the pharmacy' into German (include the definite article).",
+      "answers": [
+        "die Apotheke"
+      ],
+      "hint": "Article: die; the noun begins with A.",
+      "explanation": "The German noun with its article is die Apotheke.",
+      "id": "voc_fd9e0886c9d85ddf",
+      "mode": "vocabulary",
+      "level": "A1",
+      "topic": "articles and nouns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Complete: Guten ___! (Good evening)",
+      "answers": [
+        "Abend",
+        "Guten Abend"
+      ],
+      "hint": "The noun means evening.",
+      "explanation": "Guten Abend is an evening greeting.",
+      "id": "dia_6d777b47914ecee5",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Complete: Gute ___! (Good night)",
+      "answers": [
+        "Nacht",
+        "Gute Nacht"
+      ],
+      "hint": "Use the word for night.",
+      "explanation": "Gute Nacht is used before bedtime.",
+      "id": "dia_6d2853bee97fe355",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Goodbye' formally.",
+      "answers": [
+        "Auf Wiedersehen"
+      ],
+      "hint": "Two words, starting with Auf.",
+      "explanation": "Auf Wiedersehen is a polite farewell.",
+      "id": "dia_e618107ece6673c9",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'See you later'.",
+      "answers": [
+        "Bis später"
+      ],
+      "hint": "Start with Bis.",
+      "explanation": "Bis später means see you later.",
+      "id": "dia_87708d46ae4b6aeb",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Reply to Danke with 'You're welcome'.",
+      "answers": [
+        "Bitte",
+        "Bitte schön",
+        "Bitteschön",
+        "Gern geschehen",
+        "Gerne"
+      ],
+      "hint": "Use Bitte or Gern.",
+      "explanation": "Bitte and Gern geschehen are polite replies.",
+      "id": "dia_d4a40e0a72ef438e",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Excuse me' in one word.",
+      "answers": [
+        "Entschuldigung"
+      ],
+      "hint": "It starts with Ent-.",
+      "explanation": "Entschuldigung means excuse me or sorry.",
+      "id": "dia_097eaba530cc2979",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask informally 'How are you?'",
+      "answers": [
+        "Wie geht es dir",
+        "Wie geht's dir",
+        "Wie geht es dir denn"
+      ],
+      "hint": "Use dir for a familiar person.",
+      "explanation": "Wie geht es dir? is informal.",
+      "id": "dia_4812c5bd02a29c61",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask formally 'How are you?'",
+      "answers": [
+        "Wie geht es Ihnen",
+        "Wie geht's Ihnen"
+      ],
+      "hint": "Use Ihnen.",
+      "explanation": "Ihnen is the formal dative pronoun.",
+      "id": "dia_d782b7d4cf265996",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am fine'.",
+      "answers": [
+        "Mir geht es gut",
+        "Mir geht's gut",
+        "Es geht mir gut"
+      ],
+      "hint": "Start with Mir.",
+      "explanation": "Mir geht es gut expresses how you feel.",
+      "id": "dia_dcec0e118613639c",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'My name is Anna'.",
+      "answers": [
+        "Ich heiße Anna",
+        "Mein Name ist Anna"
+      ],
+      "hint": "Use heißen or Name.",
+      "explanation": "Ich heiße introduces your name.",
+      "id": "dia_faca2a242cb9985a",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask informally 'What is your name?'",
+      "answers": [
+        "Wie heißt du",
+        "Wie ist dein Name"
+      ],
+      "hint": "Use du.",
+      "explanation": "Wie heißt du? asks a familiar person's name.",
+      "id": "dia_43f0e617b88cb268",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask formally 'What is your name?'",
+      "answers": [
+        "Wie heißen Sie",
+        "Wie ist Ihr Name"
+      ],
+      "hint": "Use Sie.",
+      "explanation": "Wie heißen Sie? is the formal version.",
+      "id": "dia_8de0c43f642c3762",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I come from Germany'.",
+      "answers": [
+        "Ich komme aus Deutschland"
+      ],
+      "hint": "Use aus for origin.",
+      "explanation": "Aus Deutschland means from Germany.",
+      "id": "dia_99a737ced663a940",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask formally 'Where are you from?'",
+      "answers": [
+        "Woher kommen Sie"
+      ],
+      "hint": "Use woher.",
+      "explanation": "Woher asks about origin.",
+      "id": "dia_3ab0adae21f3d5d5",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I live in Berlin'.",
+      "answers": [
+        "Ich wohne in Berlin",
+        "Ich lebe in Berlin"
+      ],
+      "hint": "Use wohnen or leben.",
+      "explanation": "In Berlin expresses location.",
+      "id": "dia_443ecb86dfed75b4",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask 'Where is the station?'",
+      "answers": [
+        "Wo ist der Bahnhof",
+        "Wo befindet sich der Bahnhof"
+      ],
+      "hint": "Use wo.",
+      "explanation": "Wo ist ...? asks about a location.",
+      "id": "dia_2abe63cc7d257dd4",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I don't understand'.",
+      "answers": [
+        "Ich verstehe nicht",
+        "Ich verstehe es nicht",
+        "Das verstehe ich nicht"
+      ],
+      "hint": "Use verstehen and nicht.",
+      "explanation": "Nicht negates verstehen.",
+      "id": "dia_fe2b520b1f1f8070",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask for help formally: 'Can you help me?'",
+      "answers": [
+        "Können Sie mir helfen"
+      ],
+      "hint": "Use mir with helfen.",
+      "explanation": "Helfen takes the dative mir.",
+      "id": "dia_566d439efa030494",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Please speak slowly' formally.",
+      "answers": [
+        "Sprechen Sie bitte langsam",
+        "Bitte sprechen Sie langsam"
+      ],
+      "hint": "Use langsam.",
+      "explanation": "Bitte softens the request.",
+      "id": "dia_53170b9b64e45dda",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask formally 'Can you repeat that?'",
+      "answers": [
+        "Können Sie das wiederholen"
+      ],
+      "hint": "Use wiederholen.",
+      "explanation": "Wiederholen means repeat.",
+      "id": "dia_f92a3f426b371042",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I speak a little German'.",
+      "answers": [
+        "Ich spreche ein bisschen Deutsch",
+        "Ich spreche etwas Deutsch"
+      ],
+      "hint": "Use ein bisschen.",
+      "explanation": "Ein bisschen means a little.",
+      "id": "dia_2c29d6eb8612a838",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask 'How much does it cost?'",
+      "answers": [
+        "Wie viel kostet es",
+        "Wie viel kostet das",
+        "Was kostet das",
+        "Was kostet es"
+      ],
+      "hint": "Use kosten.",
+      "explanation": "Wie viel asks about quantity or price.",
+      "id": "dia_eeab3c8e9732047b",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Order: 'I would like a coffee'.",
+      "answers": [
+        "Ich möchte einen Kaffee",
+        "Ich hätte gern einen Kaffee",
+        "Ich hätte gerne einen Kaffee"
+      ],
+      "hint": "Kaffee takes einen here.",
+      "explanation": "Möchte is a polite way to order.",
+      "id": "dia_57b8a3616c255396",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask for the bill: 'The bill, please'.",
+      "answers": [
+        "Die Rechnung bitte",
+        "Bitte die Rechnung",
+        "Die Rechnung, bitte"
+      ],
+      "hint": "Use Rechnung.",
+      "explanation": "Rechnung means bill.",
+      "id": "dia_be65caa8b6153d9a",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am hungry'.",
+      "answers": [
+        "Ich habe Hunger"
+      ],
+      "hint": "Use haben.",
+      "explanation": "German expresses hunger with haben.",
+      "id": "dia_13243ab71b158e9c",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am thirsty'.",
+      "answers": [
+        "Ich habe Durst"
+      ],
+      "hint": "Use haben.",
+      "explanation": "Durst means thirst.",
+      "id": "dia_0506790a420b2c46",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am tired'.",
+      "answers": [
+        "Ich bin müde"
+      ],
+      "hint": "Use sein.",
+      "explanation": "Müde means tired.",
+      "id": "dia_3d10ff7bd870230d",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask 'What time is it?'",
+      "answers": [
+        "Wie spät ist es",
+        "Wie viel Uhr ist es"
+      ],
+      "hint": "Use spät or Uhr.",
+      "explanation": "Both forms ask the time.",
+      "id": "dia_4b0a2c94a1c8699d",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'See you tomorrow'.",
+      "answers": [
+        "Bis morgen"
+      ],
+      "hint": "Use morgen.",
+      "explanation": "Bis morgen is a farewell.",
+      "id": "dia_f7aab06b92170f6b",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Happy birthday!'",
+      "answers": [
+        "Alles Gute zum Geburtstag",
+        "Herzlichen Glückwunsch zum Geburtstag"
+      ],
+      "hint": "Use Geburtstag.",
+      "explanation": "Both are birthday wishes.",
+      "id": "dia_86d453de4f4db4fd",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Good luck!'",
+      "answers": [
+        "Viel Glück"
+      ],
+      "hint": "Use Glück.",
+      "explanation": "Viel Glück wishes someone luck.",
+      "id": "dia_62081a8353cb8300",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Get well soon!'",
+      "answers": [
+        "Gute Besserung"
+      ],
+      "hint": "Use Besserung.",
+      "explanation": "Gute Besserung is a recovery wish.",
+      "id": "dia_6de0857a9f6bf8ac",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Have a nice weekend!'",
+      "answers": [
+        "Schönes Wochenende",
+        "Ein schönes Wochenende",
+        "Ich wünsche dir ein schönes Wochenende",
+        "Ich wünsche Ihnen ein schönes Wochenende"
+      ],
+      "hint": "Use Wochenende.",
+      "explanation": "Schönes Wochenende is a common wish.",
+      "id": "dia_ba498fc7b06ca2da",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'No problem'.",
+      "answers": [
+        "Kein Problem"
+      ],
+      "hint": "Use kein.",
+      "explanation": "Kein negates a noun without a definite article.",
+      "id": "dia_cd3c398dee04c4e7",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Of course'.",
+      "answers": [
+        "Natürlich",
+        "Klar",
+        "Selbstverständlich"
+      ],
+      "hint": "One-word replies are fine.",
+      "explanation": "Natürlich and Klar express agreement.",
+      "id": "dia_d209e7ea713bcd43",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Maybe'.",
+      "answers": [
+        "Vielleicht"
+      ],
+      "hint": "It begins with V.",
+      "explanation": "Vielleicht expresses uncertainty.",
+      "id": "dia_f06d2b476ac7a7df",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I don't know'.",
+      "answers": [
+        "Ich weiß nicht",
+        "Ich weiß es nicht"
+      ],
+      "hint": "Use weiß.",
+      "explanation": "Weiß is the ich-form of wissen.",
+      "id": "dia_6a6d6bb93f546d1e",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask 'Where is the toilet?'",
+      "answers": [
+        "Wo ist die Toilette",
+        "Wo sind die Toiletten",
+        "Wo befindet sich die Toilette"
+      ],
+      "hint": "Use Toilette.",
+      "explanation": "Wo questions ask location.",
+      "id": "dia_e302a06899230ab7",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I need a ticket'.",
+      "answers": [
+        "Ich brauche eine Fahrkarte",
+        "Ich brauche ein Ticket"
+      ],
+      "hint": "Use brauchen.",
+      "explanation": "Fahrkarte is a travel ticket.",
+      "id": "dia_bde148fe98ac91ac",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask 'Is this seat free?'",
+      "answers": [
+        "Ist dieser Platz frei",
+        "Ist der Platz frei",
+        "Ist hier noch frei"
+      ],
+      "hint": "Use frei.",
+      "explanation": "Frei means available here.",
+      "id": "dia_ace6f6a3b4bb7a2f",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I have an appointment'.",
+      "answers": [
+        "Ich habe einen Termin"
+      ],
+      "hint": "Use Termin.",
+      "explanation": "Termin is masculine, hence einen.",
+      "id": "dia_5e0265b191ceba90",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am learning German'.",
+      "answers": [
+        "Ich lerne Deutsch"
+      ],
+      "hint": "Use lernen.",
+      "explanation": "Lernen means learn.",
+      "id": "dia_3f83b297dea3caa7",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am a student' (female, university).",
+      "answers": [
+        "Ich bin Studentin",
+        "Ich bin eine Studentin"
+      ],
+      "hint": "Use Studentin.",
+      "explanation": "German often omits the article with professions.",
+      "id": "dia_f394087e2f17716c",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am 20 years old'.",
+      "answers": [
+        "Ich bin 20 Jahre alt",
+        "Ich bin zwanzig Jahre alt"
+      ],
+      "hint": "Use bin and alt.",
+      "explanation": "German expresses age with sein.",
+      "id": "dia_3e7b05148f90d995",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I like music'.",
+      "answers": [
+        "Ich mag Musik",
+        "Ich höre gern Musik",
+        "Ich höre gerne Musik"
+      ],
+      "hint": "Use mag or gern.",
+      "explanation": "Mag expresses liking.",
+      "id": "dia_b6f20fb822916513",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ask informally 'Do you have time?'",
+      "answers": [
+        "Hast du Zeit"
+      ],
+      "hint": "Use hast.",
+      "explanation": "Hast is the du-form of haben.",
+      "id": "dia_1327e9e646aa0fe5",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'I am sorry'.",
+      "answers": [
+        "Es tut mir leid",
+        "Tut mir leid",
+        "Entschuldigung"
+      ],
+      "hint": "Use leid.",
+      "explanation": "Es tut mir leid is an apology.",
+      "id": "dia_72d60ed0aa479c6f",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Say 'Welcome!'",
+      "answers": [
+        "Willkommen",
+        "Herzlich willkommen"
+      ],
+      "hint": "Use willkommen.",
+      "explanation": "Herzlich willkommen is a warm welcome.",
+      "id": "dia_12d8e2e8bdd37776",
+      "mode": "dialogue",
+      "level": "A1",
+      "topic": "everyday expressions",
+      "source": "curated"
+    },
+    {
+      "prompt": "Du ___ in Berlin. (wohnen)",
+      "answers": [
+        "wohnst",
+        "Du wohnst in Berlin"
+      ],
+      "hint": "du → -st",
+      "explanation": "Du wohnst in Berlin.",
+      "id": "gra_8da00e29a107251b",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Er ___ Deutsch. (lernen)",
+      "answers": [
+        "lernt",
+        "Er lernt Deutsch"
+      ],
+      "hint": "er → -t",
+      "explanation": "Er lernt Deutsch.",
+      "id": "gra_2e0ad04cdaa0566b",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wir ___ Musik. (hören)",
+      "answers": [
+        "hören",
+        "Wir hören Musik"
+      ],
+      "hint": "wir → -en",
+      "explanation": "Wir hören Musik.",
+      "id": "gra_ddb18fc6ab77b07f",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ihr ___ Fußball. (spielen)",
+      "answers": [
+        "spielt",
+        "Ihr spielt Fußball"
+      ],
+      "hint": "ihr → -t",
+      "explanation": "Ihr spielt Fußball.",
+      "id": "gra_83471ffe73425fb0",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Sie (they) ___ in Bonn. (arbeiten)",
+      "answers": [
+        "arbeiten",
+        "Sie arbeiten in Bonn"
+      ],
+      "hint": "sie (plural) → -en",
+      "explanation": "Sie arbeiten in Bonn.",
+      "id": "gra_e52ac407720bf5e7",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich ___ müde. (sein)",
+      "answers": [
+        "bin",
+        "Ich bin müde"
+      ],
+      "hint": "Irregular form of sein.",
+      "explanation": "Ich bin müde.",
+      "id": "gra_3eaa46a07138b774",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Du ___ nett. (sein)",
+      "answers": [
+        "bist",
+        "Du bist nett"
+      ],
+      "hint": "Irregular du-form.",
+      "explanation": "Du bist nett.",
+      "id": "gra_1f25a00a76252e9f",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Er ___ zu Hause. (sein)",
+      "answers": [
+        "ist",
+        "Er ist zu Hause"
+      ],
+      "hint": "Irregular er-form.",
+      "explanation": "Er ist zu Hause.",
+      "id": "gra_dbfe4f10138a2cfd",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wir ___ bereit. (sein)",
+      "answers": [
+        "sind",
+        "Wir sind bereit"
+      ],
+      "hint": "Plural wir-form.",
+      "explanation": "Wir sind bereit.",
+      "id": "gra_fe69385246042ebc",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ihr ___ hier. (sein)",
+      "answers": [
+        "seid",
+        "Ihr seid hier"
+      ],
+      "hint": "Irregular ihr-form.",
+      "explanation": "Ihr seid hier.",
+      "id": "gra_ac59d8e16f6b7063",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich ___ ein Buch. (haben)",
+      "answers": [
+        "habe",
+        "Ich habe ein Buch"
+      ],
+      "hint": "ich → habe",
+      "explanation": "Ich habe ein Buch.",
+      "id": "gra_bb2a9fa58486fc5f",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Du ___ Hunger. (haben)",
+      "answers": [
+        "hast",
+        "Du hast Hunger"
+      ],
+      "hint": "du → hast",
+      "explanation": "Du hast Hunger.",
+      "id": "gra_d52ad21a356f2e54",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Sie (she) ___ Durst. (haben)",
+      "answers": [
+        "hat",
+        "Sie hat Durst"
+      ],
+      "hint": "sie (singular) → hat",
+      "explanation": "Sie hat Durst.",
+      "id": "gra_8e942be0fd79b50b",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wir ___ Zeit. (haben)",
+      "answers": [
+        "haben",
+        "Wir haben Zeit"
+      ],
+      "hint": "wir → haben",
+      "explanation": "Wir haben Zeit.",
+      "id": "gra_ba392f9902636c45",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich sehe ___ Hund. (ein/einen/eine)",
+      "answers": [
+        "einen"
+      ],
+      "hint": "Masculine accusative.",
+      "explanation": "Use einen with Hund as the direct object.",
+      "id": "gra_61f3e4ac5250d944",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich kaufe ___ Buch. (ein/einen/eine)",
+      "answers": [
+        "ein"
+      ],
+      "hint": "Neuter accusative.",
+      "explanation": "Use ein with Buch.",
+      "id": "gra_98d5b78c4f77b46b",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich esse ___ Banane. (ein/einen/eine)",
+      "answers": [
+        "eine"
+      ],
+      "hint": "Feminine accusative.",
+      "explanation": "Use eine with Banane.",
+      "id": "gra_16699f33f10fd711",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Das ist ___ Tisch. (ein/einen/eine)",
+      "answers": [
+        "ein"
+      ],
+      "hint": "Masculine nominative.",
+      "explanation": "Use ein with Tisch as a nominative noun.",
+      "id": "gra_433927fda481a9f0",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Das ist ___ Tasche. (ein/einen/eine)",
+      "answers": [
+        "eine"
+      ],
+      "hint": "Feminine nominative.",
+      "explanation": "Use eine with Tasche.",
+      "id": "gra_c60feb7b2aafe668",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich trinke ___ Kaffee. (kein/keinen/keine)",
+      "answers": [
+        "keinen"
+      ],
+      "hint": "Masculine accusative.",
+      "explanation": "Keinen negates masculine Kaffee.",
+      "id": "gra_a1be83230a28bf06",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich habe ___ Zeit. (kein/keinen/keine)",
+      "answers": [
+        "keine"
+      ],
+      "hint": "Feminine accusative.",
+      "explanation": "Keine negates Zeit.",
+      "id": "gra_d6b9f47153a4fb58",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Das ist ___ Problem. (kein/keinen/keine)",
+      "answers": [
+        "kein"
+      ],
+      "hint": "Neuter nominative.",
+      "explanation": "Kein negates Problem.",
+      "id": "gra_f86800959836ea05",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Heute ___ ich Deutsch. (lernen)",
+      "answers": [
+        "lerne"
+      ],
+      "hint": "The finite verb stays in position two.",
+      "explanation": "Heute lerne ich Deutsch.",
+      "id": "gra_722ca5e69722e945",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "verb forms and articles",
+      "source": "curated"
+    },
+    {
+      "prompt": "Morgen ___ wir nach Köln. (fahren)",
+      "answers": [
+        "fahren"
+      ],
+      "hint": "The finite verb comes after Morgen.",
+      "explanation": "Morgen fahren wir nach Köln.",
+      "id": "gra_f3594385eda75761",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wo ___ du? (wohnen)",
+      "answers": [
+        "wohnst"
+      ],
+      "hint": "Question word + finite verb + subject.",
+      "explanation": "Wo wohnst du?",
+      "id": "gra_1da96ebb92828284",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "___ du Deutsch? (sprechen)",
+      "answers": [
+        "Sprichst"
+      ],
+      "hint": "Yes/no question starts with the verb; e → i.",
+      "explanation": "Sprichst du Deutsch?",
+      "id": "gra_efc6c6ba2a4ebf36",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Er ___ ein Buch. (lesen)",
+      "answers": [
+        "liest"
+      ],
+      "hint": "lesen changes e to ie in third person singular.",
+      "explanation": "Er liest ein Buch.",
+      "id": "gra_084a5470f2c046a4",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Du ___ nach Hause. (fahren)",
+      "answers": [
+        "fährst"
+      ],
+      "hint": "fahren takes ä in the du-form.",
+      "explanation": "Du fährst nach Hause.",
+      "id": "gra_875a42fd34c3c9f2",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Sie (she) ___ einen Apfel. (essen)",
+      "answers": [
+        "isst"
+      ],
+      "hint": "essen changes e to i.",
+      "explanation": "Sie isst einen Apfel.",
+      "id": "gra_b080812134f19cee",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich ___ gern schwimmen. (mögen)",
+      "answers": [
+        "mag"
+      ],
+      "hint": "The singular of mögen is irregular.",
+      "explanation": "Ich mag gern schwimmen.",
+      "id": "gra_0f8a1966ebbfc137",
+      "mode": "grammar",
+      "level": "A1",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich ___ einen Tee trinken. (möchten)",
+      "answers": [
+        "möchte"
+      ],
+      "hint": "Use möchte for a polite wish.",
+      "explanation": "Ich möchte einen Tee trinken.",
+      "id": "gra_0c409c92df7c4b5f",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Du ___ hier warten. (müssen)",
+      "answers": [
+        "musst"
+      ],
+      "hint": "müssen → du musst.",
+      "explanation": "Du musst hier warten.",
+      "id": "gra_a158e9483efc17c1",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wir ___ Deutsch lernen. (wollen)",
+      "answers": [
+        "wollen"
+      ],
+      "hint": "wir → wollen.",
+      "explanation": "Wir wollen Deutsch lernen.",
+      "id": "gra_d1aee502e5dda034",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Er ___ gut schwimmen. (können)",
+      "answers": [
+        "kann"
+      ],
+      "hint": "er → kann.",
+      "explanation": "Er kann gut schwimmen.",
+      "id": "gra_31584926ec6d7378",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich stehe um sieben Uhr ___. (aufstehen)",
+      "answers": [
+        "auf"
+      ],
+      "hint": "Move the separable prefix to the end.",
+      "explanation": "Ich stehe um sieben Uhr auf.",
+      "id": "gra_2a5c519a8ba4a95e",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wir kaufen morgen ___. (einkaufen)",
+      "answers": [
+        "ein"
+      ],
+      "hint": "The separable prefix goes at the end.",
+      "explanation": "Wir kaufen morgen ein.",
+      "id": "gra_83f231d7cc3a6727",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ruf mich bitte ___. (anrufen)",
+      "answers": [
+        "an"
+      ],
+      "hint": "The prefix is an-.",
+      "explanation": "Ruf mich bitte an.",
+      "id": "gra_d49686693aa8b8ee",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich fahre ___ dem Bus. (mit/aus/zu)",
+      "answers": [
+        "mit"
+      ],
+      "hint": "mit expresses means of transport.",
+      "explanation": "Mit dem Bus means by bus.",
+      "id": "gra_1cf65766f59e0ee8",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich komme ___ Deutschland. (aus/mit/bei)",
+      "answers": [
+        "aus"
+      ],
+      "hint": "Use aus for country of origin.",
+      "explanation": "Aus Deutschland.",
+      "id": "gra_55b333bdb715a26d",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich gehe ___ Arzt. (zum/zur)",
+      "answers": [
+        "zum"
+      ],
+      "hint": "zu + dem (masculine).",
+      "explanation": "Zum Arzt combines zu and dem.",
+      "id": "gra_13b217432ce91d1e",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich gehe ___ Schule. (zum/zur)",
+      "answers": [
+        "zur"
+      ],
+      "hint": "zu + der (feminine).",
+      "explanation": "Zur Schule combines zu and der.",
+      "id": "gra_77cc873c4de17957",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Das Buch gehört ___. (ich: mir/mich)",
+      "answers": [
+        "mir"
+      ],
+      "hint": "gehören takes the dative.",
+      "explanation": "Das Buch gehört mir.",
+      "id": "gra_6166da97fbb70d43",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Kannst du ___ helfen? (ich: mir/mich)",
+      "answers": [
+        "mir"
+      ],
+      "hint": "helfen takes the dative.",
+      "explanation": "Kannst du mir helfen?",
+      "id": "gra_1f29b2cb2b4625c5",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Er sieht ___. (ich: mir/mich)",
+      "answers": [
+        "mich"
+      ],
+      "hint": "sehen takes the accusative.",
+      "explanation": "Er sieht mich.",
+      "id": "gra_5a410bafbc5eb4db",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich habe gestern Deutsch ___. (lernen, Perfekt)",
+      "answers": [
+        "gelernt"
+      ],
+      "hint": "ge- + stem + -t.",
+      "explanation": "Ich habe gestern Deutsch gelernt.",
+      "id": "gra_9c6d1e3db587e904",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Wir haben Pizza ___. (essen, Perfekt)",
+      "answers": [
+        "gegessen"
+      ],
+      "hint": "Irregular participle of essen.",
+      "explanation": "Wir haben Pizza gegessen.",
+      "id": "gra_db0b5a6d8d385c54",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Sie ist nach Berlin ___. (fahren, Perfekt)",
+      "answers": [
+        "gefahren"
+      ],
+      "hint": "Irregular participle; motion uses sein.",
+      "explanation": "Sie ist nach Berlin gefahren.",
+      "id": "gra_10fb842d109f3f74",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    },
+    {
+      "prompt": "Ich ___ gestern im Kino gewesen. (sein, Perfekt)",
+      "answers": [
+        "bin"
+      ],
+      "hint": "Use sein with gewesen.",
+      "explanation": "Ich bin gestern im Kino gewesen.",
+      "id": "gra_98d09f56b2d4cec8",
+      "mode": "grammar",
+      "level": "A2",
+      "topic": "sentence patterns",
+      "source": "curated"
+    }
+  ]
+}

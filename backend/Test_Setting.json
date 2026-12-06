@@ -1,0 +1,5 @@
+{
+  "questions_per_module": 20,
+  "accuracy_interval": 10,
+  "old_new_ratio": null
+}
