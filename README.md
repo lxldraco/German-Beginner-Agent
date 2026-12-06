@@ -2,7 +2,9 @@
 
 Full app v0.3 connects the existing Streamlit interface to Agent Core for Vocabulary, Dialog and Grammar. Submit an answer, see feedback, and use **Next Day** in the Dev Handler to try a new plan based on the session's practice history.
 
-**Deployment status.** Run this integrated version locally using the commands below. The existing Streamlit Community Cloud app serves `main`, where Vocabulary is the only implemented practice module.
+[Open the full app v0.3 demo](https://german-beginner-agent-v03.streamlit.app/)
+
+The hosted demo runs from `full-app-v0.3`.
 
 | Path | Purpose |
 | --- | --- |
