@@ -8,6 +8,7 @@ EVENTS = {
     "skip_question",
     "next_question",
     "toggle_bookmark",
+    "show_hint",
     "change_user",
     "confirm_settings",
     "reset_settings",

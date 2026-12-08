@@ -23,7 +23,7 @@ python -m pip install -r ui/streamlit/requirements.txt
 python -m streamlit run ui/streamlit/app.py
 ```
 
-The local build starts offline. Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Confirmed practice settings apply to each learner's next day in that session. Grading and next-day planning still use the v0.3 logic during this development stage.
+The local build starts offline. Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Vocabulary, Grammar and listed Dialog answers use case-sensitive local grading. Other Dialog answers remain ungraded until skipped or the day advances in this build. Next-day planning still uses the v0.3 rules.
 
 Run the integration tests with `python -m unittest backend.test_practice_session`.
 

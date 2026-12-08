@@ -91,7 +91,7 @@ function initialize(root, initialModel) {
   }
 
   function renderExercise() {
-    const { question, feedback, completed, quantity } = current();
+    const { question, feedback, pendingAnswer, completed, quantity } = current();
     const name = MODULES[mode];
     const key = questionKey();
     role("level").textContent = model.user.level;
@@ -108,11 +108,13 @@ function initialize(root, initialModel) {
       renderedKey = key;
     }
     if (feedback) answer.value = feedback.answer;
+    if (pendingAnswer) answer.value = pendingAnswer;
     check.textContent = feedback ? "Next Question" : "Check Answer";
     action("bookmark").setAttribute("aria-pressed", String(Boolean(question?.bookmarked)));
     const status = role("feedback");
     const message = feedback?.correct ? "Correct." : "Correct answer:";
-    status.textContent = feedback ? `${message} ${feedback.reference} · ${feedback.explanation}` : "";
+    status.textContent = feedback ? `${message} ${feedback.reference} · ${feedback.explanation}`
+      : pendingAnswer ? "This answer needs model grading. You can skip this question." : "";
     status.classList.toggle("success", feedback?.correct === true);
     status.classList.toggle("error", feedback?.correct === false);
   }
@@ -179,11 +181,12 @@ function initialize(root, initialModel) {
   }
 
   function renderControls() {
-    const { question, feedback } = current();
-    answer.readOnly = Boolean(feedback || pending);
-    check.disabled = Boolean(pending || !question || (!feedback && !answer.value.trim()));
+    const { question, feedback, pendingAnswer } = current();
+    answer.readOnly = Boolean(feedback || pendingAnswer || pending);
+    check.disabled = Boolean(pending || pendingAnswer || !question || (!feedback && !answer.value.trim()));
     action("skip").disabled = Boolean(pending || !question);
     action("bookmark").disabled = Boolean(pending || !question);
+    action("hint").disabled = Boolean(pending || !question);
     userSelect.disabled = Boolean(pending);
     for (const button of [action("confirm"), action("reset"), action("next-day")]) {
       button.disabled = Boolean(pending);
@@ -203,8 +206,8 @@ function initialize(root, initialModel) {
 
   role("answer-form").addEventListener("submit", (event) => {
     event.preventDefault();
-    const { question, feedback } = current();
-    if (!question) return;
+    const { question, feedback, pendingAnswer } = current();
+    if (!question || pendingAnswer) return;
     if (feedback) send("next_question", {}, true);
     else if (answer.value.trim()) send("check_answer", { answer: answer.value }, true);
   });
@@ -218,7 +221,11 @@ function initialize(root, initialModel) {
   action("bookmark").addEventListener("click", () => {
     send("toggle_bookmark", { marked: !current().question.bookmarked }, true);
   });
-  action("hint").addEventListener("click", () => setHint(hint.hidden));
+  action("hint").addEventListener("click", () => {
+    const opening = hint.hidden;
+    setHint(opening);
+    if (opening) send("show_hint", {}, true);
+  });
 
   for (const button of routeButtons) {
     button.addEventListener("click", () => { route = button.dataset.route; renderNavigation(); });

@@ -51,6 +51,25 @@ def check_answer(exercise, answer):
     return normalize_answer(answer) in {normalize_answer(x) for x in exercise.answers}
 
 
+GERMAN_TRANSLITERATION = str.maketrans({
+    "ä": "ae", "ö": "oe", "ü": "ue", "Ä": "Ae", "Ö": "Oe", "Ü": "Ue", "ß": "ss", "ẞ": "SS",
+})
+UPPERCASE_UMLAUTS = str.maketrans({"Ä": "AE", "Ö": "OE", "Ü": "UE"})
+
+
+def normalize_practice_answer(text):
+    """Apply the v0.4 keyboard equivalences without folding letter case."""
+    normalized = " ".join(unicodedata.normalize("NFC", text).split()).rstrip(".!? ")
+    normalized = re.sub(r"\w+", lambda match: match[0].translate(UPPERCASE_UMLAUTS)
+                        if len(match[0]) > 1 and match[0].isupper() else match[0], normalized)
+    return normalized.translate(GERMAN_TRANSLITERATION)
+
+
+def matches_practice_answer(exercise, answer):
+    normalized = normalize_practice_answer(answer)
+    return bool(normalized) and any(normalize_practice_answer(item) == normalized for item in exercise.answers)
+
+
 def make_exercise(mode, row, source="curated"):
     """Validate content before it can be saved. The LLM cannot assign IDs or alter state."""
     if mode not in MODES or not isinstance(row, dict):
@@ -300,7 +319,7 @@ class GermanBeginnerAgent:
                         state.mistakes.append(self.bank.items[qid].prompt)
                 state.completed += record["status"] == "correct"
                 state.skipped += record["status"] == "skipped"
-            state.resolved = state.completed + state.skipped
+            state.resolved = sum(record["status"] in RESOLVED_STATUSES for record in day["records"].values())
             state.next_index = {m: score_for(day, day["tasks"][m])["resolved"] for m in MODES}
         self.state = state
 
@@ -313,10 +332,10 @@ class GermanBeginnerAgent:
         self.day["revision"] += 1
         self.learning["tomorrow"] = None
 
-    def _history_records(self):
+    def _history_records(self, practice_day=None):
         # Old = previously attempted or skipped, not merely present in the question bank.
         records = {}
-        for day in [*self.learning["history"], self.day]:
+        for day in [*self.learning["history"], practice_day if practice_day is not None else self.day]:
             if day:
                 for qid, record in day["records"].items():
                     if record["attempts"] or record["status"] == "skipped":
@@ -330,12 +349,12 @@ class GermanBeginnerAgent:
                     "reason": "First day: all exercises are new to this learner."} for m in MODES}
         return empty_day(1, tasks, plan, self.settings.snapshot())
 
-    def load_today(self):
+    def load_today(self, *, archive_day=None):
         """First click creates Day 1; subsequent clicks resume or activate a prepared next day."""
         if self.day is None:
             self.learning["today"] = self._initial_day()
         elif self.pending is not None:
-            self.learning["history"].append(deepcopy(self.day))
+            self.learning["history"].append(deepcopy(self.day) if archive_day is None else archive_day)
             self.learning["today"] = self.pending
             self.learning["tomorrow"] = None
         else:
@@ -346,29 +365,29 @@ class GermanBeginnerAgent:
         count = len(self.day["tasks"][MODES[0]])
         return f"Day {self.day['number']} loaded · {self.daily_total} exercises ({count} per module)."
 
-    def plan_tomorrow(self):
+    def plan_tomorrow(self, *, practice_day=None):
         """Model proposes bounded review counts; Python alone picks IDs and writes the plan."""
-        if self.day is None:
+        day = self.day if practice_day is None else practice_day
+        if day is None:
             return "Load today's task first."
         if self.pending is not None:
             return f"Day {self.pending['number']} is already prepared. Load today's task to advance."
-        previous = self._history_records()
+        previous = self._history_records(day)
         count = self.settings.questions_per_module
         fixed_target = self.settings.old_target()
         stats, targets = {}, {}
         for mode in MODES:
-            ids = self.day["tasks"][mode]
-            score = score_for(self.day, ids)
+            ids = day["tasks"][mode]
+            score = score_for(day, ids)
             # For partially complete days, unresolved wrong attempts also convey difficulty.
-            touched = [self.day["records"][qid] for qid in ids if qid in self.day["records"]
-                       and (self.day["records"][qid]["attempts"] or
-                            self.day["records"][qid]["status"] == "skipped")]
+            touched = [day["records"][qid] for qid in ids if qid in day["records"]
+                       and (day["records"][qid]["attempts"] or day["records"][qid]["status"] == "skipped")]
             correct = sum(bool(r["attempts"] and r["attempts"][0]["correct"]) for r in touched)
             accuracy = round(correct * 100 / len(touched)) if touched else None
             ratio = 0.5 if accuracy is None else 0.7 if accuracy < 60 else 0.5 if accuracy < 80 else 0.3
             target = fixed_target if fixed_target is not None else math.floor(count * ratio + 0.5)
             stats[mode] = {"first_attempt_accuracy": accuracy, "touched": len(touched),
-                           "resolved": score["resolved"], "blocks": block_scores(self.day, mode),
+                           "resolved": score["resolved"], "blocks": block_scores(day, mode),
                            "available_old": sum(q.id in previous for q in self.bank.in_mode(mode)),
                            "available_new": sum(q.id not in previous for q in self.bank.in_mode(mode)),
                            "old_count_min": max(0, target - 1), "old_count_max": min(count, target + 1)}
@@ -446,6 +465,69 @@ class GermanBeginnerAgent:
 
     def _record(self, exercise):
         return self.day["records"].setdefault(exercise.id, {"attempts": [], "status": "in_progress"})
+
+    def view_hint(self, exercise):
+        record = self.day["records"].get(exercise.id)
+        if record and record["status"] in RESOLVED_STATUSES:
+            if record.get("hint_check", False):
+                return
+            record["hint_check"] = True
+        else:
+            viewed = self.day.setdefault("viewed_hints", [])
+            if exercise.id in viewed:
+                return
+            viewed.append(exercise.id)
+        self._changed()
+        self._save()
+
+    def finish_practice(self, exercise, status, answer=""):
+        """Record one resolved result for the current occurrence."""
+        record = self.day["records"].get(exercise.id, {})
+        if record.get("status") in RESOLVED_STATUSES:
+            return
+        viewed = self.day.get("viewed_hints", [])
+        hint_check = exercise.id in viewed or record.get("hint_check", False)
+        if exercise.id in viewed:
+            viewed.remove(exercise.id)
+        attempts = [] if status == "skipped" else [{"correct": status == "correct", "answer": answer}]
+        self.day["records"][exercise.id] = {
+            "status": status, "attempts": attempts, "hint_check": hint_check,
+        }
+        self._changed()
+        self._save()
+
+    def practice_day_snapshot(self, pending=()):
+        """Materialize history records without mutating the open day."""
+        snapshot = deepcopy(self.day)
+        seen_hints = set(snapshot.pop("viewed_hints", ()))
+        skipped = seen_hints.union(pending)
+        for ids in snapshot["tasks"].values():
+            for exercise_id in ids:
+                record = snapshot["records"].get(exercise_id, {})
+                if record.get("status") not in RESOLVED_STATUSES:
+                    snapshot["records"][exercise_id] = {
+                        "status": "skipped" if exercise_id in skipped else "unseen",
+                        "attempts": [],
+                        "hint_check": exercise_id in seen_hints,
+                    }
+        return snapshot
+
+    def practice_history(self, mode):
+        """Return the v0.4 history fields, ordered by day and plan position."""
+        for day in [*self.learning["history"], self.day]:
+            if day is None:
+                continue
+            for exercise_id in day["tasks"][mode]:
+                record = day["records"].get(exercise_id, {})
+                status = record.get("status", "unseen")
+                if status not in RESOLVED_STATUSES:
+                    status = "unseen"
+                attempts = record.get("attempts")
+                yield {
+                    "id": exercise_id, "day": day["number"], "correctness": status,
+                    "answer": attempts[0]["answer"] if status in ("correct", "incorrect") else "",
+                    "hint_check": status != "unseen" and record.get("hint_check", False),
+                }
 
     def submit_answer(self, message, *, single_attempt=False):
         """UI may call directly, so a natural-language answer cannot be interpreted as a command."""

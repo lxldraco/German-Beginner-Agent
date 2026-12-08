@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
+from .agent_core import normalize_practice_answer
 from .demo_data import DATA_ROOT, ExerciseIdRules, load_curated, load_json
 from .practice_session import PracticeSession
 
@@ -56,18 +57,113 @@ class PracticeSessionTest(unittest.TestCase):
 
     def test_answers_and_skips_update_live_progress_once(self):
         self.send("change_user", targetUserId="sam")
-        event = self.send("check_answer", "dialogue", answer="wrong")
+        event = self.send("check_answer", "dialogue", answer="  bis!  ")
         self.session.receive(event)
         self.send("check_answer", "dialogue", answer="already graded")
         self.send("skip_question", "grammar")
         self.assert_progress([20, 20, 20])
         view = self.session.view()
         feedback = view["modules"]["dialogue"]["feedback"]
-        self.assertFalse(feedback["correct"])
-        self.assertEqual(feedback["answer"], "wrong")
+        self.assertTrue(feedback["correct"])
+        self.assertEqual(feedback["answer"], "  bis!  ")
         self.assertIsNone(view["modules"]["grammar"]["feedback"])
         self.send("next_question", "dialogue")
         self.assertIsNone(self.session.view()["modules"]["dialogue"]["question"])
+
+    def test_allowed_normalization_preserves_case_and_internal_punctuation(self):
+        examples = (
+            ("  Können\tSie helfen ?!  ", "Koennen Sie helfen"),
+            ("A\u0308pfel", "Aepfel"),
+            ("ÜBER", "UEBER"),
+            ("Größe", "Groesse"),
+        )
+        for original, equivalent in examples:
+            with self.subTest(original=original):
+                self.assertEqual(normalize_practice_answer(original), normalize_practice_answer(equivalent))
+        for expected, different in (
+            ("Fenster", "fenster"), ("Sie", "sie"), ("Äpfel", "aepfel"),
+            ("über", "UEBER"), ("Ja, bitte!", "Ja bitte"), ("Straße", "Strase"),
+        ):
+            with self.subTest(expected=expected):
+                self.assertNotEqual(normalize_practice_answer(expected), normalize_practice_answer(different))
+
+    def test_wrong_case_counts_once_and_preserves_original_answer(self):
+        question_id = self.session.question("vocabulary").id
+        self.send("check_answer", "vocabulary", answer="  fenster ")
+        self.send("check_answer", "vocabulary", answer="Fenster")
+        self.assertFalse(self.session.view()["modules"]["vocabulary"]["feedback"]["correct"])
+        self.assert_progress([19, 20, 20])
+        history = list(self.session.learner.agent.practice_history("vocabulary"))
+        records = [row for row in history if row["id"] == question_id and row["day"] == 4]
+        self.assertEqual(records, [{
+            "id": question_id, "day": 4, "correctness": "incorrect",
+            "answer": "  fenster ", "hint_check": False,
+        }])
+        self.assertEqual(self.session.view()["user"]["accuracy"]["vocabulary"], 69.0)
+
+    def test_hint_without_submission_is_archived_as_skip(self):
+        agent = self.session.learner.agent
+        question_id = self.session.question("vocabulary").id
+        untouched_id = agent.day["tasks"]["vocabulary"][-1]
+        self.assertNotEqual(question_id, untouched_id)
+        expected_accuracy = self.session.view()["user"]["accuracy"]["vocabulary"]
+        event = self.send("show_hint", "vocabulary")
+        self.session.receive(event)
+        self.send("show_hint", "vocabulary")
+        self.assertEqual(agent.day["viewed_hints"], [question_id])
+        self.assert_progress([18, 20, 20])
+        self.assertEqual(agent.day["records"][question_id]["status"], "unseen")
+        self.assertEqual(self.session.view()["user"]["accuracy"]["vocabulary"], expected_accuracy)
+        self.send("next_day")
+        self.assertEqual(self.session.view()["day"], 5)
+        self.assertEqual(self.session.view()["user"]["accuracy"]["vocabulary"], expected_accuracy)
+        archived = {r["id"]: r for r in agent.practice_history("vocabulary") if r["day"] == 4}
+        self.assertEqual(archived[question_id], {
+            "id": question_id, "day": 4, "correctness": "skipped", "answer": "", "hint_check": True,
+        })
+        self.assertEqual(archived[untouched_id], {
+            "id": untouched_id, "day": 4, "correctness": "unseen", "answer": "", "hint_check": False,
+        })
+
+    def test_hint_with_answer_stays_on_the_resolved_record(self):
+        self.send("show_hint", "vocabulary")
+        self.send("check_answer", "vocabulary", answer="Fenster")
+        record = self.session.learner.agent.day["records"][self.session.question("vocabulary").id]
+        self.assertTrue(record["hint_check"])
+        self.assertEqual(record["status"], "correct")
+
+    def test_dialog_outside_list_remains_ungraded_until_skipped(self):
+        self.send("change_user", targetUserId="sam")
+        answer = "  etwas anderes "
+        self.send("check_answer", "dialogue", answer=answer)
+        self.send("check_answer", "dialogue", answer="bis")
+        self.assert_progress([20, 19, 19])
+        module = self.session.view()["modules"]["dialogue"]
+        self.assertEqual(module["pendingAnswer"], answer)
+        self.assertIsNone(module["feedback"])
+        self.send("skip_question", "dialogue")
+        self.assert_progress([20, 20, 19])
+        agent = self.session.learner.agent
+        record = next(r for r in agent.practice_history("dialogue")
+                      if r["id"] == module["question"]["id"] and r["day"] == 7)
+        self.assertEqual(record["correctness"], "skipped")
+        self.assertEqual(record["answer"], "")
+
+    def test_next_day_archives_ungraded_dialog_with_hint(self):
+        self.send("change_user", targetUserId="sam")
+        question_id = self.session.question("dialogue").id
+        self.send("show_hint", "dialogue")
+        self.send("check_answer", "dialogue", answer="etwas anderes")
+        accuracy = self.session.view()["user"]["accuracy"]["dialogue"]
+        self.send("next_day")
+        self.assertEqual(self.session.view()["day"], 8)
+        self.assertEqual(self.session.view()["user"]["accuracy"]["dialogue"], accuracy)
+        agent = self.session.learner.agent
+        record = next(r for r in agent.practice_history("dialogue")
+                      if r["id"] == question_id and r["day"] == 7)
+        self.assertEqual(record["correctness"], "skipped")
+        self.assertTrue(record["hint_check"])
+        self.assertEqual(record["answer"], "")
 
     def test_live_progress_stays_in_memory_and_survives_switching(self):
         with patch("backend.storage.write_json", side_effect=AssertionError("Unexpected disk write")):

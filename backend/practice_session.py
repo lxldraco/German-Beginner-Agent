@@ -2,7 +2,10 @@
 
 from dataclasses import dataclass, field, replace
 
-from .agent_core import MODES, GermanBeginnerAgent, checkpoint_ranges, day_settings, score_for
+from .agent_core import (
+    MODES, GermanBeginnerAgent, checkpoint_ranges, day_settings,
+    matches_practice_answer, score_for,
+)
 from .demo_data import (
     DATA_ROOT, LEARNERS, DemoDefaults, SessionExerciseBank, SessionUserStore, load_curated, load_learner,
 )
@@ -11,7 +14,7 @@ from .settings import TestSettings
 
 QUANTITIES = range(4, 25, 2)
 RATIOS = range(0, 101, 5)
-QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "toggle_bookmark"}
+QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "toggle_bookmark", "show_hint"}
 
 
 def first_attempts(day, mode):
@@ -28,6 +31,7 @@ class DemoLearner:
     agent: GermanBeginnerAgent
     bookmarks: set[str] = field(default_factory=set)
     feedback: dict[str, str] = field(default_factory=dict)
+    pending_dialog: dict[str, str] = field(default_factory=dict)
 
 
 class PracticeSession:
@@ -97,9 +101,11 @@ class PracticeSession:
             ratio = self.settings.old_new_ratio or {"old": 100 - new, "new": new}
             agent.settings = replace(self.settings, questions_per_module=self.confirmed["quantity"],
                                      old_new_ratio=ratio)
-            agent.plan_tomorrow()
-            agent.load_today()
+            snapshot = agent.practice_day_snapshot(learner.pending_dialog)
+            agent.plan_tomorrow(practice_day=snapshot)
+            agent.load_today(archive_day=snapshot)
             learner.feedback.clear()
+            learner.pending_dialog.clear()
             self.status = f"Day {agent.day['number']} started."
 
     def _confirm_settings(self, payload):
@@ -127,20 +133,26 @@ class PracticeSession:
             elif payload.get("marked") is False:
                 learner.bookmarks.discard(question.id)
             return
+        agent = learner.agent
+        if name == "show_hint":
+            agent.view_hint(question)
+            return
         if mode in learner.feedback:
             if name == "next_question":
                 del learner.feedback[mode]
             return
-        agent = learner.agent
         if name == "skip_question":
-            agent.handle(mode)
-            agent.handle("next")
-        elif name == "check_answer":
+            agent.finish_practice(question, "skipped")
+            learner.pending_dialog.pop(question.id, None)
+        elif name == "check_answer" and question.id not in learner.pending_dialog:
             answer = payload.get("answer")
             if isinstance(answer, str) and answer.strip() and len(answer) <= 300:
-                agent.handle(mode)
-                agent.submit_answer(answer, single_attempt=True)
-                learner.feedback[mode] = question.id
+                correct = matches_practice_answer(question, answer)
+                if mode == "dialogue" and not correct:
+                    learner.pending_dialog[question.id] = answer
+                else:
+                    agent.finish_practice(question, "correct" if correct else "incorrect", answer)
+                    learner.feedback[mode] = question.id
 
     def _module_view(self, mode):
         learner = self.learner
@@ -155,8 +167,9 @@ class PracticeSession:
         if latest:
             block = ids[latest["start"] - 1:latest["end"]]
             latest["accuracy"] = accuracy([day["records"][qid]["attempts"][0] for qid in block
-                                           if day["records"][qid]["attempts"]])
+                                           if day["records"].get(qid, {}).get("attempts")])
         item, feedback = None, None
+        pending_answer = None
         if question:
             new_ids = day["plan"][mode].get("new_ids")
             is_new = question.id in new_ids if new_ids is not None else ids.index(question.id) >= review
@@ -166,7 +179,9 @@ class PracticeSession:
             if mode in learner.feedback:
                 attempt = day["records"][question.id]["attempts"][0]
                 feedback = {**attempt, "reference": question.answers[0], "explanation": question.explanation}
+            pending_answer = learner.pending_dialog.get(question.id)
         return {"question": item, "feedback": feedback, "completed": completed, "quantity": len(ids),
+                "pendingAnswer": pending_answer,
                 "accuracy": accuracy(first_attempts(day, mode)), "checkpoint": latest,
                 "review": 100 * review / len(ids)}
 
