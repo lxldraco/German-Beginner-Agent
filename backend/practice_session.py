@@ -6,8 +6,10 @@ from .agent_core import (
     MODES, GermanBeginnerAgent, checkpoint_ranges, day_settings,
     matches_practice_answer, score_for,
 )
+from .day_planner import InsufficientExercises, plan_next_day
 from .demo_data import (
-    DATA_ROOT, LEARNERS, DemoDefaults, SessionExerciseBank, SessionUserStore, load_curated, load_learner,
+    DATA_ROOT, LEARNERS, DemoDefaults, SessionExerciseBank, SessionUserStore,
+    load_curated, load_learner, load_weakness_map,
 )
 from .llm_adapter import LLMAdapter
 from .settings import TestSettings
@@ -50,6 +52,7 @@ class PracticeSession:
         self.ratio_locked = ratio is not None or self.defaults["newRatio"] not in RATIOS
         self.confirmed = self.defaults.copy()
         curated = load_curated(data_root)
+        self.weakness_map = load_weakness_map(data_root, curated)
         self.learners = {}
         self.users = {}
         for name in LEARNERS:
@@ -97,16 +100,27 @@ class PracticeSession:
         elif name == "reset_settings":
             self.status = "Restored saved settings."
         elif name == "next_day":
-            new = self.confirmed["newRatio"]
-            ratio = self.settings.old_new_ratio or {"old": 100 - new, "new": new}
-            agent.settings = replace(self.settings, questions_per_module=self.confirmed["quantity"],
-                                     old_new_ratio=ratio)
-            snapshot = agent.practice_day_snapshot(learner.pending_dialog)
-            agent.plan_tomorrow(practice_day=snapshot)
-            agent.load_today(archive_day=snapshot)
-            learner.feedback.clear()
-            learner.pending_dialog.clear()
-            self.status = f"Day {agent.day['number']} started."
+            self._advance_day(learner)
+
+    def _advance_day(self, learner):
+        agent = learner.agent
+        initial = agent.profile["initial"]
+        new = self.confirmed["newRatio"]
+        ratio = self.settings.old_new_ratio or {"old": 100 - new, "new": new}
+        settings = replace(self.settings, questions_per_module=self.confirmed["quantity"], old_new_ratio=ratio)
+        snapshot = agent.practice_day_snapshot(learner.pending_dialog)
+        try:
+            next_day = plan_next_day(
+                agent.learning["history"], snapshot, agent.bank.items,
+                initial["level"], initial["weak_tag"], self.weakness_map, settings,
+            )
+        except InsufficientExercises as error:
+            self.status = str(error)
+            return
+        agent.commit_practice_day(snapshot, next_day, settings)
+        learner.feedback.clear()
+        learner.pending_dialog.clear()
+        self.status = f"Day {next_day['number']} started."
 
     def _confirm_settings(self, payload):
         quantity, ratio = payload.get("quantity"), payload.get("newRatio")
@@ -171,8 +185,7 @@ class PracticeSession:
         item, feedback = None, None
         pending_answer = None
         if question:
-            new_ids = day["plan"][mode].get("new_ids")
-            is_new = question.id in new_ids if new_ids is not None else ids.index(question.id) >= review
+            is_new = question.id in day["plan"][mode]["new_ids"]
             item = {"id": question.id, "level": question.level, "prompt": question.prompt,
                     "topic": question.topic, "hint": question.hint, "isNew": is_new,
                     "bookmarked": question.id in learner.bookmarks}

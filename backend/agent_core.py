@@ -332,10 +332,10 @@ class GermanBeginnerAgent:
         self.day["revision"] += 1
         self.learning["tomorrow"] = None
 
-    def _history_records(self, practice_day=None):
+    def _history_records(self):
         # Old = previously attempted or skipped, not merely present in the question bank.
         records = {}
-        for day in [*self.learning["history"], practice_day if practice_day is not None else self.day]:
+        for day in [*self.learning["history"], self.day]:
             if day:
                 for qid, record in day["records"].items():
                     if record["attempts"] or record["status"] == "skipped":
@@ -349,12 +349,12 @@ class GermanBeginnerAgent:
                     "reason": "First day: all exercises are new to this learner."} for m in MODES}
         return empty_day(1, tasks, plan, self.settings.snapshot())
 
-    def load_today(self, *, archive_day=None):
+    def load_today(self):
         """First click creates Day 1; subsequent clicks resume or activate a prepared next day."""
         if self.day is None:
             self.learning["today"] = self._initial_day()
         elif self.pending is not None:
-            self.learning["history"].append(deepcopy(self.day) if archive_day is None else archive_day)
+            self.learning["history"].append(deepcopy(self.day))
             self.learning["today"] = self.pending
             self.learning["tomorrow"] = None
         else:
@@ -365,14 +365,14 @@ class GermanBeginnerAgent:
         count = len(self.day["tasks"][MODES[0]])
         return f"Day {self.day['number']} loaded · {self.daily_total} exercises ({count} per module)."
 
-    def plan_tomorrow(self, *, practice_day=None):
+    def plan_tomorrow(self):
         """Model proposes bounded review counts; Python alone picks IDs and writes the plan."""
-        day = self.day if practice_day is None else practice_day
+        day = self.day
         if day is None:
             return "Load today's task first."
         if self.pending is not None:
             return f"Day {self.pending['number']} is already prepared. Load today's task to advance."
-        previous = self._history_records(day)
+        previous = self._history_records()
         count = self.settings.questions_per_module
         fixed_target = self.settings.old_target()
         stats, targets = {}, {}
@@ -511,6 +511,15 @@ class GermanBeginnerAgent:
                         "hint_check": exercise_id in seen_hints,
                     }
         return snapshot
+
+    def commit_practice_day(self, archived, next_day, settings):
+        """Publish the complete next day and its preceding history together."""
+        self.settings = settings
+        self.learning.update(
+            history=[*self.learning["history"], archived], today=next_day,
+            tomorrow=None, mode=None, active_id=None,
+        )
+        self._save()
 
     def practice_history(self, mode):
         """Return the v0.4 history fields, ordered by day and plan position."""

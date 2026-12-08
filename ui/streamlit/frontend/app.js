@@ -257,13 +257,14 @@ function initialize(root, initialModel) {
   return (updated) => {
     if (pending && updated.requestId < pending.requestId) return;
     const acknowledged = pending;
+    const advanced = acknowledged?.name === "next_day" && updated.day !== model.day;
     pending = null;
     model = updated;
-    if (["change_user", "confirm_settings", "reset_settings", "next_day"].includes(acknowledged?.name)) {
+    if (advanced || ["change_user", "confirm_settings", "reset_settings"].includes(acknowledged?.name)) {
       draftSettings = { ...model.settings.confirmed };
     }
     if (["next_question", "skip_question"].includes(acknowledged?.name)) drafts.delete(acknowledged.key);
-    if (acknowledged?.name === "next_day") drafts.clear();
+    if (advanced) drafts.clear();
     render();
     if (route !== "practice" || acknowledged?.route !== route || acknowledged.mode !== mode) return;
     if (acknowledged.name === "check_answer" && current().feedback) check.focus();

@@ -23,9 +23,11 @@ python -m pip install -r ui/streamlit/requirements.txt
 python -m streamlit run ui/streamlit/app.py
 ```
 
-The local build starts offline. Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Vocabulary, Grammar and listed Dialog answers use case-sensitive local grading. Other Dialog answers remain ungraded until skipped or the day advances in this build. Next-day planning still uses the v0.3 rules.
+The local build starts offline. Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Vocabulary, Grammar and listed Dialog answers use case-sensitive local grading. Other Dialog answers remain ungraded until skipped or the day advances in this build.
 
-Run the integration tests with `python -m unittest backend.test_practice_session`.
+**Next Day** uses the confirmed practice settings, ranks review exercises by each learner's history and preset weaknesses, and fills new slots with unseen Curated exercises at that learner's level. The default is 20 exercises per module with 50% new practice. If a module cannot fill its plan, the learner stays on the current day.
+
+Run the integration and scheduling tests with `python -m unittest backend.test_practice_session backend.test_day_planner`.
 
 The UI uses selected MIT-licensed Framework7 9.4.0 styles for buttons, segmented controls, cards and progress bars. The license is in `ui/streamlit/frontend/vendor/LICENSE`. The SVGs come from the original Figma artwork.
 

@@ -79,6 +79,17 @@ def load_curated(root):
     return index
 
 
+def load_weakness_map(root, curated):
+    mapping = load_json(root / "LLM_Rules" / "Curriculum_Weakness_Map.json")
+    unknown = {tag for exercise in curated.values() for tag in exercise.curr_tag} - mapping["curriculum"].keys()
+    if unknown:
+        raise ValueError(f"Unknown curriculum IDs: {', '.join(sorted(unknown))}")
+    unknown_exercises = mapping["exercises"].keys() - curated.keys()
+    if unknown_exercises:
+        raise ValueError(f"Unknown exercise IDs in weakness map: {', '.join(sorted(unknown_exercises))}")
+    return mapping
+
+
 class SessionExerciseBank:
     """One learner's exercise index. The curated exercises are immutable."""
 
@@ -89,7 +100,7 @@ class SessionExerciseBank:
         return [exercise for exercise in self.items.values() if exercise.mode == mode]
 
     def generate(self, mode, count, use_llm=True):
-        # The v0.3 planner can use the supplied Curated index until v0.4 generation is wired.
+        # Live question generation is connected separately from the offline planner.
         return []
 
 

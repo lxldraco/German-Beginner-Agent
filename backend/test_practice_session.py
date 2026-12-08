@@ -1,5 +1,6 @@
 """Exercise the Streamlit-to-Agent Core boundary without a browser or API key."""
 
+from copy import deepcopy
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -196,6 +197,70 @@ class PracticeSessionTest(unittest.TestCase):
         self.assertEqual(view["settings"]["confirmed"], {"quantity": 4, "newRatio": 0})
         self.send("change_user", targetUserId="alex")
         self.assertEqual(self.session.view()["day"], 5)
+
+    def test_both_first_next_days_have_twenty_distinct_items_with_half_new_offline(self):
+        with patch("backend.llm_adapter.LLMAdapter.request", side_effect=AssertionError("Model called")):
+            for name, old_day in (("alex", 4), ("sam", 7)):
+                with self.subTest(learner=name):
+                    self.send("change_user", targetUserId=name)
+                    agent = self.session.learner.agent
+                    for mode in agent.day["tasks"]:
+                        while question := self.session.question(mode):
+                            self.send("check_answer", mode, answer=question.answers[0])
+                            self.send("next_question", mode)
+                    self.assert_progress([20, 20, 20])
+                    self.send("next_day")
+                    self.assertEqual(agent.day["number"], old_day + 1)
+                    self.assertEqual([day["number"] for day in agent.learning["history"]],
+                                     list(range(1, old_day + 1)))
+                    for mode, ids in agent.day["tasks"].items():
+                        seen = {row["id"] for row in agent.practice_history(mode)
+                                if row["day"] <= old_day and row["correctness"] != "unseen"}
+                        new_ids = set(agent.day["plan"][mode]["new_ids"])
+                        self.assertEqual(len(ids), 20)
+                        self.assertEqual(len(set(ids)), 20)
+                        self.assertEqual(len(new_ids), 10)
+                        self.assertEqual(set(ids) - new_ids, set(ids) & seen)
+                        self.assertTrue(all(agent.bank.items[qid].mode == mode for qid in ids))
+                        self.assertTrue(all(agent.bank.items[qid].level == agent.profile["initial"]["level"]
+                                            for qid in new_ids))
+                        self.assertEqual(self.session.view()["modules"][mode]["review"], 50)
+                    self.assert_progress([0, 0, 0])
+                    self.assertEqual(agent.day["records"], {})
+            self.send("change_user", targetUserId="alex")
+            self.assertEqual(self.session.view()["day"], 5)
+
+    def test_one_module_shortage_preserves_direct_and_pending_progress_and_can_retry(self):
+        self.send("change_user", targetUserId="sam")
+        self.send("show_hint", "dialogue")
+        self.send("check_answer", "dialogue", answer="etwas anderes")
+        self.send("check_answer", "grammar", answer="Bussen")
+        learner = self.session.learner
+        agent = learner.agent
+        referenced = {qid for day in [*agent.learning["history"], agent.day]
+                      for qid in day["tasks"]["grammar"]}
+        removed = {qid: q for qid, q in agent.bank.items.items()
+                   if q.mode == "grammar" and q.level == "A2" and qid not in referenced}
+        self.assertGreater(len(removed), 0)
+        for qid in removed:
+            del agent.bank.items[qid]
+        before = deepcopy(agent.learning)
+        before_settings = agent.settings
+        before_modules = self.session.view()["modules"]
+        self.send("next_day")
+        self.assertEqual(agent.learning, before)
+        self.assertIs(agent.settings, before_settings)
+        self.assertEqual(self.session.view()["modules"], before_modules)
+        self.assertIn("Grammar", self.session.view()["status"])
+        self.assertEqual(self.session.view()["day"], 7)
+        self.assertEqual(self.session.view()["modules"]["dialogue"]["pendingAnswer"], "etwas anderes")
+        self.assertTrue(self.session.view()["modules"]["grammar"]["feedback"]["correct"])
+        agent.bank.items.update(removed)
+        self.send("next_day")
+        self.assertEqual(self.session.view()["day"], 8)
+        self.assertEqual(len(agent.learning["history"]), 7)
+        self.assertEqual(learner.pending_dialog, {})
+        self.assertEqual(learner.feedback, {})
 
     def test_stale_question_and_wrong_day_are_rejected(self):
         self.send("skip_question", "vocabulary", questionId="unknown")
