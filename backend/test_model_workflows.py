@@ -54,6 +54,39 @@ class ModelWorkflowTest(unittest.TestCase):
             pass
         self.send(session, "poll_model")
 
+    def test_demo_release_smoke_path(self):
+        def respond(payload):
+            if "recent_errors" in payload:
+                self.assertEqual((payload["learner"], payload["day"]), ("Alex", 5))
+                self.assertEqual(payload["modules"]["vocabulary"]["by_day"][4]["correct"], 15)
+                return model_analysis(payload, "Alex's updated practice", spelling=True)
+            return {"exercises": []}
+
+        session = PracticeSession(model=StubModel(respond))
+        startup = session.view()
+        self.assertEqual((startup["activeUser"], startup["day"]), ("alex", 4))
+        self.assertEqual(startup["modules"]["vocabulary"]["completed"], 18)
+        for answer in ("Fenster", "Park"):
+            self.send(session, "check_answer", "vocabulary", answer=answer)
+            self.assertTrue(session.view()["modules"]["vocabulary"]["feedback"]["correct"])
+            self.send(session, "next_question", "vocabulary")
+        self.assertEqual(session.view()["modules"]["vocabulary"]["completed"], 20)
+        self.send(session, "next_day")
+        self.finish_job(session, session.learner.day_job.future)
+        self.assertEqual(session.view()["day"], 5)
+        for module in session.view()["modules"].values():
+            self.assertEqual((module["completed"], module["quantity"], module["review"]), (0, 20, 50))
+        self.send(session, "analyze_user")
+        self.finish_job(session, session.learner.analysis_job)
+        comparison = session.view()["model"]["analysis"]
+        self.assertEqual(comparison["weak_tag"], ["Spelling"])
+        self.assertEqual({row["category"] for row in comparison["comparison"]}, {"Weakness", "Persona"})
+        self.send(session, "change_user", targetUserId="sam")
+        sam = session.view()
+        self.assertEqual((sam["activeUser"], sam["day"]), ("sam", 7))
+        self.assertEqual([module["completed"] for module in sam["modules"].values()], [20, 19, 19])
+        self.assertIsNone(sam["model"]["analysis"])
+
     def test_generation_keeps_valid_items_and_uses_curated_after_invalid_rows_or_timeout(self):
         requests = {}
 
