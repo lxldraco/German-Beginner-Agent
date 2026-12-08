@@ -5,6 +5,10 @@ const THEME_KEYS = ["accent", "canvas", "surface", "field", "control", "segment"
 
 const percent = (value) => `${Math.min(100, Math.max(0, value))}%`;
 const accuracyLabel = (value) => value === null ? "—" : percent(value);
+const COMPARISON_STATUS = {
+  supported: "Supported", partly_supported: "Partly supported",
+  divergent: "Divergent", insufficient_evidence: "Insufficient evidence",
+};
 
 function makeElement(tag, value) {
   const element = document.createElement(tag);
@@ -37,24 +41,38 @@ function initialize(root, initialModel) {
   const check = role("check");
   const hint = root.querySelector("#practice-hint");
   const userSelect = role("user");
+  const notice = role("model-notice");
+  const analysisDialog = role("analysis-dialog");
   const drafts = new Map();
   let model = initialModel;
   let route = "practice";
   let mode = "vocabulary";
   let draftSettings = { ...model.settings.confirmed };
   let pending = null;
+  let pollTimer;
   let renderedKey;
   const current = () => model.modules[mode];
   const questionKey = () => JSON.stringify([model.activeUser, model.day, current().question?.id]);
 
   function send(name, payload = {}, forQuestion = false) {
     if (pending) return;
+    clearTimeout(pollTimer);
     const requestId = model.requestId + 1;
     const scope = forQuestion ? { module: mode, questionId: current().question.id } : {};
     pending = { requestId, name, mode, route, key: questionKey() };
     renderControls();
     root.practiceEmit({ schemaVersion: SCHEMA_VERSION, requestId, name,
       payload: { userId: model.activeUser, day: model.day, ...scope, ...payload } });
+  }
+
+  function schedulePoll() {
+    clearTimeout(pollTimer);
+    const jobs = model.model;
+    if (jobs.dayRunning || jobs.dialogRunning || jobs.analysisRunning) {
+      pollTimer = setTimeout(() => {
+        if (root.isConnected) send("poll_model");
+      }, 450);
+    }
   }
 
   for (const user of model.users) {
@@ -113,8 +131,15 @@ function initialize(root, initialModel) {
     action("bookmark").setAttribute("aria-pressed", String(Boolean(question?.bookmarked)));
     const status = role("feedback");
     const message = feedback?.correct ? "Correct." : "Correct answer:";
-    status.textContent = feedback ? `${message} ${feedback.reference} · ${feedback.explanation}`
-      : pendingAnswer ? "This answer needs model grading. You can skip this question." : "";
+    if (feedback) {
+      status.textContent = [`${message} ${feedback.reference}`, feedback.reason, feedback.explanation]
+        .filter(Boolean).join(" · ");
+    } else if (pendingAnswer) {
+      status.textContent = model.model.dialogRunning ? "Checking your Dialog answer…"
+        : model.model.dialogError || "Your answer is ready to retry.";
+    } else {
+      status.textContent = "";
+    }
     status.classList.toggle("success", feedback?.correct === true);
     status.classList.toggle("error", feedback?.correct === false);
   }
@@ -145,12 +170,43 @@ function initialize(root, initialModel) {
     role("user-name").textContent = user.name;
     role("user-level").textContent = user.level;
     role("user-days").textContent = user.days;
-    role("weaknesses").textContent = user.weaknesses;
     role("user-accuracy").replaceChildren(...Object.entries(MODULES).map(([id, name]) => {
       const row = makeElement("div");
       row.append(makeElement("dt", name), makeElement("dd", accuracyLabel(user.accuracy[id])));
       return row;
     }));
+  }
+
+  function renderAnalysis() {
+    const { analysis, preset, analysisRunning, analysisError } = model.model;
+    const status = role("analysis-status");
+    status.textContent = analysisRunning ? "Analyzing your recent practice…" : analysisError;
+    status.hidden = !status.textContent;
+    role("analysis-weakness").textContent = analysis ? analysis.weak_tag.join(", ") || "No recurring weakness" : "—";
+    role("analysis-persona").textContent = analysis ? analysis.persona.replaceAll("**", "") : "—";
+    role("preset-weakness").textContent = preset.weak_tag.join(", ") || "—";
+    role("preset-persona").textContent = preset.persona || "—";
+    role("analysis-comparison").hidden = !analysis;
+    if (analysis) {
+      role("comparison-title").textContent = `Comparison · ${COMPARISON_STATUS[analysis.overall_status]}`;
+      role("comparison-findings").replaceChildren(...analysis.comparison.map((finding) => {
+        const row = makeElement("li");
+        row.append(makeElement("strong", `${finding.category} · ${COMPARISON_STATUS[finding.status]}`),
+          document.createTextNode(` · ${finding.claim} — ${finding.evidence}`));
+        return row;
+      }));
+      const recency = role("recency-note");
+      recency.textContent = analysis.recency_note;
+      recency.hidden = !analysis.recency_note;
+    }
+  }
+
+  function showNotice(title, message, dialogActions = false) {
+    role("notice-title").textContent = title;
+    role("notice-message").textContent = message;
+    action("notice-retry").hidden = !dialogActions;
+    action("notice-skip").hidden = !dialogActions;
+    if (!notice.open) notice.showModal();
   }
 
   function settingIsLocked(field) {
@@ -182,15 +238,20 @@ function initialize(root, initialModel) {
 
   function renderControls() {
     const { question, feedback, pendingAnswer } = current();
-    answer.readOnly = Boolean(feedback || pendingAnswer || pending);
-    check.disabled = Boolean(pending || pendingAnswer || !question || (!feedback && !answer.value.trim()));
-    action("skip").disabled = Boolean(pending || !question);
-    action("bookmark").disabled = Boolean(pending || !question);
-    action("hint").disabled = Boolean(pending || !question);
+    const blocked = Boolean(pending || model.model.dayRunning);
+    answer.readOnly = Boolean(feedback || pendingAnswer || blocked);
+    check.hidden = Boolean(pendingAnswer && !model.model.dialogRunning);
+    check.disabled = Boolean(blocked || pendingAnswer || !question || (!feedback && !answer.value.trim()));
+    action("retry-dialog").hidden = !pendingAnswer || model.model.dialogRunning;
+    action("retry-dialog").disabled = blocked;
+    action("skip").disabled = Boolean(blocked || !question);
+    action("bookmark").disabled = Boolean(blocked || !question);
+    action("hint").disabled = Boolean(blocked || !question);
     userSelect.disabled = Boolean(pending);
-    for (const button of [action("confirm"), action("reset"), action("next-day")]) {
-      button.disabled = Boolean(pending);
-    }
+    for (const button of [action("confirm"), action("reset")]) button.disabled = Boolean(pending);
+    action("next-day").disabled = blocked;
+    action("reanalyze-user").disabled = Boolean(pending || model.model.analysisRunning);
+    action("analyze-user").disabled = Boolean(pending);
     for (const input of settingFields) input.disabled = Boolean(pending || settingIsLocked(input.dataset.setting));
   }
 
@@ -199,9 +260,11 @@ function initialize(root, initialModel) {
     renderExercise();
     renderProgress();
     renderUser();
+    renderAnalysis();
     renderSettings();
     renderControls();
-    role("settings-status").textContent = model.status;
+    role("settings-status").textContent = model.model.dayRunning ? "Preparing the next day…" : model.status;
+    schedulePoll();
   }
 
   role("answer-form").addEventListener("submit", (event) => {
@@ -218,6 +281,22 @@ function initialize(root, initialModel) {
   action("skip").addEventListener("click", () => {
     send(current().feedback ? "next_question" : "skip_question", {}, true);
   });
+  action("retry-dialog").addEventListener("click", () => send("retry_dialog", {}, true));
+  action("close-notice").addEventListener("click", () => notice.close());
+  action("notice-retry").addEventListener("click", () => {
+    notice.close();
+    send("retry_dialog", {}, true);
+  });
+  action("notice-skip").addEventListener("click", () => {
+    notice.close();
+    send("skip_question", {}, true);
+  });
+  action("analyze-user").addEventListener("click", () => {
+    analysisDialog.showModal();
+    if (!model.model.analysisRunning) send("analyze_user");
+  });
+  action("reanalyze-user").addEventListener("click", () => send("analyze_user"));
+  action("close-analysis").addEventListener("click", () => analysisDialog.close());
   action("bookmark").addEventListener("click", () => {
     send("toggle_bookmark", { marked: !current().question.bookmarked }, true);
   });
@@ -257,15 +336,28 @@ function initialize(root, initialModel) {
   return (updated) => {
     if (pending && updated.requestId < pending.requestId) return;
     const acknowledged = pending;
-    const advanced = acknowledged?.name === "next_day" && updated.day !== model.day;
+    const previous = model;
+    const sameLearner = updated.activeUser === previous.activeUser;
+    const advanced = sameLearner && updated.day !== previous.day;
     pending = null;
     model = updated;
     if (advanced || ["change_user", "confirm_settings", "reset_settings"].includes(acknowledged?.name)) {
       draftSettings = { ...model.settings.confirmed };
     }
     if (["next_question", "skip_question"].includes(acknowledged?.name)) drafts.delete(acknowledged.key);
-    if (advanced) drafts.clear();
+    if (advanced) {
+      for (const key of drafts.keys()) {
+        const [user, day] = JSON.parse(key);
+        if (user === previous.activeUser && day === previous.day) drafts.delete(key);
+      }
+    }
     render();
+    if (sameLearner && model.model.dayNotice && model.model.dayNotice !== previous.model.dayNotice) {
+      showNotice("Next Day", model.model.dayNotice);
+    } else if (sameLearner && mode === "dialogue" && current().pendingAnswer && model.model.dialogError
+               && model.model.dialogError !== previous.model.dialogError) {
+      showNotice("Dialog grading", `${model.model.dialogError} Your answer was saved. You can retry or skip.`, true);
+    }
     if (route !== "practice" || acknowledged?.route !== route || acknowledged.mode !== mode) return;
     if (acknowledged.name === "check_answer" && current().feedback) check.focus();
     if (["next_question", "skip_question"].includes(acknowledged.name) && current().question) answer.focus();

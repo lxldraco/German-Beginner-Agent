@@ -492,6 +492,7 @@ class GermanBeginnerAgent:
         attempts = [] if status == "skipped" else [{"correct": status == "correct", "answer": answer}]
         self.day["records"][exercise.id] = {
             "status": status, "attempts": attempts, "hint_check": hint_check,
+            "submission_order": self.day["revision"] + 1,
         }
         self._changed()
         self._save()
@@ -512,9 +513,10 @@ class GermanBeginnerAgent:
                     }
         return snapshot
 
-    def commit_practice_day(self, archived, next_day, settings):
+    def commit_practice_day(self, archived, next_day, settings, generated=()):
         """Publish the complete next day and its preceding history together."""
         self.settings = settings
+        self.bank.items.update({exercise.id: exercise for exercise in generated})
         self.learning.update(
             history=[*self.learning["history"], archived], today=next_day,
             tomorrow=None, mode=None, active_id=None,

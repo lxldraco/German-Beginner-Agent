@@ -14,6 +14,9 @@ from .practice_session import PracticeSession
 
 class PracticeSessionTest(unittest.TestCase):
     def setUp(self):
+        env = patch.dict("os.environ", {"OPENAI_API_KEY": ""})
+        env.start()
+        self.addCleanup(env.stop)
         self.session = PracticeSession()
 
     def send(self, name, mode=None, **data):

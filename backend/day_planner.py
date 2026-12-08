@@ -40,12 +40,23 @@ def review_priority(exercise, result, day_number, weak_tags, weakness_map):
     return REVIEW_ORDER[status], not matches_weakness, -priority, exercise.id
 
 
-def plan_next_day(history, current, exercises, level, weak_tags, weakness_map, settings, *, shuffle_slots=shuffle):
+def review_quota(settings):
+    old, new = (Fraction(str(settings.old_new_ratio[key])) for key in ("old", "new"))
+    count = settings.questions_per_module
+    return count - count * new // (old + new)
+
+
+def unseen_live(exercises, mode, level, seen):
+    return [exercise for exercise in exercises.values()
+            if exercise.mode == mode and exercise.level == level
+            and exercise.source == "live" and exercise.id not in seen]
+
+
+def plan_next_day(history, current, exercises, level, weak_tags, weakness_map, settings, *,
+                  generated=(), shuffle_slots=shuffle):
     """Return all three validated queues. Inputs are left intact if any queue is short."""
     count = settings.questions_per_module
-    old, new = (Fraction(str(settings.old_new_ratio[key])) for key in ("old", "new"))
-    target_new = count * new // (old + new)
-    target_review = count - target_new
+    target_review = review_quota(settings)
     weak_tags = set(weak_tags)
     day_number = current["number"]
     days = [*history, current]
@@ -65,7 +76,9 @@ def plan_next_day(history, current, exercises, level, weak_tags, weakness_map, s
              and exercise.source == "curated" and exercise.id not in latest),
             key=lambda exercise: (covered.issuperset(exercise.curr_tag), exercise.id),
         )
-        additions = candidates[:count - len(reviews)]
+        live = unseen_live(exercises, mode, level, latest)
+        live.extend(exercise for exercise in generated if exercise.mode == mode)
+        additions = [*live, *candidates][:count - len(reviews)]
         ids = [exercise.id for exercise in (*reviews, *additions)]
         if len(set(ids)) != count:
             raise InsufficientExercises(mode, len(set(ids)), count)

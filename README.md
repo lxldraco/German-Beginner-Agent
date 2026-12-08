@@ -23,11 +23,13 @@ python -m pip install -r ui/streamlit/requirements.txt
 python -m streamlit run ui/streamlit/app.py
 ```
 
-The local build starts offline. Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Vocabulary, Grammar and listed Dialog answers use case-sensitive local grading. Other Dialog answers remain ungraded until skipped or the day advances in this build.
+Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Vocabulary, Grammar and listed Dialog answers use case-sensitive local grading.
 
-**Next Day** uses the confirmed practice settings, ranks review exercises by each learner's history and preset weaknesses, and fills new slots with unseen Curated exercises at that learner's level. The default is 20 exercises per module with 50% new practice. If a module cannot fill its plan, the learner stays on the current day.
+**Next Day** uses confirmed settings, ranks review exercises by the learner's history and current weaknesses, and fills any remaining new slots with unseen Curated exercises at the learner's level. The default is 20 exercises per module with 50% new practice. If a module cannot fill its plan, the learner stays on the current day.
 
-Run the integration and scheduling tests with `python -m unittest backend.test_practice_session backend.test_day_planner`.
+Set `OPENAI_API_KEY` in the environment to enable live new exercises, grading for alternate Dialog answers, and **Analyze User Now**. The default model is `gpt-4.1-mini`. `OPENAI_MODEL` and `OPENAI_BASE_URL` allow an optional OpenAI-compatible configuration. Local grading and Curated practice work without a key. Model responses and generated exercises stay within the browser's practice session and an API request contains the exercise or learning evidence needed for that operation.
+
+Run the integration, scheduling and model tests with `python -m unittest backend.test_practice_session backend.test_day_planner backend.test_model_workflows`.
 
 The UI uses selected MIT-licensed Framework7 9.4.0 styles for buttons, segmented controls, cards and progress bars. The license is in `ui/streamlit/frontend/vendor/LICENSE`. The SVGs come from the original Figma artwork.
 

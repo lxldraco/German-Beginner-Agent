@@ -34,6 +34,7 @@
             <p class="hint-copy" id="practice-hint" hidden></p>
             <div class="answer-actions">
               <button type="submit" class="button button-fill primary" data-role="check">Check Answer</button>
+              <button type="button" class="button button-fill primary" data-action="retry-dialog" hidden>Retry Grading</button>
               <button type="button" class="button secondary" data-action="skip">Skip</button>
             </div>
           </form>
@@ -83,7 +84,7 @@
           <div><dt>Days</dt><dd data-role="user-days"></dd></div>
         </dl>
         <dl class="user-accuracy" data-role="user-accuracy"></dl>
-        <dl class="weaknesses"><dt>Weaknesses</dt><dd data-role="weaknesses"></dd></dl>
+        <button type="button" class="button secondary" data-action="analyze-user">Analyze User Now</button>
       </section>
 
       <section class="card plan">
@@ -93,4 +94,42 @@
       </section>
     </aside>
   </div>
+  <dialog class="model-modal" data-role="model-notice" aria-labelledby="model-notice-title">
+    <h2 id="model-notice-title" data-role="notice-title"></h2>
+    <p data-role="notice-message"></p>
+    <div class="modal-actions">
+      <button type="button" class="button secondary" data-action="close-notice">Close</button>
+      <button type="button" class="button secondary" data-action="notice-skip" hidden>Skip</button>
+      <button type="button" class="button button-fill primary" data-action="notice-retry" hidden>Retry Grading</button>
+    </div>
+  </dialog>
+  <dialog class="model-modal analysis-modal" data-role="analysis-dialog" aria-labelledby="analysis-title">
+    <h2 id="analysis-title">User’s Analysis</h2>
+    <p data-role="analysis-status" role="status" hidden></p>
+    <div class="analysis-columns">
+      <section>
+        <h3>Current analysis</h3>
+        <h4>Weakness</h4>
+        <p data-role="analysis-weakness"></p>
+        <h4>Persona</h4>
+        <p class="analysis-persona" data-role="analysis-persona"></p>
+      </section>
+      <section>
+        <h3>Initial preset</h3>
+        <h4>Weakness</h4>
+        <p data-role="preset-weakness"></p>
+        <h4>Persona</h4>
+        <p class="analysis-persona" data-role="preset-persona"></p>
+      </section>
+    </div>
+    <section data-role="analysis-comparison" hidden>
+      <h3 data-role="comparison-title"></h3>
+      <ul data-role="comparison-findings"></ul>
+      <p data-role="recency-note" hidden></p>
+    </section>
+    <div class="modal-actions">
+      <button type="button" class="button secondary" data-action="close-analysis">Close</button>
+      <button type="button" class="button button-fill primary" data-action="reanalyze-user">Analyze Again</button>
+    </div>
+  </dialog>
 </div>

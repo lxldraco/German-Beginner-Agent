@@ -1,5 +1,6 @@
 """Connect the Streamlit practice screen to the demo's per-session Agent Core."""
 
+from concurrent.futures import Future
 from dataclasses import dataclass, field, replace
 
 from .agent_core import (
@@ -8,15 +9,19 @@ from .agent_core import (
 )
 from .day_planner import InsufficientExercises, plan_next_day
 from .demo_data import (
-    DATA_ROOT, LEARNERS, DemoDefaults, SessionExerciseBank, SessionUserStore,
+    DATA_ROOT, LEARNERS, DemoDefaults, ExerciseIdRules, SessionExerciseBank, SessionUserStore,
     load_curated, load_learner, load_weakness_map,
 )
+from .learner_analysis import analyze_learner, prepare_analysis
+from .live_model import LiveModel, ModelError, NOT_CONFIGURED
 from .llm_adapter import LLMAdapter
+from .model_tasks import generate_next_day, grade_dialog, load_curricula
 from .settings import TestSettings
 
 QUANTITIES = range(4, 25, 2)
 RATIOS = range(0, 101, 5)
-QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "toggle_bookmark", "show_hint"}
+QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "toggle_bookmark", "show_hint",
+                   "retry_dialog"}
 
 
 def first_attempts(day, mode):
@@ -29,15 +34,36 @@ def accuracy(attempts, precision=None):
 
 
 @dataclass
+class DayRequest:
+    future: Future
+    snapshot: dict
+    settings: TestSettings
+
+
+@dataclass
+class DialogRequest:
+    future: Future
+    exercise_id: str
+
+
+@dataclass
 class DemoLearner:
     agent: GermanBeginnerAgent
     bookmarks: set[str] = field(default_factory=set)
     feedback: dict[str, str] = field(default_factory=dict)
     pending_dialog: dict[str, str] = field(default_factory=dict)
+    dialog_job: DialogRequest | None = None
+    dialog_error: str = ""
+    dialog_reason: str = ""
+    day_job: DayRequest | None = None
+    day_notice: str = ""
+    analysis_job: Future | None = None
+    analysis: dict | None = None
+    analysis_error: str = ""
 
 
 class PracticeSession:
-    def __init__(self, settings_path=None, *, data_root=DATA_ROOT):
+    def __init__(self, settings_path=None, *, data_root=DATA_ROOT, model=None):
         preset = DemoDefaults.load(data_root)
         self.user_id = preset.default_learner_id.lower()
         self.settings = (TestSettings.load(settings_path) if settings_path
@@ -53,6 +79,9 @@ class PracticeSession:
         self.confirmed = self.defaults.copy()
         curated = load_curated(data_root)
         self.weakness_map = load_weakness_map(data_root, curated)
+        self.curricula = load_curricula(data_root)
+        self.id_rules = ExerciseIdRules(data_root / "Agent_Core_Rules" / "Exercise_ID_Rules.json")
+        self.model = model if model is not None else LiveModel()
         self.learners = {}
         self.users = {}
         for name in LEARNERS:
@@ -88,7 +117,11 @@ class PracticeSession:
         if (payload.get("userId") != self.user_id or type(payload.get("day")) is not int
                 or payload["day"] != agent.day["number"]):
             return
-        if name in QUESTION_EVENTS:
+        if name == "poll_model":
+            self._poll_models(learner)
+        elif name == "analyze_user":
+            self._start_analysis(learner)
+        elif name in QUESTION_EVENTS and learner.day_job is None:
             self._question_event(name, payload, learner)
         elif name == "change_user":
             target = payload.get("targetUserId")
@@ -103,24 +136,103 @@ class PracticeSession:
             self._advance_day(learner)
 
     def _advance_day(self, learner):
+        if learner.day_job is not None:
+            return
+        self._cancel_dialog(learner)
+        learner.day_notice = ""
         agent = learner.agent
         initial = agent.profile["initial"]
         new = self.confirmed["newRatio"]
         ratio = self.settings.old_new_ratio or {"old": 100 - new, "new": new}
         settings = replace(self.settings, questions_per_module=self.confirmed["quantity"], old_new_ratio=ratio)
         snapshot = agent.practice_day_snapshot(learner.pending_dialog)
+        weak_tags = learner.analysis["weak_tag"] if learner.analysis is not None else initial["weak_tag"]
+        if self.model.enabled:
+            future = self.model.submit(generate_next_day(
+                self.model, tuple(agent.learning["history"]), snapshot, dict(agent.bank.items),
+                initial["level"], weak_tags, self.weakness_map, settings, self.curricula, self.id_rules,
+            ))
+            learner.day_job = DayRequest(future, snapshot, settings)
+            self.status = "Preparing the next day."
+            return
         try:
             next_day = plan_next_day(
                 agent.learning["history"], snapshot, agent.bank.items,
-                initial["level"], initial["weak_tag"], self.weakness_map, settings,
+                initial["level"], weak_tags, self.weakness_map, settings,
             )
         except InsufficientExercises as error:
             self.status = str(error)
             return
-        agent.commit_practice_day(snapshot, next_day, settings)
+        self._publish_day(learner, snapshot, next_day, settings)
+
+    def _publish_day(self, learner, snapshot, next_day, settings, generated=()):
+        learner.agent.commit_practice_day(snapshot, next_day, settings, generated)
         learner.feedback.clear()
         learner.pending_dialog.clear()
+        learner.dialog_reason = ""
         self.status = f"Day {next_day['number']} started."
+
+    def _start_dialog(self, learner, question):
+        learner.dialog_error = ""
+        if not self.model.enabled:
+            learner.dialog_error = NOT_CONFIGURED
+            return
+        answer = learner.pending_dialog[question.id]
+        learner.dialog_job = DialogRequest(self.model.submit(
+            grade_dialog(self.model, question, answer, self.curricula["dialogue"])
+        ), question.id)
+
+    @staticmethod
+    def _cancel_dialog(learner):
+        job = learner.dialog_job
+        learner.dialog_job = None
+        learner.dialog_error = ""
+        if job is not None:
+            job.future.cancel()
+
+    def _start_analysis(self, learner):
+        if learner.analysis_job is not None:
+            return
+        learner.analysis_error = ""
+        if not self.model.enabled:
+            learner.analysis_error = NOT_CONFIGURED
+            return
+        payload = prepare_analysis(learner.agent, self.weakness_map)
+        learner.analysis_job = self.model.submit(analyze_learner(self.model, payload))
+
+    def _poll_models(self, learner):
+        day_job = learner.day_job
+        if day_job is not None and day_job.future.done():
+            learner.day_job = None
+            try:
+                result = day_job.future.result()
+            except (InsufficientExercises, ModelError) as error:
+                self.status = str(error)
+                learner.day_notice = str(error)
+            else:
+                self._publish_day(learner, day_job.snapshot, result.day, day_job.settings, result.generated)
+                if result.notices:
+                    learner.day_notice = " ".join((*result.notices, "Curated exercises filled the remaining slots."))
+        dialog_job = learner.dialog_job
+        if dialog_job is not None and dialog_job.future.done():
+            learner.dialog_job = None
+            try:
+                correct, reason = dialog_job.future.result()
+            except ModelError as error:
+                learner.dialog_error = str(error)
+            else:
+                answer = learner.pending_dialog.pop(dialog_job.exercise_id)
+                question = learner.agent.bank.items[dialog_job.exercise_id]
+                learner.agent.finish_practice(question, "correct" if correct else "incorrect", answer)
+                learner.feedback["dialogue"] = question.id
+                learner.dialog_reason = reason
+        analysis_job = learner.analysis_job
+        if analysis_job is not None and analysis_job.done():
+            learner.analysis_job = None
+            try:
+                learner.analysis = analysis_job.result()
+            except ModelError as error:
+                learner.analysis_error = str(error)
 
     def _confirm_settings(self, payload):
         quantity, ratio = payload.get("quantity"), payload.get("newRatio")
@@ -154,16 +266,23 @@ class PracticeSession:
         if mode in learner.feedback:
             if name == "next_question":
                 del learner.feedback[mode]
+                if mode == "dialogue":
+                    learner.dialog_reason = ""
             return
         if name == "skip_question":
+            if mode == "dialogue":
+                self._cancel_dialog(learner)
             agent.finish_practice(question, "skipped")
             learner.pending_dialog.pop(question.id, None)
+        elif name == "retry_dialog" and question.id in learner.pending_dialog and learner.dialog_job is None:
+            self._start_dialog(learner, question)
         elif name == "check_answer" and question.id not in learner.pending_dialog:
             answer = payload.get("answer")
             if isinstance(answer, str) and answer.strip() and len(answer) <= 300:
                 correct = matches_practice_answer(question, answer)
                 if mode == "dialogue" and not correct:
                     learner.pending_dialog[question.id] = answer
+                    self._start_dialog(learner, question)
                 else:
                     agent.finish_practice(question, "correct" if correct else "incorrect", answer)
                     learner.feedback[mode] = question.id
@@ -192,6 +311,8 @@ class PracticeSession:
             if mode in learner.feedback:
                 attempt = day["records"][question.id]["attempts"][0]
                 feedback = {**attempt, "reference": question.answers[0], "explanation": question.explanation}
+                if mode == "dialogue" and learner.dialog_reason:
+                    feedback["reason"] = learner.dialog_reason
             pending_answer = learner.pending_dialog.get(question.id)
         return {"question": item, "feedback": feedback, "completed": completed, "quantity": len(ids),
                 "pendingAnswer": pending_answer,
@@ -203,12 +324,20 @@ class PracticeSession:
         agent = learner.agent
         day = agent.day
         history = [*agent.learning["history"], day]
+        initial = agent.profile["initial"]
         user = {**self.users[self.user_id], "days": day["number"],
                 "accuracy": {mode: accuracy([a for past in history for a in first_attempts(past, mode)], 1)
                              for mode in MODES},
-                "weaknesses": ", ".join(agent.profile["initial"]["weak_tag"]) or "—"}
+                "weaknesses": ", ".join(initial["weak_tag"]) or "—"}
         return {"requestId": self.request_id, "activeUser": self.user_id, "day": day["number"],
                 "users": list(self.users.values()), "user": user, "status": self.status,
+                "model": {
+                    "dayRunning": learner.day_job is not None, "dayNotice": learner.day_notice,
+                    "dialogRunning": learner.dialog_job is not None, "dialogError": learner.dialog_error,
+                    "analysisRunning": learner.analysis_job is not None, "analysisError": learner.analysis_error,
+                    "analysis": learner.analysis,
+                    "preset": {"weak_tag": initial["weak_tag"], "persona": initial["persona"]},
+                },
                 "settings": {"confirmed": self.confirmed, "quantityLocked": self.quantity_locked,
                              "ratioLocked": self.ratio_locked, "automaticRatio": False},
                 "modules": {mode: self._module_view(mode) for mode in MODES},

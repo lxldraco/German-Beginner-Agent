@@ -1,0 +1,560 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "curriculum_version": "0.1.0",
+    "project": "German Beginner Agent",
+    "module": "vocabulary",
+    "artifact_type": "curriculum_scope",
+    "status": "draft",
+    "created_on": "2026-12-06",
+    "sources_checked_on": "2026-12-06",
+    "target_levels": [
+      "A1",
+      "A2"
+    ],
+    "target_language": "de-DE",
+    "annotation_languages": [
+      "zh-Hans",
+      "en"
+    ],
+    "scope_zh": "用主题、词形示例和词条配额规定 A1/A2 词汇范围。",
+    "coverage": {
+      "topics": 24,
+      "topics_by_level": {
+        "A1": 12,
+        "A2": 12
+      },
+      "target_unique_lexemes": 1300,
+      "target_unique_lexemes_by_level": {
+        "A1": 600,
+        "A2": 700
+      },
+      "sample_forms": 144
+    },
+    "sources": [
+      {
+        "id": "goethe_a1",
+        "title": "Goethe-Zertifikat A1: Start Deutsch 1 — Wortliste",
+        "author_or_publisher": "Goethe-Institut",
+        "urls": [
+          "https://www.goethe.de/pro/relaunch/prf/el/A1_SD1_Wortliste_02.pdf"
+        ],
+        "role": "primary",
+        "actual_use": "核对 A1 交际领域、词类与难度范围",
+        "license_id": null,
+        "license_url": null,
+        "rights_evidence_urls": [
+          "https://www.goethe.de/de/m/spr/prf/ueb/pa1.html",
+          "https://www.goethe.de/pro/relaunch/prf/el/A1_SD1_Wortliste_02.pdf"
+        ],
+        "source_permission_scope_zh": "官方提供 PDF 查阅，未核实该 A1 PDF 有开放再发布许可。当前仅参照范围，未导入编选词表、编排或例句。",
+        "third_party_material_imported": false
+      },
+      {
+        "id": "goethe_a2",
+        "title": "Goethe-Zertifikat A2 — Wortliste",
+        "author_or_publisher": "Goethe-Institut",
+        "urls": [
+          "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf"
+        ],
+        "role": "primary",
+        "actual_use": "核对 A2 日常领域和相较 A1 的扩展幅度",
+        "license_id": null,
+        "license_url": null,
+        "rights_evidence_urls": [
+          "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf#page=2"
+        ],
+        "source_permission_scope_zh": "PDF 版权页声明受著作权保护，法定许可范围之外的利用需要书面同意。当前仅参照范围，未导入编选词表、编排或例句。",
+        "third_party_material_imported": false
+      },
+      {
+        "id": "basic_german",
+        "title": "Grundwortschatz Deutsch",
+        "author_or_publisher": "Willi Lange, Saburo Okamura, Joachim Scharloth",
+        "urls": [
+          "https://englisch.basic-german.com/"
+        ],
+        "role": "supporting",
+        "actual_use": "参考高频与跨语境通用性这一选词原则",
+        "license_id": "CC-BY-NC-SA-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "rights_evidence_urls": [
+          "https://englisch.basic-german.com/info.html"
+        ],
+        "source_permission_scope_zh": "项目许可声明覆盖其注明适用的发布内容。共享许可范围内的素材须署名、用于非商业目的，分发改编版须按相同许可并注明修改。当前未导入词项、频率、词网或数据库。",
+        "third_party_material_imported": false
+      },
+      {
+        "id": "cefr",
+        "title": "Common European Framework of Reference for Languages: Companion Volume (2020)",
+        "author_or_publisher": "Council of Europe",
+        "urls": [
+          "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+        ],
+        "role": "level_framework",
+        "actual_use": "参考 A1/A2 的交际能力范围",
+        "license_id": null,
+        "license_url": null,
+        "rights_evidence_urls": [],
+        "source_permission_scope_zh": "当前仅将 CEFR 作为能力分级框架，未导入描述符文本。各条目等级由项目拟定。",
+        "third_party_material_imported": false
+      }
+    ],
+    "rights": {
+      "third_party_use": "reference_only",
+      "content_provenance_zh": "根据公开资料参照范围。主题配额、场景设定、教学顺序和示例由本项目编写，未导入教材选编词表、原文练习、对话、媒体或数据库。",
+      "curriculum_license": null,
+      "publication_scope_zh": "当前保存范围为用户的 Drive 项目。对外发布时可由项目所有者决定项目稿的许可证。来源许可证只对应各来源适用的素材。"
+    },
+    "project_spec_url": "https://drive.google.com/file/d/1xyDMpgg7LykQmzCvdnHY7uoO7MGSNV01/view",
+    "integration_zh": "课程条目提供选题范围、顺序和标签。条目 ID 用于跨模块引用，题库另用 v0.3 的练习数据结构。",
+    "leveling_zh": "A1/A2 为项目教学分级。主题可在两级递进，A2 默认可复用 A1 已引入的词汇和结构。"
+  },
+  "selection_rules": {
+    "counting_unit_zh": "以词元和词类为单位，每级只为首次引入的词条分配配额。同一词条只归入一个主主题，词形变化、枚举数字和附属练习变体不额外计数。",
+    "level_progression_zh": "A1 优先收录可立即使用的高频基础词。A2 在新主题和更具体的日常活动中扩展。跨主题复现以及 A2 复用的 A1 词汇均不重复计入目标。",
+    "noun_forms_zh": "示例中的名词通常连定冠词显示。后续词条可另记录词性、复数和词义，屈折形式并入同一词条。",
+    "selection_priority_zh": "优先考虑日常使用频率、跨语境价值及与对话情景的关联。主题示例用于说明边界。",
+    "exercise_tags": [
+      "Word Recall",
+      "Noun Gender",
+      "Plural Forms",
+      "Spelling",
+      "Word Choice"
+    ]
+  },
+  "topics": [
+    {
+      "id": "v-a1-identity",
+      "level": "A1",
+      "title_en": "Personal details",
+      "scope_zh": "姓名、住址、籍贯、语言和基本身份信息。",
+      "target_lexeme_count": 35,
+      "sample_forms_de": [
+        "der Name",
+        "die Adresse",
+        "das Land",
+        "wohnen",
+        "heißen",
+        "sprechen"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-people",
+      "level": "A1",
+      "title_en": "People and family",
+      "scope_zh": "家庭成员、常见人物关系和基本人物称呼。",
+      "target_lexeme_count": 40,
+      "sample_forms_de": [
+        "die Mutter",
+        "der Bruder",
+        "das Kind",
+        "die Eltern",
+        "die Freundin",
+        "die Person"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-time",
+      "level": "A1",
+      "title_en": "Numbers, dates and time",
+      "scope_zh": "基数词、日期、周历及读钟的核心用词。",
+      "target_lexeme_count": 40,
+      "sample_forms_de": [
+        "null",
+        "zwanzig",
+        "die Uhr",
+        "der Montag",
+        "der Januar",
+        "der Geburtstag"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-routine",
+      "level": "A1",
+      "title_en": "Daily routine",
+      "scope_zh": "起居、个人护理和描述日常动作。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "aufstehen",
+        "frühstücken",
+        "schlafen",
+        "duschen",
+        "die Pause",
+        "müde"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-home",
+      "level": "A1",
+      "title_en": "Home and household",
+      "scope_zh": "房间、家具及家里常用物件。",
+      "target_lexeme_count": 50,
+      "sample_forms_de": [
+        "die Tür",
+        "das Zimmer",
+        "das Fenster",
+        "der Tisch",
+        "das Bett",
+        "der Schlüssel"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-mobility",
+      "level": "A1",
+      "title_en": "Local travel and directions",
+      "scope_zh": "地点、方向、短途交通和公共交通基础。",
+      "target_lexeme_count": 45,
+      "sample_forms_de": [
+        "der Bahnhof",
+        "die Haltestelle",
+        "der Bus",
+        "die Fahrkarte",
+        "links",
+        "geradeaus"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-food",
+      "level": "A1",
+      "title_en": "Food and drink",
+      "scope_zh": "日常食品、饮料、三餐和基本餐饮需求。",
+      "target_lexeme_count": 65,
+      "sample_forms_de": [
+        "der Apfel",
+        "das Brot",
+        "die Milch",
+        "der Kaffee",
+        "das Wasser",
+        "bestellen"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-shopping",
+      "level": "A1",
+      "title_en": "Shopping and clothes",
+      "scope_zh": "基础商品、衣着、颜色、价格和支付。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "die Hose",
+        "das Hemd",
+        "rot",
+        "billig",
+        "bar",
+        "bezahlen"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-study_work",
+      "level": "A1",
+      "title_en": "Study and work",
+      "scope_zh": "常见职业、课堂物品和基本学校或工作用语。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "die Schule",
+        "das Buch",
+        "der Stift",
+        "die Lehrerin",
+        "arbeiten",
+        "lernen"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-free_time",
+      "level": "A1",
+      "title_en": "Leisure and weather",
+      "scope_zh": "常见休闲活动、运动、兴趣和天气。",
+      "target_lexeme_count": 45,
+      "sample_forms_de": [
+        "schwimmen",
+        "malen",
+        "das Hobby",
+        "der Park",
+        "der Regen",
+        "sonnig"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-body_health",
+      "level": "A1",
+      "title_en": "Body and basic health",
+      "scope_zh": "高频身体部位和简单的身体感受。",
+      "target_lexeme_count": 40,
+      "sample_forms_de": [
+        "der Kopf",
+        "der Bauch",
+        "das Bein",
+        "krank",
+        "gesund",
+        "wehtun"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a1-function",
+      "level": "A1",
+      "title_en": "Core function words and descriptions",
+      "scope_zh": "常见代词、连接词、介词、程度词和跨主题的基本描述。",
+      "target_lexeme_count": 75,
+      "sample_forms_de": [
+        "ich",
+        "mein",
+        "und",
+        "hier",
+        "sehr",
+        "groß"
+      ],
+      "source_refs": [
+        "goethe_a1"
+      ]
+    },
+    {
+      "id": "v-a2-social",
+      "level": "A2",
+      "title_en": "Personal relationships and celebrations",
+      "scope_zh": "描述亲友、庆祝活动、来往和一般社交感受。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "die Nachbarin",
+        "die Einladung",
+        "das Geschenk",
+        "gratulieren",
+        "sich treffen",
+        "gemeinsam"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-planning",
+      "level": "A2",
+      "title_en": "Scheduling and coordination",
+      "scope_zh": "约时间、改变计划、时间段、期限和事件顺序。",
+      "target_lexeme_count": 50,
+      "sample_forms_de": [
+        "verschieben",
+        "absagen",
+        "der Zeitraum",
+        "pünktlich",
+        "inzwischen",
+        "spätestens"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-housing",
+      "level": "A2",
+      "title_en": "Housing and neighbourhood",
+      "scope_zh": "租住、看房、社区设施和简单维修。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "die Miete",
+        "die Einrichtung",
+        "das Erdgeschoss",
+        "besichtigen",
+        "renovieren",
+        "die Klingel"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-travel",
+      "level": "A2",
+      "title_en": "Travel and accommodation",
+      "scope_zh": "长途旅行、预订、住宿、延误和改乘。",
+      "target_lexeme_count": 65,
+      "sample_forms_de": [
+        "die Unterkunft",
+        "der Anschluss",
+        "die Verspätung",
+        "umsteigen",
+        "stornieren",
+        "das Gepäck"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-meals",
+      "level": "A2",
+      "title_en": "Cooking, recipes and dietary needs",
+      "scope_zh": "常见食材、料理动作、食谱单位和饮食偏好。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "die Zutat",
+        "das Rezept",
+        "die Portion",
+        "die Allergie",
+        "würzen",
+        "vegetarisch"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-transactions",
+      "level": "A2",
+      "title_en": "Shopping, returns and services",
+      "scope_zh": "退换货、付款、订单及简单的服务问题。",
+      "target_lexeme_count": 60,
+      "sample_forms_de": [
+        "die Quittung",
+        "der Umtausch",
+        "die Lieferung",
+        "die Gebühr",
+        "erstatten",
+        "beschädigt"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-wellbeing",
+      "level": "A2",
+      "title_en": "Health and appointments",
+      "scope_zh": "常见不适症状、就诊流程、用药说明词和日常保健。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "der Husten",
+        "das Fieber",
+        "die Praxis",
+        "die Versicherung",
+        "die Tablette",
+        "untersuchen"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-learning",
+      "level": "A2",
+      "title_en": "Learning and qualifications",
+      "scope_zh": "学习安排、课程和考试、申请材料和一般技能。",
+      "target_lexeme_count": 60,
+      "sample_forms_de": [
+        "die Anmeldung",
+        "der Unterricht",
+        "die Prüfung",
+        "die Unterlagen",
+        "bestehen",
+        "sich bewerben"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-work",
+      "level": "A2",
+      "title_en": "Work and communication",
+      "scope_zh": "工作安排、团队、办公交流及一般设备。",
+      "target_lexeme_count": 65,
+      "sample_forms_de": [
+        "die Abteilung",
+        "die Schicht",
+        "die Besprechung",
+        "die E-Mail",
+        "weiterleiten",
+        "ausdrucken"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-public",
+      "level": "A2",
+      "title_en": "Public services and money",
+      "scope_zh": "一般办事、银行和邮寄所需的基本词。",
+      "target_lexeme_count": 50,
+      "sample_forms_de": [
+        "das Bürgerbüro",
+        "der Ausweis",
+        "der Briefumschlag",
+        "das Konto",
+        "die Überweisung",
+        "unterschreiben"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-media",
+      "level": "A2",
+      "title_en": "Media, events and environment",
+      "scope_zh": "媒体、公共活动、户外场所和日常环保。",
+      "target_lexeme_count": 55,
+      "sample_forms_de": [
+        "die Ausstellung",
+        "die Veranstaltung",
+        "die Nachricht",
+        "der Müll",
+        "recyceln",
+        "der Wald"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    },
+    {
+      "id": "v-a2-description",
+      "level": "A2",
+      "title_en": "Experience, opinions and connections",
+      "scope_zh": "描述经历、简短表达理由，比较选择并串联信息。",
+      "target_lexeme_count": 75,
+      "sample_forms_de": [
+        "erleben",
+        "vergleichen",
+        "statt",
+        "deshalb",
+        "trotzdem",
+        "wahrscheinlich"
+      ],
+      "source_refs": [
+        "goethe_a2"
+      ]
+    }
+  ]
+}

@@ -358,3 +358,77 @@
   .plan-progress .progressbar { height: 4px; }
   .legend { margin-top: 0 !important; font-size: 10px; }
 }
+
+.model-modal {
+  width: min(460px, calc(100vw - 32px));
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+  padding: 22px;
+  border: 1px solid var(--control);
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.model-modal::backdrop {
+  background: rgb(20 30 55 / 45%);
+}
+
+.model-modal h2 {
+  margin: 0 0 8px;
+}
+
+.model-modal h3,
+.model-modal h4 {
+  margin: 10px 0 4px;
+}
+
+.model-modal p {
+  margin: 0 0 10px;
+  line-height: 1.5;
+}
+
+.analysis-modal {
+  width: min(900px, calc(100vw - 32px));
+}
+
+.analysis-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.analysis-columns section {
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--field);
+  overflow-wrap: anywhere;
+}
+
+.analysis-persona {
+  white-space: pre-wrap;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.modal-actions .button {
+  width: auto;
+  padding-inline: 14px;
+}
+
+.model-modal [hidden],
+.answer-actions [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .analysis-columns {
+    grid-template-columns: 1fr;
+  }
+}

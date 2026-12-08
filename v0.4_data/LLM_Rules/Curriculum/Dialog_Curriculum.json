@@ -1,0 +1,940 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "curriculum_version": "0.1.0",
+    "project": "German Beginner Agent",
+    "module": "dialogue",
+    "artifact_type": "curriculum_scope",
+    "status": "draft",
+    "created_on": "2026-12-06",
+    "sources_checked_on": "2026-12-06",
+    "target_levels": [
+      "A1",
+      "A2"
+    ],
+    "target_language": "de-DE",
+    "annotation_languages": [
+      "zh-Hans",
+      "en"
+    ],
+    "scope_zh": "按 A1/A2 规定日常生活中的对话情景、交际目标和语体。",
+    "coverage": {
+      "scenarios": 26,
+      "scenarios_by_level": {
+        "A1": 13,
+        "A2": 13
+      }
+    },
+    "sources": [
+      {
+        "id": "deutsch_im_blick",
+        "title": "Deutsch im Blick (2017 textbook)",
+        "author_or_publisher": "Zsuzsanna Abrams; COERLL; UT Austin",
+        "urls": [
+          "https://coerll.utexas.edu/dib/",
+          "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        ],
+        "role": "primary",
+        "actual_use": "参考人际交往、校园、出行、健康和住房等日常情境",
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_evidence_urls": [
+          "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf#page=4",
+          "https://coerll.utexas.edu/coerll/oer/deutsch-im-blick/"
+        ],
+        "source_permission_scope_zh": "2017 年教材 PDF 标明 CC BY 4.0，许可范围内允许共享和改编，包括商业用途，须保留署名、许可证并标注修改。网站附带的音视频、图片及第三方资源须逐项查验。当前仅参考情境和交际功能。",
+        "third_party_material_imported": false
+      },
+      {
+        "id": "willkommen",
+        "title": "Willkommen: Deutsch für alle",
+        "author_or_publisher": "Claudia Kost and Crystal Sawatzky; University of Alberta",
+        "urls": [
+          "https://pressbooks.openeducationalberta.ca/willkommen-deutsch/"
+        ],
+        "role": "supporting",
+        "actual_use": "参考以明确交际任务为目标的场景设计",
+        "license_id": "CC-BY-NC-SA-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "rights_evidence_urls": [
+          "https://pressbooks.openeducationalberta.ca/willkommen-deutsch/front-matter/acknowledgements/"
+        ],
+        "source_permission_scope_zh": "教材默认适用 CC BY-NC-SA 4.0，另行标注的材料除外。共享须署名、限非商业用途，分发改编版须按相同许可并注明修改。当前未导入教材文本、对话、练习或媒体。",
+        "third_party_material_imported": false
+      },
+      {
+        "id": "cefr",
+        "title": "Common European Framework of Reference for Languages: Companion Volume (2020)",
+        "author_or_publisher": "Council of Europe",
+        "urls": [
+          "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+        ],
+        "role": "level_framework",
+        "actual_use": "参考 A1/A2 的交际能力范围",
+        "license_id": null,
+        "license_url": null,
+        "rights_evidence_urls": [],
+        "source_permission_scope_zh": "当前仅将 CEFR 作为能力分级框架，未导入描述符文本。各条目等级由项目拟定。",
+        "third_party_material_imported": false
+      }
+    ],
+    "rights": {
+      "third_party_use": "reference_only",
+      "content_provenance_zh": "根据公开资料参照范围。主题配额、场景设定、教学顺序和示例由本项目编写，未导入教材选编词表、原文练习、对话、媒体或数据库。",
+      "curriculum_license": null,
+      "publication_scope_zh": "当前保存范围为用户的 Drive 项目。对外发布时可由项目所有者决定项目稿的许可证。来源许可证只对应各来源适用的素材。"
+    },
+    "project_spec_url": "https://drive.google.com/file/d/1xyDMpgg7LykQmzCvdnHY7uoO7MGSNV01/view",
+    "integration_zh": "课程条目提供选题范围、顺序和标签。条目 ID 用于跨模块引用，题库另用 v0.3 的练习数据结构。",
+    "leveling_zh": "A1/A2 为项目教学分级。主题可在两级递进，A2 默认可复用 A1 已引入的词汇和结构。"
+  },
+  "selection_rules": {
+    "progression_zh": "A1 用简短问答完成一个直接目标。A2 引入变化、原因、对方追问和必要的确认。",
+    "example_use_zh": "示范交流展示情景中的常见轮次。当前题卡可从情景中取一个应答轮次，另建练习的标准答案与评分规则。",
+    "reference_files": {
+      "vocabulary_topic_ids": "Vocabulary_Curriculum.json",
+      "grammar_point_ids": "Grammar_Curriculum.json"
+    },
+    "speaker_roles": {
+      "learner": "学习者扮演的一方",
+      "partner": "交谈对象"
+    },
+    "registers": {
+      "formal": "用 Sie 等正式表达",
+      "informal": "用 du 等非正式表达"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "d-a1-greet",
+      "level": "A1",
+      "title_en": "Meeting someone",
+      "title_zh": "认识新同学",
+      "register": "informal",
+      "communicative_goal_zh": "打招呼、介绍名字并回应。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a1-identity",
+        "v-a1-people"
+      ],
+      "grammar_point_ids": [
+        "g-a1-01",
+        "g-a1-03"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Hallo, ich bin Nele. Wie heißt du?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Ich heiße Emir. Schön, dich kennenzulernen!"
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-formal_details",
+      "level": "A1",
+      "title_en": "Giving contact details",
+      "title_zh": "在前台登记",
+      "register": "formal",
+      "communicative_goal_zh": "在正式场合说出姓氏和住址。",
+      "practice_tag": "Formal vs. Informal",
+      "vocabulary_topic_ids": [
+        "v-a1-identity",
+        "v-a1-time"
+      ],
+      "grammar_point_ids": [
+        "g-a1-07",
+        "g-a1-12"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Guten Tag. Wie ist Ihr Nachname?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Mein Nachname ist Özdemir."
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Und wie ist Ihre Adresse?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Bahnhofstraße zwölf."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-repeat",
+      "level": "A1",
+      "title_en": "Asking for repetition",
+      "title_zh": "请求重说",
+      "register": "formal",
+      "communicative_goal_zh": "说明没有听清，请对方说慢一点或重复。",
+      "practice_tag": "Response Appropriateness",
+      "vocabulary_topic_ids": [
+        "v-a1-identity",
+        "v-a1-function"
+      ],
+      "grammar_point_ids": [
+        "g-a1-06",
+        "g-a1-17"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Entschuldigung, können Sie das bitte wiederholen?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, gern. Der Kurs ist in Raum zwölf."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-classroom",
+      "level": "A1",
+      "title_en": "Asking about classroom objects",
+      "title_zh": "在教室借物",
+      "register": "informal",
+      "communicative_goal_zh": "询问对方有没有某样东西并回答。",
+      "practice_tag": "Question Formation",
+      "vocabulary_topic_ids": [
+        "v-a1-study_work",
+        "v-a1-function"
+      ],
+      "grammar_point_ids": [
+        "g-a1-06",
+        "g-a1-11"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Hast du einen Stift?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Ja, hier bitte."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-family",
+      "level": "A1",
+      "title_en": "Talking about family",
+      "title_zh": "介绍家人",
+      "register": "informal",
+      "communicative_goal_zh": "询问并回答家人的基本信息。",
+      "practice_tag": "Context Comprehension",
+      "vocabulary_topic_ids": [
+        "v-a1-people",
+        "v-a1-identity"
+      ],
+      "grammar_point_ids": [
+        "g-a1-07",
+        "g-a1-04"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Hast du Geschwister?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Ja, ich habe eine Schwester."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-coffee",
+      "level": "A1",
+      "title_en": "Ordering at a café",
+      "title_zh": "在咖啡馆点单",
+      "register": "formal",
+      "communicative_goal_zh": "用礼貌表达点饮品并回答店员的追问。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a1-food"
+      ],
+      "grammar_point_ids": [
+        "g-a1-24",
+        "g-a1-13"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Was möchten Sie trinken?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Einen Kaffee, bitte."
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Mit Milch?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Nein, danke."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-grocery",
+      "level": "A1",
+      "title_en": "Buying groceries",
+      "title_zh": "在市场问价",
+      "register": "formal",
+      "communicative_goal_zh": "报出数量并询问总价。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a1-food",
+        "v-a1-shopping",
+        "v-a1-time"
+      ],
+      "grammar_point_ids": [
+        "g-a1-09",
+        "g-a1-07"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Zwei Äpfel, bitte. Was kosten sie zusammen?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Zwei Euro."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-clothes",
+      "level": "A1",
+      "title_en": "Asking for a different size",
+      "title_zh": "在店里询问尺码",
+      "register": "formal",
+      "communicative_goal_zh": "指出想要的商品，询问是否有另一个尺码。",
+      "practice_tag": "Question Formation",
+      "vocabulary_topic_ids": [
+        "v-a1-shopping"
+      ],
+      "grammar_point_ids": [
+        "g-a1-06",
+        "g-a1-11"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Haben Sie das Hemd auch in Größe M?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, einen Moment bitte."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-directions",
+      "level": "A1",
+      "title_en": "Asking for directions",
+      "title_zh": "问路去车站",
+      "register": "formal",
+      "communicative_goal_zh": "询问熟悉地点的位置并理解简短路线。",
+      "practice_tag": "Context Comprehension",
+      "vocabulary_topic_ids": [
+        "v-a1-mobility",
+        "v-a1-function"
+      ],
+      "grammar_point_ids": [
+        "g-a1-07",
+        "g-a1-21"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Entschuldigung, wo ist der Bahnhof?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Gehen Sie geradeaus und dann links."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-ticket",
+      "level": "A1",
+      "title_en": "Buying a local ticket",
+      "title_zh": "买车票",
+      "register": "formal",
+      "communicative_goal_zh": "说明目的地、票数并购买车票。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a1-mobility",
+        "v-a1-time",
+        "v-a1-shopping"
+      ],
+      "grammar_point_ids": [
+        "g-a1-21",
+        "g-a1-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Eine Fahrkarte nach Tübingen, bitte."
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Einfach oder hin und zurück?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Einfach, bitte."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-routine",
+      "level": "A1",
+      "title_en": "Describing a routine",
+      "title_zh": "聊日常作息",
+      "register": "informal",
+      "communicative_goal_zh": "询问平常几点起床或上班并答复。",
+      "practice_tag": "Question Formation",
+      "vocabulary_topic_ids": [
+        "v-a1-routine",
+        "v-a1-time"
+      ],
+      "grammar_point_ids": [
+        "g-a1-16",
+        "g-a1-20"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Wann stehst du auf?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Unter der Woche stehe ich um sieben Uhr auf."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-meetup",
+      "level": "A1",
+      "title_en": "Making a simple plan",
+      "title_zh": "约一个见面时间",
+      "register": "informal",
+      "communicative_goal_zh": "提出时间，接受或简单拒绝。",
+      "practice_tag": "Response Appropriateness",
+      "vocabulary_topic_ids": [
+        "v-a1-free_time",
+        "v-a1-time"
+      ],
+      "grammar_point_ids": [
+        "g-a1-06",
+        "g-a1-20"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Hast du am Freitag Zeit?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Am Freitag nicht. Passt dir Samstag?"
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a1-symptom",
+      "level": "A1",
+      "title_en": "Saying what hurts",
+      "title_zh": "简单说明身体不适",
+      "register": "formal",
+      "communicative_goal_zh": "在诊所直接说出哪里不舒服。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a1-body_health"
+      ],
+      "grammar_point_ids": [
+        "g-a1-07",
+        "g-a1-02"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Was fehlt Ihnen?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Mein Bauch tut weh."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-reschedule",
+      "level": "A2",
+      "title_en": "Rescheduling an appointment",
+      "title_zh": "改约时间",
+      "register": "formal",
+      "communicative_goal_zh": "说明时间冲突，提出另一个时间并确认。",
+      "practice_tag": "Response Appropriateness",
+      "vocabulary_topic_ids": [
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-14",
+        "g-a2-20"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich kann morgen nicht kommen, weil ich arbeiten muss. Geht Donnerstag?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, hätten Sie am Donnerstag um zehn Zeit?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Ja, das passt."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-hotel",
+      "level": "A2",
+      "title_en": "Checking in at a hotel",
+      "title_zh": "酒店入住",
+      "register": "formal",
+      "communicative_goal_zh": "说明已预订，询问早餐或入住安排。",
+      "practice_tag": "Question Formation",
+      "vocabulary_topic_ids": [
+        "v-a2-travel",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-02",
+        "g-a2-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Guten Abend. Ich habe ein Zimmer reserviert. Wissen Sie, wann das Frühstück beginnt?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ab sieben Uhr."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-connection",
+      "level": "A2",
+      "title_en": "Handling a missed connection",
+      "title_zh": "错过换乘",
+      "register": "formal",
+      "communicative_goal_zh": "说明原因并询问下一班车。",
+      "practice_tag": "Context Comprehension",
+      "vocabulary_topic_ids": [
+        "v-a2-travel"
+      ],
+      "grammar_point_ids": [
+        "g-a2-03",
+        "g-a2-20",
+        "g-a2-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich habe den Anschluss verpasst. Wissen Sie, wann der nächste Zug fährt?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Er fährt in zwanzig Minuten von Gleis drei."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-return",
+      "level": "A2",
+      "title_en": "Returning a purchase",
+      "title_zh": "退换有问题的商品",
+      "register": "formal",
+      "communicative_goal_zh": "说明购买时间和问题，提出退换请求。",
+      "practice_tag": "Response Appropriateness",
+      "vocabulary_topic_ids": [
+        "v-a2-transactions"
+      ],
+      "grammar_point_ids": [
+        "g-a2-01",
+        "g-a2-20"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich habe die Jacke gestern gekauft. Der Reißverschluss ist kaputt. Kann ich sie umtauschen?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja. Haben Sie den Kassenbon dabei?"
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-meal_needs",
+      "level": "A2",
+      "title_en": "Checking dietary suitability",
+      "title_zh": "询问餐点成分",
+      "register": "formal",
+      "communicative_goal_zh": "说明饮食需求，并问菜里是否含某种成分。",
+      "practice_tag": "Question Formation",
+      "vocabulary_topic_ids": [
+        "v-a2-meals"
+      ],
+      "grammar_point_ids": [
+        "g-a2-11",
+        "g-a2-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich darf keine Nüsse essen. Wissen Sie, ob im Kuchen Nüsse sind?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, im Schokokuchen sind Haselnüsse."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-viewing",
+      "level": "A2",
+      "title_en": "Arranging a flat viewing",
+      "title_zh": "预约看房",
+      "register": "formal",
+      "communicative_goal_zh": "询问房屋条件并约看房时间。",
+      "practice_tag": "Formal vs. Informal",
+      "vocabulary_topic_ids": [
+        "v-a2-housing",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-18",
+        "g-a2-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich interessiere mich für die Wohnung. Ist die Heizung in der Miete enthalten?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja. Können Sie am Mittwoch zur Besichtigung kommen?"
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-repair",
+      "level": "A2",
+      "title_en": "Reporting a problem at home",
+      "title_zh": "报告家中故障",
+      "register": "formal",
+      "communicative_goal_zh": "说明故障持续多久并询问维修时间。",
+      "practice_tag": "Context Comprehension",
+      "vocabulary_topic_ids": [
+        "v-a2-housing",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-14",
+        "g-a2-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Unsere Heizung funktioniert seit gestern nicht. Wissen Sie, wann jemand vorbeikommen kann?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Morgen zwischen acht und zehn."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-doctor",
+      "level": "A2",
+      "title_en": "Making a doctor's appointment",
+      "title_zh": "预约就诊",
+      "register": "formal",
+      "communicative_goal_zh": "交代症状和持续时间，确认能否当天就诊。",
+      "practice_tag": "Response Appropriateness",
+      "vocabulary_topic_ids": [
+        "v-a2-wellbeing",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-14",
+        "g-a2-21"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich habe seit drei Tagen Husten. Haben Sie heute noch einen Termin frei?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, kommen Sie bitte um halb vier."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-postal",
+      "level": "A2",
+      "title_en": "Mailing a parcel",
+      "title_zh": "邮寄包裹",
+      "register": "formal",
+      "communicative_goal_zh": "说明寄件目的地，询问费用或预计时间。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a2-public",
+        "v-a2-transactions"
+      ],
+      "grammar_point_ids": [
+        "g-a2-11",
+        "g-a2-17"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich möchte dieses Paket nach Spanien schicken. Welche Variante ist günstiger?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Der Versand ohne Sendungsverfolgung kostet weniger."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-course",
+      "level": "A2",
+      "title_en": "Enrolling in a course",
+      "title_zh": "咨询课程报名",
+      "register": "formal",
+      "communicative_goal_zh": "询问报名方式、开课时间和所需材料。",
+      "practice_tag": "Question Formation",
+      "vocabulary_topic_ids": [
+        "v-a2-learning",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-15",
+        "g-a2-24"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Ich möchte mich für den Kurs anmelden. Wissen Sie, welche Unterlagen ich brauche?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Bitte bringen Sie Ihren Ausweis mit."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-colleague",
+      "level": "A2",
+      "title_en": "Coordinating with a colleague",
+      "title_zh": "跟同事交接任务",
+      "register": "informal",
+      "communicative_goal_zh": "请同事帮忙，说明理由并约定完成时间。",
+      "practice_tag": "Response Appropriateness",
+      "vocabulary_topic_ids": [
+        "v-a2-work",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-07",
+        "g-a2-09",
+        "g-a2-20"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Kannst du mir die Liste bis vier schicken? Ich brauche sie für die Besprechung."
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, ich schicke sie dir gleich."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-weekend",
+      "level": "A2",
+      "title_en": "Talking about the weekend",
+      "title_zh": "讲述周末经历",
+      "register": "informal",
+      "communicative_goal_zh": "提问并用简短过去时叙述自己的经历。",
+      "practice_tag": "Everyday Expressions",
+      "vocabulary_topic_ids": [
+        "v-a2-social",
+        "v-a2-media",
+        "v-a2-description"
+      ],
+      "grammar_point_ids": [
+        "g-a2-01",
+        "g-a2-03",
+        "g-a2-04"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "partner",
+          "text_de": "Was hast du am Wochenende gemacht?"
+        },
+        {
+          "speaker": "learner",
+          "text_de": "Ich bin nach Freiburg gefahren und habe eine Freundin besucht."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    },
+    {
+      "id": "d-a2-alternatives",
+      "level": "A2",
+      "title_en": "Choosing a plan together",
+      "title_zh": "讨论活动备选方案",
+      "register": "informal",
+      "communicative_goal_zh": "比较两个选项，给出理由和备选方案。",
+      "practice_tag": "Context Comprehension",
+      "vocabulary_topic_ids": [
+        "v-a2-media",
+        "v-a2-description",
+        "v-a2-planning"
+      ],
+      "grammar_point_ids": [
+        "g-a2-17",
+        "g-a2-20",
+        "g-a2-22"
+      ],
+      "model_exchange": [
+        {
+          "speaker": "learner",
+          "text_de": "Das Konzert ist teurer als das Kino. Wollen wir lieber ins Kino gehen?"
+        },
+        {
+          "speaker": "partner",
+          "text_de": "Ja, wenn wir noch Karten bekommen."
+        }
+      ],
+      "source_refs": [
+        "deutsch_im_blick",
+        "willkommen"
+      ]
+    }
+  ]
+}
