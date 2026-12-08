@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="826" viewBox="0 0 1360 826" role="img" aria-labelledby="title description">
+  <title id="title">German Beginner Agent v0.4 demo architecture</title>
+  <desc id="description">The Streamlit interface sends practice events to PracticeSession and Agent Core. Python loads read-only JSON and rules, reads and writes isolated session state, and uses an LLM adapter for Dialog grading, new-item generation, and learner analysis.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="#607894"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="#16736C"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="#995D27"/>
+    </marker>
+  </defs>
+  <rect width="1360" height="826" fill="#F4F7FB"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#16263B">
+    <text x="54" y="71" font-size="44" font-weight="700">German Beginner Agent</text>
+    <text x="56" y="108" font-size="25" fill="#496078">v0.4 Demo Architecture</text>
+    <path d="M55 132H1305" stroke="#C7D5E4"/>
+
+    <rect x="398" y="158" width="564" height="123" rx="14" fill="#FFF" stroke="#BACCE0" stroke-width="2"/>
+    <text x="423" y="194" font-size="25" font-weight="700" fill="#1554AA">Streamlit Interface</text>
+    <text x="423" y="227" font-size="21">Vocabulary, Dialog, Grammar, Dev Handler</text>
+    <text x="423" y="254" font-size="19" fill="#496078">Learner switch, progress, feedback, analysis</text>
+
+    <rect x="55" y="349" width="255" height="213" rx="14" fill="#E9F5F2" stroke="#A8CEC9" stroke-width="2"/>
+    <text x="76" y="388" font-size="22" font-weight="700" fill="#0B6A64">Read-Only Inputs</text>
+    <text x="76" y="424" font-size="19">Initial Profiles &amp; Plans</text>
+    <text x="76" y="454" font-size="19">Practice History</text>
+    <text x="76" y="484" font-size="19">Curated Questions</text>
+    <text x="76" y="514" font-size="19">Curricula &amp; Rule Guides</text>
+    <text x="76" y="544" font-size="19">Default Settings</text>
+
+    <rect x="398" y="349" width="564" height="213" rx="14" fill="#E9F1FF" stroke="#98B5E4" stroke-width="2"/>
+    <text x="423" y="388" font-size="25" font-weight="700" fill="#1554AA">PracticeSession &amp; Agent Core</text>
+    <text x="423" y="421" font-size="19">Handle Events, Grade Answers &amp; Track Progress</text>
+    <path d="M423 440H937" stroke="#BDCFEB"/>
+    <text x="423" y="474" font-size="19">Rank Reviews &amp; Plan the Next Day</text>
+    <text x="423" y="503" font-size="19">Validate Generated Items &amp; Fill from Curated Bank</text>
+    <text x="423" y="536" font-size="19" fill="#496078">Advance only when all three practice plans are valid</text>
+
+    <rect x="1050" y="349" width="255" height="213" rx="14" fill="#FFF3E7" stroke="#E4C69C" stroke-width="2"/>
+    <text x="1071" y="388" font-size="23" font-weight="700" fill="#8C511F">LLM Adapter</text>
+    <text x="1071" y="424" font-size="19">Dialog Answer Checks</text>
+    <text x="1071" y="454" font-size="19">New-Item Generation</text>
+    <text x="1071" y="484" font-size="19">Learner Analysis</text>
+    <text x="1071" y="520" font-size="19" font-weight="700" fill="#8C511F">External Model API</text>
+
+    <rect x="398" y="630" width="564" height="119" rx="14" fill="#FFF" stroke="#BACCE0" stroke-width="2"/>
+    <text x="423" y="667" font-size="25" font-weight="700" fill="#1554AA">Streamlit Session State</text>
+    <text x="423" y="700" font-size="19">Separate Plans, Progress &amp; Items for Alex and Sam</text>
+    <text x="423" y="727" font-size="19" fill="#496078">Session-Wide Dev Handler Settings</text>
+
+    <g fill="none" stroke="#607894" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M618 281V345"/>
+      <path d="M742 349V285"/>
+      <path d="M618 562V626"/>
+      <path d="M742 630V566"/>
+    </g>
+    <path d="M310 460H394" fill="none" stroke="#16736C" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+    <g fill="none" stroke="#995D27" stroke-width="2.5" marker-end="url(#arrow-amber)">
+      <path d="M962 440H1046"/>
+      <path d="M1050 478H966"/>
+    </g>
+    <g font-size="16" fill="#496078">
+      <text x="607" y="320" text-anchor="end">Events</text>
+      <text x="753" y="320">View state</text>
+      <text x="607" y="601" text-anchor="end">Write</text>
+      <text x="753" y="601">Read</text>
+      <text x="354" y="447" text-anchor="middle" fill="#0B6A64">Load</text>
+      <text x="1006" y="426" text-anchor="middle" fill="#8C511F">Request</text>
+      <text x="1006" y="503" text-anchor="middle" fill="#8C511F">Result</text>
+    </g>
+    <path d="M55 780H1305" stroke="#C7D5E4"/>
+    <text x="56" y="807" font-size="18" fill="#496078">Browser tabs have independent sessions. Each new session starts from the Initial data.</text>
+  </g>
+</svg>

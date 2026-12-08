@@ -28,3 +28,9 @@ The local demo needs no API key. Alex and Sam each have their own progress and s
 Run the integration tests with `python -m unittest backend.test_practice_session`.
 
 The UI uses selected MIT-licensed Framework7 9.4.0 styles for buttons, segmented controls, cards and progress bars. The license is in `ui/streamlit/frontend/vendor/LICENSE`. The SVGs come from the original Figma artwork.
+
+## Planned v0.4 architecture
+
+The diagram shows the target design for the v0.4 demo. The hosted link above opens the v0.3 implementation.
+
+![German Beginner Agent v0.4 demo architecture](docs/german-beginner-agent-v0.4-architecture.svg)
