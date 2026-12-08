@@ -186,7 +186,6 @@ class PracticeSessionTest(unittest.TestCase):
 
     def test_confirmed_next_day_settings_are_shared_in_this_session(self):
         self.send("confirm_settings", quantity=4, newRatio=0)
-        self.send("reset_settings")
         self.send("next_day")
         view = self.session.view()
         self.assertEqual(view["day"], 5)
@@ -200,6 +199,55 @@ class PracticeSessionTest(unittest.TestCase):
         self.assertEqual(view["settings"]["confirmed"], {"quantity": 4, "newRatio": 0})
         self.send("change_user", targetUserId="alex")
         self.assertEqual(self.session.view()["day"], 5)
+
+    def test_reset_cancel_restores_unconfirmed_draft_and_keeps_confirmed_next_day_settings(self):
+        self.send("change_user", targetUserId="sam")
+        self.send("confirm_settings", quantity=4, newRatio=25)
+        draft = {"quantity": 6, "newRatio": 70}
+        self.send("draft_settings", settingsDraft=draft)
+        self.send("reset_settings")
+        view = self.session.view()
+        self.assertEqual(view["settings"]["draft"], {"quantity": 20, "newRatio": 50})
+        self.assertEqual(view["settings"]["confirmed"], {"quantity": 4, "newRatio": 25})
+        self.assertTrue(view["settings"]["resetOpen"])
+        self.send("cancel_reset_settings")
+        view = self.session.view()
+        self.assertFalse(view["settings"]["resetOpen"])
+        self.assertEqual(view["settings"]["draft"], draft)
+        self.assertIn("Click Confirm", view["status"])
+        self.assertEqual((view["activeUser"], view["day"]), ("sam", 7))
+        self.assert_progress([20, 19, 19])
+        self.send("next_day")
+        view = self.session.view()
+        self.assertEqual(view["settings"]["draft"], draft)
+        self.assertEqual(view["day"], 8)
+        for module in view["modules"].values():
+            self.assertEqual((module["quantity"], module["review"]), (4, 75))
+
+    def test_reset_confirm_uses_defaults_for_next_day_and_preserves_active_progress(self):
+        self.send("confirm_settings", quantity=4, newRatio=0)
+        self.send("change_user", targetUserId="sam")
+        self.send("reset_settings", settingsDraft={"quantity": 6, "newRatio": 65})
+        self.send("confirm_reset_settings")
+        view = self.session.view()
+        self.assertEqual((view["activeUser"], view["day"]), ("sam", 7))
+        self.assert_progress([20, 19, 19])
+        self.assertEqual(view["settings"]["draft"], {"quantity": 20, "newRatio": 50})
+        self.assertEqual(view["settings"]["confirmed"], view["settings"]["draft"])
+        self.assertFalse(view["settings"]["resetOpen"])
+        self.send("next_day")
+        self.assertEqual(self.session.view()["day"], 8)
+        for module in self.session.view()["modules"].values():
+            self.assertEqual((module["quantity"], module["review"]), (20, 50))
+
+    def test_reset_cancel_does_not_prompt_to_confirm_an_already_saved_draft(self):
+        self.send("confirm_settings", quantity=4, newRatio=25)
+        self.send("reset_settings")
+        self.send("cancel_reset_settings")
+        view = self.session.view()
+        self.assertEqual(view["settings"]["draft"], view["settings"]["confirmed"])
+        self.assertIn("last confirmed settings", view["status"])
+        self.assertNotIn("Click Confirm", view["status"])
 
     def test_both_first_next_days_have_twenty_distinct_items_with_half_new_offline(self):
         with patch("backend.llm_adapter.LLMAdapter.request", side_effect=AssertionError("Model called")):

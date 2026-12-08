@@ -5,6 +5,7 @@ const THEME_KEYS = ["accent", "canvas", "surface", "field", "control", "segment"
 
 const percent = (value) => `${Math.min(100, Math.max(0, value))}%`;
 const accuracyLabel = (value) => value === null ? "—" : percent(value);
+const settingsDiffer = (left, right) => left.quantity !== right.quantity || left.newRatio !== right.newRatio;
 const COMPARISON_STATUS = {
   supported: "Supported", partly_supported: "Partly supported",
   divergent: "Divergent", insufficient_evidence: "Insufficient evidence",
@@ -43,13 +44,16 @@ function initialize(root, initialModel) {
   const userSelect = role("user");
   const notice = role("model-notice");
   const analysisDialog = role("analysis-dialog");
+  const resetDialog = role("reset-dialog");
+  const waitNotice = role("model-wait");
   const drafts = new Map();
   let model = initialModel;
   let route = "practice";
   let mode = "vocabulary";
-  let draftSettings = { ...model.settings.confirmed };
+  let draftSettings = { ...model.settings.draft };
   let pending = null;
   let pollTimer;
+  let draftTimer;
   let renderedKey;
   const current = () => model.modules[mode];
   const questionKey = () => JSON.stringify([model.activeUser, model.day, current().question?.id]);
@@ -57,16 +61,19 @@ function initialize(root, initialModel) {
   function send(name, payload = {}, forQuestion = false) {
     if (pending) return;
     clearTimeout(pollTimer);
+    clearTimeout(draftTimer);
     const requestId = model.requestId + 1;
     const scope = forQuestion ? { module: mode, questionId: current().question.id } : {};
+    const settings = settingsDiffer(draftSettings, model.settings.draft) ? { settingsDraft: draftSettings } : {};
     pending = { requestId, name, mode, route, key: questionKey() };
     renderControls();
     root.practiceEmit({ schemaVersion: SCHEMA_VERSION, requestId, name,
-      payload: { userId: model.activeUser, day: model.day, ...scope, ...payload } });
+      payload: { userId: model.activeUser, day: model.day, ...scope, ...settings, ...payload } });
   }
 
   function schedulePoll() {
     clearTimeout(pollTimer);
+    if (model.settings.resetOpen) return;
     const jobs = model.model;
     if (jobs.dayRunning || jobs.dialogRunning || jobs.analysisRunning) {
       pollTimer = setTimeout(() => {
@@ -128,7 +135,6 @@ function initialize(root, initialModel) {
     if (feedback) answer.value = feedback.answer;
     if (pendingAnswer) answer.value = pendingAnswer;
     check.textContent = feedback ? "Next Question" : "Check Answer";
-    action("bookmark").setAttribute("aria-pressed", String(Boolean(question?.bookmarked)));
     const status = role("feedback");
     const message = feedback?.correct ? "Correct." : "Correct answer:";
     if (feedback) {
@@ -172,7 +178,7 @@ function initialize(root, initialModel) {
     role("user-days").textContent = user.days;
     role("user-accuracy").replaceChildren(...Object.entries(MODULES).map(([id, name]) => {
       const row = makeElement("div");
-      row.append(makeElement("dt", name), makeElement("dd", accuracyLabel(user.accuracy[id])));
+      row.append(makeElement("dt", `${name} Accuracy`), makeElement("dd", accuracyLabel(user.accuracy[id])));
       return row;
     }));
   }
@@ -209,6 +215,20 @@ function initialize(root, initialModel) {
     if (!notice.open) notice.showModal();
   }
 
+  function renderModelWait() {
+    if (typeof waitNotice.showPopover !== "function") return;
+    const jobs = model.model;
+    const message = jobs.dayRunning ? "Preparing the next day…"
+      : jobs.dialogRunning ? "Checking your Dialog answer…" : "";
+    const open = waitNotice.matches(":popover-open");
+    if (message && !resetDialog.open && !analysisDialog.open && !notice.open) {
+      if (waitNotice.textContent !== message) waitNotice.textContent = message;
+      if (!open) waitNotice.showPopover();
+    } else if (open) {
+      waitNotice.hidePopover();
+    }
+  }
+
   function settingIsLocked(field) {
     return field === "quantity" ? model.settings.quantityLocked : model.settings.ratioLocked;
   }
@@ -230,10 +250,9 @@ function initialize(root, initialModel) {
       input.value = value;
       input.style.setProperty("--fill", percent(100 * (value - Number(input.min)) / (Number(input.max) - Number(input.min))));
       role(`${field}-display`).textContent = field === "newRatio" ? percent(value) : value;
-      if (field === "newRatio") {
-        input.title = model.settings.automaticRatio ? "The review mix is automatic until you confirm a ratio." : "";
-      }
     }
+    role("settings-draft-note").hidden = model.settings.resetOpen
+      || !settingsDiffer(draftSettings, model.settings.confirmed);
   }
 
   function renderControls() {
@@ -245,10 +264,10 @@ function initialize(root, initialModel) {
     action("retry-dialog").hidden = !pendingAnswer || model.model.dialogRunning;
     action("retry-dialog").disabled = blocked;
     action("skip").disabled = Boolean(blocked || !question);
-    action("bookmark").disabled = Boolean(blocked || !question);
     action("hint").disabled = Boolean(blocked || !question);
     userSelect.disabled = Boolean(pending);
     for (const button of [action("confirm"), action("reset")]) button.disabled = Boolean(pending);
+    for (const button of [action("confirm-reset"), action("cancel-reset")]) button.disabled = Boolean(pending);
     action("next-day").disabled = blocked;
     action("reanalyze-user").disabled = Boolean(pending || model.model.analysisRunning);
     action("analyze-user").disabled = Boolean(pending);
@@ -264,6 +283,9 @@ function initialize(root, initialModel) {
     renderSettings();
     renderControls();
     role("settings-status").textContent = model.model.dayRunning ? "Preparing the next day…" : model.status;
+    if (model.settings.resetOpen && !resetDialog.open) resetDialog.showModal();
+    if (!model.settings.resetOpen && resetDialog.open) resetDialog.close();
+    renderModelWait();
     schedulePoll();
   }
 
@@ -297,9 +319,6 @@ function initialize(root, initialModel) {
   });
   action("reanalyze-user").addEventListener("click", () => send("analyze_user"));
   action("close-analysis").addEventListener("click", () => analysisDialog.close());
-  action("bookmark").addEventListener("click", () => {
-    send("toggle_bookmark", { marked: !current().question.bookmarked }, true);
-  });
   action("hint").addEventListener("click", () => {
     const opening = hint.hidden;
     setHint(opening);
@@ -326,9 +345,21 @@ function initialize(root, initialModel) {
       renderSettings();
       role("settings-status").textContent = "";
     });
+    input.addEventListener("change", () => {
+      clearTimeout(draftTimer);
+      draftTimer = setTimeout(() => {
+        if (root.isConnected && settingsDiffer(draftSettings, model.settings.draft)) send("draft_settings");
+      }, 200);
+    });
   }
   action("confirm").addEventListener("click", () => send("confirm_settings", draftSettings));
   action("reset").addEventListener("click", () => send("reset_settings"));
+  action("cancel-reset").addEventListener("click", () => send("cancel_reset_settings"));
+  action("confirm-reset").addEventListener("click", () => send("confirm_reset_settings"));
+  resetDialog.addEventListener("cancel", (event) => {
+    event.preventDefault();
+    send("cancel_reset_settings");
+  });
   action("next-day").addEventListener("click", () => send("next_day"));
   userSelect.addEventListener("change", () => send("change_user", { targetUserId: userSelect.value }));
 
@@ -341,9 +372,7 @@ function initialize(root, initialModel) {
     const advanced = sameLearner && updated.day !== previous.day;
     pending = null;
     model = updated;
-    if (advanced || ["change_user", "confirm_settings", "reset_settings"].includes(acknowledged?.name)) {
-      draftSettings = { ...model.settings.confirmed };
-    }
+    draftSettings = { ...model.settings.draft };
     if (["next_question", "skip_question"].includes(acknowledged?.name)) drafts.delete(acknowledged.key);
     if (advanced) {
       for (const key of drafts.keys()) {
@@ -352,10 +381,13 @@ function initialize(root, initialModel) {
       }
     }
     render();
-    if (sameLearner && model.model.dayNotice && model.model.dayNotice !== previous.model.dayNotice) {
+    if (acknowledged?.name === "cancel_reset_settings" && previous.settings.resetOpen && !model.settings.resetOpen) {
+      showNotice("Reset canceled", model.status);
+    } else if (sameLearner && model.model.dayNotice && model.model.dayNotice !== previous.model.dayNotice
+               && !resetDialog.open) {
       showNotice("Next Day", model.model.dayNotice);
     } else if (sameLearner && mode === "dialogue" && current().pendingAnswer && model.model.dialogError
-               && model.model.dialogError !== previous.model.dialogError) {
+               && model.model.dialogError !== previous.model.dialogError && !resetDialog.open) {
       showNotice("Dialog grading", `${model.model.dialogError} Your answer was saved. You can retry or skip.`, true);
     }
     if (route !== "practice" || acknowledged?.route !== route || acknowledged.mode !== mode) return;

@@ -7,14 +7,16 @@ EVENTS = {
     "check_answer",
     "skip_question",
     "next_question",
-    "toggle_bookmark",
     "show_hint",
     "retry_dialog",
     "poll_model",
     "analyze_user",
     "change_user",
     "confirm_settings",
+    "draft_settings",
     "reset_settings",
+    "confirm_reset_settings",
+    "cancel_reset_settings",
     "next_day",
 }
 

@@ -20,7 +20,7 @@ from .settings import TestSettings
 
 QUANTITIES = range(4, 25, 2)
 RATIOS = range(0, 101, 5)
-QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "toggle_bookmark", "show_hint",
+QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "show_hint",
                    "retry_dialog"}
 
 
@@ -49,7 +49,6 @@ class DialogRequest:
 @dataclass
 class DemoLearner:
     agent: GermanBeginnerAgent
-    bookmarks: set[str] = field(default_factory=set)
     feedback: dict[str, str] = field(default_factory=dict)
     pending_dialog: dict[str, str] = field(default_factory=dict)
     dialog_job: DialogRequest | None = None
@@ -77,6 +76,8 @@ class PracticeSession:
         self.quantity_locked = bool(settings_path) or self.defaults["quantity"] not in QUANTITIES
         self.ratio_locked = ratio is not None or self.defaults["newRatio"] not in RATIOS
         self.confirmed = self.defaults.copy()
+        self.draft = self.defaults.copy()
+        self.before_reset = None
         curated = load_curated(data_root)
         self.weakness_map = load_weakness_map(data_root, curated)
         self.curricula = load_curricula(data_root)
@@ -119,7 +120,16 @@ class PracticeSession:
             return
         if name == "poll_model":
             self._poll_models(learner)
-        elif name == "analyze_user":
+        if self.before_reset is not None:
+            if name in ("confirm_reset_settings", "cancel_reset_settings"):
+                self._resolve_reset(name == "confirm_reset_settings")
+            return
+        draft = self._validated_settings(payload.get("settingsDraft"))
+        if draft is not None:
+            self.draft = draft
+            if name == "draft_settings":
+                self.status = ""
+        if name == "analyze_user":
             self._start_analysis(learner)
         elif name in QUESTION_EVENTS and learner.day_job is None:
             self._question_event(name, payload, learner)
@@ -131,7 +141,9 @@ class PracticeSession:
         elif name == "confirm_settings":
             self._confirm_settings(payload)
         elif name == "reset_settings":
-            self.status = "Restored saved settings."
+            self.before_reset = self.draft.copy()
+            self.draft = self.defaults.copy()
+            self.status = ""
         elif name == "next_day":
             self._advance_day(learner)
 
@@ -234,17 +246,37 @@ class PracticeSession:
             except ModelError as error:
                 learner.analysis_error = str(error)
 
-    def _confirm_settings(self, payload):
+    def _validated_settings(self, payload):
+        if not isinstance(payload, dict):
+            return None
         quantity, ratio = payload.get("quantity"), payload.get("newRatio")
         if (not self.quantity_locked and (type(quantity) is not int or quantity not in QUANTITIES)
                 or not self.ratio_locked and (type(ratio) is not int or ratio not in RATIOS)):
-            self.status = "Choose values within the available settings."
-            return
-        self.confirmed = {
+            return None
+        return {
             "quantity": self.defaults["quantity"] if self.quantity_locked else quantity,
             "newRatio": self.defaults["newRatio"] if self.ratio_locked else ratio,
         }
+    def _confirm_settings(self, payload):
+        settings = self._validated_settings(payload)
+        if settings is None:
+            self.status = "Choose values within the available settings."
+            return
+        self.confirmed = settings
+        self.draft = settings.copy()
         self.status = "Settings saved for the next day."
+
+    def _resolve_reset(self, accept):
+        if accept:
+            self.confirmed = self.defaults.copy()
+            self.status = "Default settings will apply on the next day."
+        else:
+            self.draft = self.before_reset
+            self.status = ("Reset canceled. The sliders are back where they were. "
+                           "Your last confirmed settings still apply on the next day.")
+            if self.draft != self.confirmed:
+                self.status += " Click Confirm to apply these slider values."
+        self.before_reset = None
 
     def _question_event(self, name, payload, learner):
         mode = payload.get("module")
@@ -252,12 +284,6 @@ class PracticeSession:
             return
         question = self.question(mode)
         if question is None or payload.get("questionId") != question.id:
-            return
-        if name == "toggle_bookmark":
-            if payload.get("marked") is True:
-                learner.bookmarks.add(question.id)
-            elif payload.get("marked") is False:
-                learner.bookmarks.discard(question.id)
             return
         agent = learner.agent
         if name == "show_hint":
@@ -306,8 +332,7 @@ class PracticeSession:
         if question:
             is_new = question.id in day["plan"][mode]["new_ids"]
             item = {"id": question.id, "level": question.level, "prompt": question.prompt,
-                    "topic": question.topic, "hint": question.hint, "isNew": is_new,
-                    "bookmarked": question.id in learner.bookmarks}
+                    "topic": question.topic, "hint": question.hint, "isNew": is_new}
             if mode in learner.feedback:
                 attempt = day["records"][question.id]["attempts"][0]
                 feedback = {**attempt, "reference": question.answers[0], "explanation": question.explanation}
@@ -327,8 +352,7 @@ class PracticeSession:
         initial = agent.profile["initial"]
         user = {**self.users[self.user_id], "days": day["number"],
                 "accuracy": {mode: accuracy([a for past in history for a in first_attempts(past, mode)], 1)
-                             for mode in MODES},
-                "weaknesses": ", ".join(initial["weak_tag"]) or "—"}
+                             for mode in MODES}}
         return {"requestId": self.request_id, "activeUser": self.user_id, "day": day["number"],
                 "users": list(self.users.values()), "user": user, "status": self.status,
                 "model": {
@@ -338,7 +362,8 @@ class PracticeSession:
                     "analysis": learner.analysis,
                     "preset": {"weak_tag": initial["weak_tag"], "persona": initial["persona"]},
                 },
-                "settings": {"confirmed": self.confirmed, "quantityLocked": self.quantity_locked,
-                             "ratioLocked": self.ratio_locked, "automaticRatio": False},
+                "settings": {"confirmed": self.confirmed, "draft": self.draft,
+                             "resetOpen": self.before_reset is not None,
+                             "quantityLocked": self.quantity_locked, "ratioLocked": self.ratio_locked},
                 "modules": {mode: self._module_view(mode) for mode in MODES},
                 "totalAccuracy": accuracy([a for mode in MODES for a in first_attempts(day, mode)])}

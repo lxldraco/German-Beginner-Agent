@@ -27,6 +27,8 @@ Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplie
 
 **Next Day** uses confirmed settings, ranks review exercises by the learner's history and current weaknesses, and fills any remaining new slots with unseen Curated exercises at the learner's level. The default is 20 exercises per module with 50% new practice. If a module cannot fill its plan, the learner stays on the current day.
 
+Use **Confirm** to save slider changes for each learner's next day. **Reset** previews the defaults. Choose **Restore Defaults** to apply them on the next day, or **Cancel** to return to the slider values you were editing.
+
 Set `OPENAI_API_KEY` in the environment to enable live new exercises, grading for alternate Dialog answers, and **Analyze User Now**. The default model is `gpt-4.1-mini`. `OPENAI_MODEL` and `OPENAI_BASE_URL` allow an optional OpenAI-compatible configuration. Local grading and Curated practice work without a key. Model responses and generated exercises stay within the browser's practice session and an API request contains the exercise or learning evidence needed for that operation.
 
 Run the integration, scheduling and model tests with `python -m unittest backend.test_practice_session backend.test_day_planner backend.test_model_workflows`.

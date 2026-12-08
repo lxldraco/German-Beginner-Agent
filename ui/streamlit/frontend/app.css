@@ -123,7 +123,6 @@
 .prompt { margin: 20px 0 18px; }
 .prompt h2 { font-size: 22px; font-weight: 730; line-height: 1.27; letter-spacing: -.02em; }
 .prompt p { margin-top: 7px; }
-.answer-row { display: flex; align-items: center; gap: 12px; }
 .answer {
   width: 100%;
   min-width: 0;
@@ -134,7 +133,7 @@
   color: var(--text);
   padding: 0 15px;
 }
-.practice-demo .icon-button, .practice-demo .hint {
+.practice-demo .hint {
   display: inline-flex;
   align-items: center;
   width: auto;
@@ -142,9 +141,8 @@
   background: transparent;
   color: var(--muted);
 }
-.practice-demo .icon-button { justify-content: center; width: 44px; height: 44px; padding: 0; }
-.practice-demo .icon-button[aria-pressed="true"], .practice-demo .hint[aria-expanded="true"] { color: var(--accent); }
-.practice-demo .icon-button .icon, .practice-demo .hint .icon { width: 24px; height: 24px; }
+.practice-demo .hint[aria-expanded="true"] { color: var(--accent); }
+.practice-demo .hint .icon { width: 24px; height: 24px; }
 .practice-demo .hint { gap: 8px; margin-top: 12px; padding: 4px 0; }
 .hint-copy { font-size: 14px; color: var(--muted); }
 .answer-actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(105px, 23.2%); gap: 16px; margin-top: 16px; }
@@ -204,8 +202,6 @@
 .user-accuracy { margin-top: 14px !important; }
 .user-accuracy div { display: flex; justify-content: space-between; gap: 6px; margin-top: 5px; }
 .user-accuracy dd { font-size: 13px; font-weight: 630; }
-.weaknesses { margin-top: 12px !important; }
-.weaknesses dd { font-size: 13px; margin-top: 4px; max-width: 155px; }
 .practice-demo .plan { min-height: 168px; }
 .plan-progress { gap: 7px; }
 .plan-progress .progress-row { grid-template-columns: 80px minmax(0, 1fr); font-size: 12px; }
@@ -300,8 +296,7 @@
   .prompt h2 { font-size: 18px; }
   .prompt p { margin-top: 3px; }
   .answer { height: 36px; padding: 0 12px; border-radius: 10px; }
-  .practice-demo .icon-button { width: 36px; height: 36px; }
-  .practice-demo .icon-button .icon, .practice-demo .hint .icon { width: 18px; height: 18px; }
+  .practice-demo .hint .icon { width: 18px; height: 18px; }
   .practice-demo .hint { margin-top: calc(4px + var(--desktop-extra-space) * 0.83); padding: 2px 0; font-size: 12px; }
   .hint-copy, .practice-demo .feedback { font-size: 12px; }
   .practice-demo .feedback { margin-top: 5px; }
@@ -351,8 +346,6 @@
   .user-accuracy { margin-top: 0 !important; }
   .user-accuracy div { margin-top: 1px; }
   .user-accuracy dd { font-size: 11px; }
-  .weaknesses { margin-top: 0 !important; }
-  .weaknesses dd { max-width: none; margin-top: 0; font-size: 11px; }
   .plan-progress { gap: calc(2px + var(--desktop-extra-space) * 0.58); }
   .plan-progress .progress-row { grid-template-columns: 65px minmax(0, 1fr); gap: 8px; font-size: 11px; }
   .plan-progress .progressbar { height: 4px; }
@@ -372,6 +365,20 @@
 
 .model-modal::backdrop {
   background: rgb(20 30 55 / 45%);
+}
+
+.model-wait {
+  inset: auto 16px 16px auto;
+  margin: 0;
+  padding: 8px 14px;
+  max-width: calc(100vw - 32px);
+  border: 1px solid var(--control);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 4px 18px rgb(20 30 55 / 15%);
+  font-size: 13px;
+  pointer-events: none;
 }
 
 .model-modal h2 {

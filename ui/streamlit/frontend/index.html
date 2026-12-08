@@ -26,10 +26,7 @@
             <p data-role="topic"></p>
           </div>
           <form data-role="answer-form">
-            <div class="answer-row">
-              <input class="answer" data-role="answer" aria-label="German answer" maxlength="300" autocomplete="off" spellcheck="false">
-              <button type="button" class="icon-button" data-action="bookmark" aria-label="Bookmark question" aria-pressed="false"><span class="icon" data-icon="bookmark" aria-hidden="true"></span></button>
-            </div>
+            <input class="answer" data-role="answer" aria-label="German answer" maxlength="300" autocomplete="off" spellcheck="false">
             <button type="button" class="hint" data-action="hint" aria-expanded="false" aria-controls="practice-hint">Hint<span class="icon" data-icon="hint-hidden" aria-hidden="true"></span></button>
             <p class="hint-copy" id="practice-hint" hidden></p>
             <div class="answer-actions">
@@ -43,7 +40,7 @@
 
         <section class="card day" data-role="day-panel" aria-label="Daily practice progress">
           <div>
-            <h2>Day <span data-role="day"></span></h2>
+            <h2>Day <span data-role="day"></span> Progress</h2>
             <div class="completion" data-role="completion"></div>
           </div>
           <div class="accuracy">
@@ -74,6 +71,7 @@
           <button type="button" class="button secondary next-day" data-action="next-day">Next Day</button>
         </div>
         <p class="settings-status" data-role="settings-status" aria-live="polite"></p>
+        <p class="settings-status" data-role="settings-draft-note" hidden>Click Confirm to apply the slider values on the next day.</p>
       </section>
 
       <section class="card user-data">
@@ -94,6 +92,15 @@
       </section>
     </aside>
   </div>
+  <div class="model-wait" data-role="model-wait" popover="manual" role="status"></div>
+  <dialog class="model-modal" data-role="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-explanation">
+    <h2 id="reset-title">Restore default settings?</h2>
+    <p id="reset-explanation">The sliders show the defaults. Confirm to use them on the next day.</p>
+    <div class="modal-actions">
+      <button type="button" class="button secondary" data-action="cancel-reset" autofocus>Cancel</button>
+      <button type="button" class="button button-fill primary" data-action="confirm-reset">Restore Defaults</button>
+    </div>
+  </dialog>
   <dialog class="model-modal" data-role="model-notice" aria-labelledby="model-notice-title">
     <h2 id="model-notice-title" data-role="notice-title"></h2>
     <p data-role="notice-message"></p>
