@@ -1,0 +1,1143 @@
+[
+  {
+    "id": "voc_68b1b145d8fc934f",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-social"
+    ],
+    "prompt": "Meine ___ wohnt direkt neben mir. (女邻居) 只填空格。",
+    "answers": [
+      "Nachbarin"
+    ],
+    "hint": "居住得很近的女性。",
+    "explanation": "die Nachbarin 表示“女邻居”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_57c39be468aa6021",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-social"
+    ],
+    "prompt": "Danke für die ___ zu deiner Feier! (邀请) 只填空格。",
+    "answers": [
+      "Einladung"
+    ],
+    "hint": "收到后就知道有人请你参加活动。",
+    "explanation": "die Einladung 表示“邀请”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_1c9915e986453ba7",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-social"
+    ],
+    "prompt": "Zum Geburtstag bekommt Leo ein ___. (礼物) 只填空格。",
+    "answers": [
+      "Geschenk"
+    ],
+    "hint": "通常在生日时送给别人。",
+    "explanation": "das Geschenk 表示“礼物”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_9adc350971fb959c",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-social"
+    ],
+    "prompt": "Ich möchte dir zum Abschluss ___. (祝贺) 只填空格。",
+    "answers": [
+      "gratulieren"
+    ],
+    "hint": "适合表达对他人好消息的祝贺，填动词原形。",
+    "explanation": "gratulieren 在这里表示“祝贺”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_1c5f6c758f6a9761",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-social"
+    ],
+    "prompt": "Wir feiern ___, nicht jeder für sich. (共同地，g 开头) 只填空格。",
+    "answers": [
+      "gemeinsam"
+    ],
+    "hint": "强调大家一起做一件事。",
+    "explanation": "gemeinsam 在这里表示“一起，共同地”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_b24fed175afbbcca",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Können wir den Termin auf Freitag ___? (改期) 只填空格。",
+    "answers": [
+      "verschieben"
+    ],
+    "hint": "仍保留预约，但换一天。",
+    "explanation": "verschieben 在这里表示“改期，挪动时间”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_2d1a7ea6e57cc072",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Die Band ist krank und muss das Konzert ___. Es findet nicht statt. 根据“取消”填空，只写缺失的词。",
+    "answers": [
+      "absagen"
+    ],
+    "hint": "填动词原形，表示活动取消。",
+    "explanation": "absagen 在这里表示“取消”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_69c5c6017749bfdf",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Sei bitte ___ um neun da. (准时) 只填空格。",
+    "answers": [
+      "pünktlich"
+    ],
+    "hint": "按约定的时间到达。",
+    "explanation": "pünktlich 在这里表示“准时的、准时地”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_5b6ca7630e6aba91",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Schicken Sie uns das Formular ___ bis Donnerstag. (最迟) 只填空格。",
+    "answers": [
+      "spätestens"
+    ],
+    "hint": "说明截止时间。",
+    "explanation": "spätestens 在这里表示“最迟”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_d4235ad198992835",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Die ___ für die Wohnung beträgt 800 Euro im Monat. 根据“租金”填空，只写缺失的词。",
+    "answers": [
+      "Miete"
+    ],
+    "hint": "租住房屋通常每月支付的费用。",
+    "explanation": "die Miete 表示“租金”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_40cdd421e9f6a7f6",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Die Wohnung liegt im ___, direkt auf Straßenhöhe. 根据“地面层”填空，只写缺失的词。",
+    "answers": [
+      "Erdgeschoss"
+    ],
+    "hint": "进楼后不用走楼梯就能到的楼层。",
+    "explanation": "das Erdgeschoss 表示“地面层”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_81fe4be8c209ec53",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Wir möchten die Wohnung vor der Entscheidung ___. (实地看房) 只填空格。",
+    "answers": [
+      "besichtigen"
+    ],
+    "hint": "填正式预约看房时常用的动词原形。",
+    "explanation": "besichtigen 在这里表示“参观、实地看房”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_9a86323b37434faf",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Die ___ neben der Haustür ist kaputt. Bitte klopfen Sie. (门铃) 只填空格。",
+    "answers": [
+      "Klingel"
+    ],
+    "hint": "按它通常能通知屋里的人。",
+    "explanation": "die Klingel 表示“门铃”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_9b9beb29b0dbcaad",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Der erste Zug kam zu spät. Ich habe den ___ verpasst. (接驳班次) 只填空格。",
+    "answers": [
+      "Anschluss"
+    ],
+    "hint": "换乘时要赶上的下一班车。",
+    "explanation": "der Anschluss 表示“接驳班次”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_4b145a8a35ab8231",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Der Zug hat zehn Minuten ___. (晚点) 只填空格。",
+    "answers": [
+      "Verspätung"
+    ],
+    "hint": "指比时刻表晚了多少。",
+    "explanation": "die Verspätung 表示“晚点”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_13dc2827805e5996",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Von hier fahren wir bis Köln. Dort müssen wir ___. (换乘) 只填空格。",
+    "answers": [
+      "umsteigen"
+    ],
+    "hint": "填从一趟车换到另一趟车的动词原形。",
+    "explanation": "umsteigen 在这里表示“换乘”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_bb1a6fa5e9cb27ec",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Wo kann ich mein ___ bis zur Abfahrt lassen? (行李总称) 只填空格。",
+    "answers": [
+      "Gepäck"
+    ],
+    "hint": "用一个集合名词指随身带的箱包等物品。",
+    "explanation": "das Gepäck 表示“行李的总称”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_17b48a1c8739410f",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-meals"
+    ],
+    "prompt": "Das Rezept nennt für die Soße nur eine ___: Tomaten. 根据“食材、配料”填空，只写缺失的词。",
+    "answers": [
+      "Zutat"
+    ],
+    "hint": "指做一道菜所用的一种材料。",
+    "explanation": "die Zutat 表示“食材、配料”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_05f109f5f48fa254",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-meals"
+    ],
+    "prompt": "Im ___ steht, wie lange der Kuchen backen muss. (食谱) 只填空格。",
+    "answers": [
+      "Rezept"
+    ],
+    "hint": "里面通常列出配料和做法。",
+    "explanation": "das Rezept 表示“食谱”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_04ba8bbdb7800ded",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-meals"
+    ],
+    "prompt": "Für mich bitte eine kleine ___ Reis. (份量单位) 只填空格。",
+    "answers": [
+      "Portion"
+    ],
+    "hint": "餐馆可按这个单位提供食物。",
+    "explanation": "die Portion 表示“一人份”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_af96decc813eee3d",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-meals"
+    ],
+    "prompt": "Das Gericht ist ___: Es enthält weder Fleisch noch Fisch. 根据“素食的”填空，只写缺失的词。",
+    "answers": [
+      "vegetarisch"
+    ],
+    "hint": "填表示不含肉和鱼的饮食形容词。",
+    "explanation": "vegetarisch 在这里表示“素食的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_9f39b1764fa7377a",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "写出“付款收据”的德语，包含主格定冠词。用 Q 开头。",
+    "answers": [
+      "die Quittung"
+    ],
+    "hint": "这张凭证用来证明钱已付。",
+    "explanation": "Quittung 是阴性名词，指证明钱已付的收据。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_69230ad7fd622093",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "Für den ___ der Jacke brauchen Sie den Bon. (换货) 只填空格。",
+    "answers": [
+      "Umtausch"
+    ],
+    "hint": "顾客把原来的东西交还并换另一件。",
+    "explanation": "der Umtausch 表示“换货”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_7991f609fbc79238",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "Die ___ des Sofas erfolgt am Freitag. (送货) 只填空格。",
+    "answers": [
+      "Lieferung"
+    ],
+    "hint": "指把已购商品送到指定地点。",
+    "explanation": "die Lieferung 表示“送货”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_8e7c4a794fbd8dca",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "Der Händler wird Ihnen den Kaufpreis ___. (退还款项，e 开头) 只填空格。",
+    "answers": [
+      "erstatten"
+    ],
+    "hint": "填说明买家将收到退款的动词原形。",
+    "explanation": "erstatten 在这里表示“退还款项”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_985e5fc1fe5a6379",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-wellbeing"
+    ],
+    "prompt": "Der ___ hält mich nachts wach. (咳嗽症状) 只填空格。",
+    "answers": [
+      "Husten"
+    ],
+    "hint": "感冒时常出现，喉咙受刺激时尤其明显。",
+    "explanation": "der Husten 表示“咳嗽（症状）”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_aa056762762e9d9c",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-wellbeing"
+    ],
+    "prompt": "Ich habe ___. Das Thermometer zeigt 39 Grad. (发烧) 只填空格。",
+    "answers": [
+      "Fieber"
+    ],
+    "hint": "指体温异常升高。",
+    "explanation": "das Fieber 表示“发烧”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_20f97c9cb7d43737",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-wellbeing"
+    ],
+    "prompt": "Die Ärztin ist bis 16 Uhr in ihrer ___. (诊所) 只填空格。",
+    "answers": [
+      "Praxis"
+    ],
+    "hint": "患者到这里看医生。",
+    "explanation": "die Praxis 表示“诊所”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_ec3360752358922c",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-wellbeing"
+    ],
+    "prompt": "Nehmen Sie morgens eine ___ mit Wasser ein. (药片) 只填空格。",
+    "answers": [
+      "Tablette"
+    ],
+    "hint": "可以用水送服的一种固体药物。",
+    "explanation": "die Tablette 表示“药片”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_8dea7f6e978074a2",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-learning"
+    ],
+    "prompt": "Für die ___ zum Kurs brauchen wir Ihren Namen. (报名) 只填空格。",
+    "answers": [
+      "Anmeldung"
+    ],
+    "hint": "完成这一步才能参加课程。",
+    "explanation": "die Anmeldung 表示“报名”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_f29526de8549bc72",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-learning"
+    ],
+    "prompt": "Die mündliche ___ dauert 15 Minuten. (考试) 只填空格。",
+    "answers": [
+      "Prüfung"
+    ],
+    "hint": "这里用 mündlich 说明考核用口头形式。",
+    "explanation": "die Prüfung 表示“考试”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_19d77bcd90ce2e07",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-learning"
+    ],
+    "prompt": "写出 Unterlage 表示“文件”时的复数，不带冠词。 Bitte bringen Sie alle ___ mit.",
+    "answers": [
+      "Unterlagen"
+    ],
+    "hint": "这个阴性名词用常见的复数词尾，词干不变。",
+    "explanation": "Unterlage 的复数 Unterlagen 常统称办事所需的文件。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_7f4376d50b99162f",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-learning"
+    ],
+    "prompt": "Sie hofft, die Prüfung beim ersten Versuch zu ___. (通过) 只填空格。",
+    "answers": [
+      "bestehen"
+    ],
+    "hint": "填表示考试合格的动词原形。",
+    "explanation": "bestehen 在这里表示“通过考试”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_2db0a6a3ab03742b",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "In welcher ___ Ihres Unternehmens arbeiten Sie? (部门) 只填空格。",
+    "answers": [
+      "Abteilung"
+    ],
+    "hint": "一家公司内部按职责划分的单位。",
+    "explanation": "die Abteilung 表示“部门”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_bd8a46836cb44f0d",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "Meine ___ beginnt um sechs und endet um zwei. (工作班次) 只填空格。",
+    "answers": [
+      "Schicht"
+    ],
+    "hint": "指轮班工作的一段时间。",
+    "explanation": "die Schicht 表示“工作班次”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_876e8a578ec034da",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "In der ___ um zehn sprechen wir über die Aufgaben. (工作讨论，B 开头) 只填空格。",
+    "answers": [
+      "Besprechung"
+    ],
+    "hint": "常用于同事聚在一起讨论任务的场合。",
+    "explanation": "die Besprechung 表示“工作会议、讨论”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e3f5e33105a38ba1",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "Können Sie die E-Mail an das Team ___? (转发) 只填空格。",
+    "answers": [
+      "weiterleiten"
+    ],
+    "hint": "把已收到的邮件发送给新的收件人。",
+    "explanation": "weiterleiten 在这里表示“转发”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_7eb5e07a79907d4e",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "Bitte die zwei Seiten auf Papier ___. (打印出来，a 开头) 只填空格。",
+    "answers": [
+      "ausdrucken"
+    ],
+    "hint": "电脑里的内容会变成纸质文件。",
+    "explanation": "ausdrucken 在这里表示“打印出来”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_22e9e8f91e477062",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-public"
+    ],
+    "prompt": "Im ___ kann ich meinen Wohnsitz anmelden. (市民服务办公室，B 开头) 只填空格。",
+    "answers": [
+      "Bürgerbüro"
+    ],
+    "hint": "市民可以在这里办住址登记等手续。",
+    "explanation": "das Bürgerbüro 表示“市民服务办公室”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_fc4030e452d09766",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-public"
+    ],
+    "prompt": "Bitte zeigen Sie am Schalter Ihren ___. (身份证明，A 开头) 只填空格。",
+    "answers": [
+      "Ausweis"
+    ],
+    "hint": "拿给工作人员看，以便确认你的身份。",
+    "explanation": "der Ausweis 表示“身份证明”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_eacfa1a7d5b91c7c",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-public"
+    ],
+    "prompt": "Stecken Sie den Brief in einen ___. (信封) 只填空格。",
+    "answers": [
+      "Briefumschlag"
+    ],
+    "hint": "装信后可在表面写地址、贴邮票。",
+    "explanation": "der Briefumschlag 表示“信封”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_b2f4b2d21b082489",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-public"
+    ],
+    "prompt": "Ich zahle die Rechnung per ___. (银行转账) 只填空格。",
+    "answers": [
+      "Überweisung"
+    ],
+    "hint": "钱从一个银行账户转到另一个账户。",
+    "explanation": "die Überweisung 表示“银行转账”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_3f47a70dcd9b73e4",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-media"
+    ],
+    "prompt": "Die ___ im Museum zeigt Bilder aus den 1920er-Jahren. (展览) 只填空格。",
+    "answers": [
+      "Ausstellung"
+    ],
+    "hint": "博物馆在这里集中展示一批作品。",
+    "explanation": "die Ausstellung 表示“展览”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_2d794b515ed2dc87",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-media"
+    ],
+    "prompt": "Die ___ findet im Rathaus statt. Tickets gibt es online. (活动，V 开头) 只填空格。",
+    "answers": [
+      "Veranstaltung"
+    ],
+    "hint": "指有组织者、地点和时间的活动。",
+    "explanation": "die Veranstaltung 表示“活动（组织举办的）”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_59ff8e2ed2740225",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-media"
+    ],
+    "prompt": "旧纸可以回收再利用。补全 r 开头的德语动词原形。 Viele Betriebe können altes Papier ___.",
+    "answers": [
+      "recyceln"
+    ],
+    "hint": "这个借词在德语中有一个 y。",
+    "explanation": "Recyceln 指把废弃材料加工后重新利用。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_f772bb8e317cbf50",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-media"
+    ],
+    "prompt": "Wir wandern durch einen dichten ___ voller Bäume. (森林) 只填空格。",
+    "answers": [
+      "Wald"
+    ],
+    "hint": "大片以树木为主的自然区域。",
+    "explanation": "der Wald 表示“森林”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_65071453d910252c",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-description"
+    ],
+    "prompt": "Auf der Reise möchte ich viel Neues ___. (亲身经历) 只填空格。",
+    "answers": [
+      "erleben"
+    ],
+    "hint": "填一个说明自己实际体验某事的动词原形。",
+    "explanation": "erleben 在这里表示“亲身经历”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_0bc8e2acf827ef38",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-description"
+    ],
+    "prompt": "Bevor ich buche, möchte ich die Preise ___. (比较) 只填空格。",
+    "answers": [
+      "vergleichen"
+    ],
+    "hint": "订购前把几个价格放到一起看。",
+    "explanation": "vergleichen 在这里表示“比较”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_afd55864db58679b",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-description"
+    ],
+    "prompt": "Die Straße ist gesperrt. ___ nehmen wir den Bus. （填 d 开头的结果连接词。）",
+    "answers": [
+      "Deshalb"
+    ],
+    "hint": "后一件事由前面的情况引起。",
+    "explanation": "Deshalb 表示“因此”，用于引出前面情况造成的结果。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_526c4336c0c9b4f9",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-description"
+    ],
+    "prompt": "Es regnet. ___ machen wir einen Spaziergang. （填 t 开头的让步连接词。）",
+    "answers": [
+      "Trotzdem"
+    ],
+    "hint": "后面的行动不受前面障碍的影响。",
+    "explanation": "Trotzdem 表示“尽管如此”，引出仍然会发生的事。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_58f7b2fe7c4ac593",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-social"
+    ],
+    "prompt": "Nach dem Umzug möchten wir mit den neuen ___ im Haus Kontakt aufnehmen. 用 Nachbar 的复数填空，只写缺失的词。",
+    "answers": [
+      "Nachbarn"
+    ],
+    "hint": "mit 要求第三格。先写出 Nachbar 的复数。",
+    "explanation": "Nachbar 的复数是 Nachbarn。复数已经以 -n 结尾，第三格无需再加 -n。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_eb4e8fd19869d9fa",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Nächste Woche bin ich beruflich unterwegs. Wir müssen den Termin ___, also auf einen früheren Tag legen. (提前，v 开头) 只填动词原形。",
+    "answers": [
+      "vorziehen"
+    ],
+    "hint": "与 verschieben 相比，这个动词明确表示时间提前。",
+    "explanation": "Einen Termin vorziehen 表示把预约改到更早的时间。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_c4bb5d06269e5102",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Bitte ___ Sie mir per E-Mail, dass Sie am Freitag kommen. (确认，b 开头) 只填空格。",
+    "answers": [
+      "bestätigen"
+    ],
+    "hint": "你希望对方书面说明约定的时间依然有效。",
+    "explanation": "Einen Termin bestätigen 表示确认预约或约定。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_57415a254e637e61",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Die ___ für Wasser und Heizung kommen zur Miete dazu. (房租以外的附加费用，N 开头，用复数) 只填空格。",
+    "answers": [
+      "Nebenkosten"
+    ],
+    "hint": "复合词的后半部分表示费用。",
+    "explanation": "Die Nebenkosten 是除基本房租外的附加费用，例如水费和暖气费。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_0a50393254e57934",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Wir wohnen im dritten Stock. Mit dem ___ sind wir schnell oben. (电梯，A 开头) 只填空格。",
+    "answers": [
+      "Aufzug"
+    ],
+    "hint": "auf 表示向上。这是可以载人上楼的设备。",
+    "explanation": "Der Aufzug 是“电梯”。题面已经给出了第三格冠词 dem。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_5961e767c85d2be8",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Wenn wir das Zimmer doch nicht brauchen, können wir die Buchung kostenlos ___. (取消预订，s 开头) 只填写动词原形。",
+    "answers": [
+      "stornieren"
+    ],
+    "hint": "酒店订单或订票取消常用这个动词。",
+    "explanation": "Eine Buchung stornieren 表示取消预订。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_2eb3ddccbe6dff34",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Bitte seien Sie eine halbe Stunde vor der ___ am Busbahnhof. (发车，A 开头) 只填空格。",
+    "answers": [
+      "Abfahrt"
+    ],
+    "hint": "这个名词来自动词 abfahren。",
+    "explanation": "Die Abfahrt 指车辆发车或离站。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_a89fa577546dd56d",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-meals"
+    ],
+    "prompt": "___ Sie zuerst die Kartoffeln, bevor Sie sie kochen. (去皮，用 sch 开头的动词，Sie 形式) 只填空格。",
+    "answers": [
+      "Schälen"
+    ],
+    "hint": "这里指去掉土豆的外皮。注意句首拼写。",
+    "explanation": "Kartoffeln schälen 表示给土豆去皮。正式祈使句用 Schälen Sie。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_ab66b2904957cbfe",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-meals"
+    ],
+    "prompt": "Gib bitte zwei ___ Zucker in den Teig. (一汤匙的量，E 开头，用复数) 只填空格。",
+    "answers": [
+      "Esslöffel"
+    ],
+    "hint": "食谱中的这一单位比 Teelöffel 大。",
+    "explanation": "Der Esslöffel 可以指汤匙，也可以指食谱中的一汤匙用量。其复数也是 Esslöffel。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_dfe3e225c93ea157",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "Für diese Waschmaschine gibt es zwei Jahre ___. (保修，G 开头) 只填空格。",
+    "answers": [
+      "Garantie"
+    ],
+    "hint": "商家在商品售出后的一段时间内承诺提供保障。",
+    "explanation": "Die Garantie 表示保修或保证。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_1ed4466408c08ce4",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "Kann ich die Jacke ___, wenn sie meinem Sohn nicht passt? (退回，z 开头，不是换货) 只填动词原形。",
+    "answers": [
+      "zurückgeben"
+    ],
+    "hint": "这个动词表示把商品交还给店家。",
+    "explanation": "Etwas zurückgeben 表示退回某物。Etwas umtauschen 则表示换货。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_bd2a2a21a6c2812f",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-wellbeing"
+    ],
+    "prompt": "Die Ärztin hat mir ein ___ für das Medikament gegeben. (处方，R 开头) 只填空格。",
+    "answers": [
+      "Rezept"
+    ],
+    "hint": "拿着它可以去药房领取处方药。",
+    "explanation": "Das Rezept 在就诊或药房语境中表示“处方”，在烹饪语境中也可表示“食谱”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_833567aef036e29e",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-wellbeing"
+    ],
+    "prompt": "Nach dem langen Laufen fühle ich mich ___. (头晕的，sch 开头) 只填空格。",
+    "answers": [
+      "schwindelig",
+      "schwindlig"
+    ],
+    "hint": "用来形容站不稳、感觉周围在转的状态。",
+    "explanation": "Schwindelig 和 schwindlig 都表示“头晕的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_78326521f499e0ba",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-learning"
+    ],
+    "prompt": "Ich sehe den ___ jeden Morgen in der Bibliothek. (男大学生，用 Student 的单数) 只填空格。",
+    "answers": [
+      "Studenten"
+    ],
+    "hint": "den 已经标出第四格。想一想弱变化阳性名词的词尾。",
+    "explanation": "Der Student 是弱变化阳性名词。单数第四格用 den Studenten。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_86f87443b2bb8bc3",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-learning"
+    ],
+    "prompt": "Nach dem Kurs bekommen Sie ein ___ mit Ihrer Note. (成绩证明，Z 开头) 只填空格。",
+    "answers": [
+      "Zeugnis"
+    ],
+    "hint": "这是记载课程成绩的正式文件。",
+    "explanation": "Das Zeugnis 可以指成绩单或载明成绩的证书。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_f9c0ac26f6254fbb",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "Können Sie mir die Datei als ___ schicken? (电子邮件附件，A 开头) 只填空格。",
+    "answers": [
+      "Anhang"
+    ],
+    "hint": "文件跟随电子邮件一起发送。",
+    "explanation": "Der Anhang 指邮件附件。Als Anhang schicken 表示作为附件发送。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_b6deb6161660f4bb",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-public"
+    ],
+    "prompt": "Die Miete wird automatisch von meinem ___ abgebucht. (银行账户，K 开头) 只填空格。",
+    "answers": [
+      "Konto"
+    ],
+    "hint": "银行用这个记录你的收支。",
+    "explanation": "Das Konto 指账户。Von meinem Konto abbuchen 表示从我的账户扣款。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_36474b83220f4b76",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-media"
+    ],
+    "prompt": "Glas gehört in den Container. Bitte ___ Sie auch Papier und Restmüll. (分类分开，t 开头) 只填空格。",
+    "answers": [
+      "trennen"
+    ],
+    "hint": "这里要把不同种类的垃圾放入不同容器。",
+    "explanation": "Müll trennen 表示把垃圾按类别分开投放。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_ec20e9f7b7fa2089",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-description"
+    ],
+    "prompt": "Das Handy ist leicht. Das ist für mich ein großer ___. (有利之处，V 开头) 只填空格。",
+    "answers": [
+      "Vorteil"
+    ],
+    "hint": "这个词与 Nachteil 意义相反。",
+    "explanation": "Der Vorteil 表示优点或有利之处。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_23e1e94fb5d8f73e",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-description"
+    ],
+    "prompt": "Dieser Weg ist kürzer, aber viel lauter. Ich würde den anderen Weg ___. (更愿选择，b 开头) 只填动词原形。",
+    "answers": [
+      "bevorzugen"
+    ],
+    "hint": "说两种选择里自己更喜欢哪一种。",
+    "explanation": "Etwas bevorzugen 表示更喜欢或优先选择某物。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_f6db0f6b207a56f0",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-planning"
+    ],
+    "prompt": "Die ___ für die Anmeldung endet am Freitag um 12 Uhr. (截止期限，F 开头，只填名词。)",
+    "answers": [
+      "Frist"
+    ],
+    "hint": "这个词是阴性名词，强调在规定时间前完成某事。",
+    "explanation": "die Frist 表示规定的期限。Eine Frist endet 表示期限届满。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_4678e4569931c5ac",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-housing"
+    ],
+    "prompt": "Der ___ wechselt die Lampe im Treppenhaus. (楼宇管理员，男性，H 开头，只填名词。)",
+    "answers": [
+      "Hausmeister"
+    ],
+    "hint": "Haus 加上 Meister，表示负责楼宇日常维护的人。",
+    "explanation": "der Hausmeister 指负责房屋日常管理或维护的人员。题面已经给出冠词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e87f4337ab5a36b3",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-travel"
+    ],
+    "prompt": "Auf dem ___ warten schon viele Fahrgäste. (站台，B 开头，只填名词。)",
+    "answers": [
+      "Bahnsteig"
+    ],
+    "hint": "这里指乘客站着等车的地方，词的第一部分是 Bahn。",
+    "explanation": "der Bahnsteig 指站台。auf dem Bahnsteig 表示“在站台上”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_335105d76231e04d",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-transactions"
+    ],
+    "prompt": "Der Kopfhörer war bei der Lieferung ___. (已损坏，b 开头，只填一个词。)",
+    "answers": [
+      "beschädigt"
+    ],
+    "hint": "使用 beschädigen 的第二分词描述收到商品时的状态。",
+    "explanation": "beschädigt 表示“有损伤的、损坏的”。这里和 war 一起描述收到商品时的状态。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_48d2d5a8fe59611c",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-work"
+    ],
+    "prompt": "Im ___ steht, wer am Samstag arbeitet. (值班表，D 开头，只填名词。)",
+    "answers": [
+      "Dienstplan"
+    ],
+    "hint": "把表示值班的 Dienst 和表示计划的 Plan 合在一起。",
+    "explanation": "der Dienstplan 是值班表或排班表。im Dienstplan 意为“在排班表上”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_25862af5165392ee",
+    "mode": "vocabulary",
+    "level": "A2",
+    "curr_tag": [
+      "v-a2-public"
+    ],
+    "prompt": "Oben links auf dem Umschlag steht der ___. (寄件人，男性，A 开头，只填名词。)",
+    "answers": [
+      "Absender"
+    ],
+    "hint": "这封信是这个人寄出的，单词以 Ab- 开头。",
+    "explanation": "der Absender 指寄件人。der Empfänger 指收件人。",
+    "source": "curated"
+  }
+]

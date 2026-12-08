@@ -25,8 +25,7 @@ st.set_page_config(page_title="German Beginner Agent", layout="wide")
 
 theme = json.loads((ROOT / "theme.json").read_text(encoding="utf-8"))
 if SESSION not in st.session_state:
-    demo = json.loads((ROOT / "demo.json").read_text(encoding="utf-8"))
-    st.session_state[SESSION] = PracticeSession(demo, os.getenv("GBA_TEST_SETTINGS"))
+    st.session_state[SESSION] = PracticeSession(os.getenv("GBA_TEST_SETTINGS"))
 icons = {
     file.stem: "data:image/svg+xml;base64," + base64.b64encode(file.read_bytes()).decode()
     for file in sorted((FRONTEND / "assets").glob("*.svg"))

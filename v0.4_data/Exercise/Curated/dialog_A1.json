@@ -1,0 +1,822 @@
+[
+  {
+    "id": "dia_e30916cc19960b43",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-greet"
+    ],
+    "prompt": "（du）新同学问：„Wie heißt du?“ 你叫 Mira。 Ich ___ Mira. (用 heißen) 只填空格。",
+    "answers": [
+      "heiße"
+    ],
+    "hint": "对方问名字。",
+    "explanation": "用 ich 加 heißen 的第一人称形式介绍自己。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_183c0e2b6c76a635",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-greet"
+    ],
+    "prompt": "（du）午饭后见到新同学，你想随意打个招呼。 ___, ich bin Ben. (用以 H 开头的普通问候语) 只填空格。",
+    "answers": [
+      "Hallo"
+    ],
+    "hint": "这个招呼白天随时都能用。",
+    "explanation": "Hallo 适合非正式见面，也可接一句自我介绍。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0c51c377cad21b8b",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-greet"
+    ],
+    "prompt": "（du）新同学说：„Ich bin Leo.“ 你也要说自己的名字 Sara。 Ich ___ Sara. (用 sein) 只填空格。",
+    "answers": [
+      "bin"
+    ],
+    "hint": "先说自己是谁。",
+    "explanation": "Ich bin … 是介绍姓名的常见说法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_30fc2982a9ecebcd",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-greet"
+    ],
+    "prompt": "（du）你刚认识同学 Max，想告诉他很高兴认识他。 Schön, ___ kennenzulernen. (填称呼对方的代词) 只填空格。",
+    "answers": [
+      "dich"
+    ],
+    "hint": "kennenlernen 后要用宾格。",
+    "explanation": "对用 du 称呼的人说 Schön, dich kennenzulernen。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_e7c47ef51217ec62",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-formal_details"
+    ],
+    "prompt": "（Sie）前台问：„Wie ist Ihr Nachname?“ 你的姓是 Klein。 Mein ___ ist Klein. (填“姓”) 只填空格。",
+    "answers": [
+      "Nachname",
+      "Familienname"
+    ],
+    "hint": "这里问的是姓氏。",
+    "explanation": "Nachname 和 Familienname 都指姓氏。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_fbeb6d09efad521b",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-formal_details"
+    ],
+    "prompt": "（Sie）前台找不到登记信息。你要正式问客人姓什么。 Wie ist ___ Nachname? (填物主限定词) 只填空格。",
+    "answers": [
+      "Ihr"
+    ],
+    "hint": "用对应 Sie 的物主限定词。",
+    "explanation": "正式问姓氏可用 Wie ist Ihr Nachname?",
+    "source": "curated"
+  },
+  {
+    "id": "dia_2e560b88588d3b86",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-formal_details"
+    ],
+    "prompt": "（Sie）前台问你住在哪里。你住在 Lindenstraße 9。 Meine Adresse ist ___. (填街道和门牌号) 只填空格。",
+    "answers": [
+      "Lindenstraße 9",
+      "Lindenstraße neun"
+    ],
+    "hint": "按街道在前、门牌号在后的顺序。",
+    "explanation": "在这类登记场合，说街道和门牌号即可回答地址问题。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_cf3d267244aa2ade",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-formal_details"
+    ],
+    "prompt": "（Sie）你在前台帮客人登记，需要正式询问地址。 Wie ist Ihre ___? (填“地址”) 只填空格。",
+    "answers": [
+      "Adresse"
+    ],
+    "hint": "你要登记街道和门牌号。",
+    "explanation": "Wie ist Ihre Adresse? 可以直接用来询问对方地址。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_fde69d3ad2f089ae",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-repeat"
+    ],
+    "prompt": "（Sie）售票员刚才说了站台号，你没听清。 Können Sie das bitte ___? (填“重复”的动词原形) 只填空格。",
+    "answers": [
+      "wiederholen"
+    ],
+    "hint": "请对方把刚说的话再说一遍。",
+    "explanation": "Können Sie das bitte wiederholen? 是正式场合请求重复的常用句。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a6db24419ff4c559",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-repeat"
+    ],
+    "prompt": "（Sie）前台说得太快，你希望对方说慢一点。 Könnten Sie bitte etwas ___ sprechen? (填 langsam 的比较级) 只填空格。",
+    "answers": [
+      "langsamer"
+    ],
+    "hint": "说话的速度需要降下来。",
+    "explanation": "Etwas langsamer sprechen 表示说得稍慢一些。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_92f6fe1e66b8875f",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-repeat"
+    ],
+    "prompt": "（Sie）在柜台你没有听明白最后一句。 Entschuldigung, das habe ich nicht ___. (填 verstehen 的过去分词) 只填空格。",
+    "answers": [
+      "verstanden"
+    ],
+    "hint": "先说明自己刚才没有听明白。",
+    "explanation": "Das habe ich nicht verstanden 可以说明需要对方澄清。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_641a4862db56550a",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-repeat"
+    ],
+    "prompt": "（Sie）邮局工作人员说了一个数字，你想请对方再说一次。 Sagen Sie das bitte ___? (填“再一次”，用 mal) 只填空格。",
+    "answers": [
+      "noch einmal",
+      "noch mal"
+    ],
+    "hint": "这两个词表达再做一次同一件事。",
+    "explanation": "Noch einmal 和 noch mal 都可用来请求再说一遍。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_43030ebb74805f72",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-classroom"
+    ],
+    "prompt": "（du）你要写字，想问同学有没有铅笔。 ___ du einen Bleistift? (用 haben) 只填空格。",
+    "answers": [
+      "Hast"
+    ],
+    "hint": "问对方手边有没有东西。",
+    "explanation": "Hast du …? 可以用来询问熟人有没有某件物品。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_31d6e045b9dd0815",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-classroom"
+    ],
+    "prompt": "（du）同学问你有没有橡皮，你手里正好有。你一边递过去一边说话。 Ja, hier ___. (填常用礼貌词) 只填空格。",
+    "answers": [
+      "bitte"
+    ],
+    "hint": "递东西时用一个礼貌词。",
+    "explanation": "Hier bitte 是把物品递给对方时的简短回应。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_d418b4be722f1360",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-classroom"
+    ],
+    "prompt": "（du）你想借用同学的尺子。 Kann ich dein Lineal kurz ___? (填“借用”，a 开头) 只填空格。",
+    "answers": [
+      "ausleihen"
+    ],
+    "hint": "强调只想短时间使用。",
+    "explanation": "Kann ich … kurz ausleihen? 是借用物品的自然问法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_6932ca1eb2adc621",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-classroom"
+    ],
+    "prompt": "（du）同学想向你借圆珠笔，你只有铅笔。 Ich habe nur einen ___. (填“铅笔”) 只填空格。",
+    "answers": [
+      "Bleistift"
+    ],
+    "hint": "说明你可以提供哪种替代物品。",
+    "explanation": "Nur 表示手边只有所说的那一件物品。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_fbf2e36a4a5a3cca",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-family"
+    ],
+    "prompt": "（du）朋友问：„Hast du Geschwister?“ 你有一个姐姐。 Ja, ich habe eine ___. (填女性手足) 只填空格。",
+    "answers": [
+      "Schwester"
+    ],
+    "hint": "这里要说家庭成员，不需要交代年龄。",
+    "explanation": "Eine Schwester 表示有一个姐姐或妹妹。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_da107b5a86f213b8",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-family"
+    ],
+    "prompt": "（du）朋友看到一张合照。你想问照片里的人是不是他的父亲。 Ist das dein ___? (用 V 开头的亲属称呼) 只填空格。",
+    "answers": [
+      "Vater"
+    ],
+    "hint": "照片里是对方的男性家长。",
+    "explanation": "Ist das dein Vater? 可以用来确认照片中是谁。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_9510a65cc64d95bb",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-family"
+    ],
+    "prompt": "（du）你给朋友看家人的照片，告诉他两人在照片里是你的父母。 Das sind meine ___. (填“父母”) 只填空格。",
+    "answers": [
+      "Eltern"
+    ],
+    "hint": "照片上是妈妈和爸爸。",
+    "explanation": "Eltern 是复数，所以前面用 Das sind meine …。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_dc8119c79b074736",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-family"
+    ],
+    "prompt": "（du）朋友问：„Wo wohnt dein Bruder?“ 你的兄弟住在 Jena。 Er ___ in Jena. (用 wohnen) 只填空格。",
+    "answers": [
+      "wohnt"
+    ],
+    "hint": "用第三人称单数回答对方。",
+    "explanation": "Er wohnt in … 可以回答一个男性家人住在哪里。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_1c57ac6fb15f6e3e",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-coffee"
+    ],
+    "prompt": "（Sie）咖啡馆店员问：„Was möchten Sie trinken?“ 你想点一杯茶。 Einen ___, bitte. (填“茶”) 只填空格。",
+    "answers": [
+      "Tee"
+    ],
+    "hint": "点单时先说需要哪种饮品。",
+    "explanation": "Einen Tee, bitte 是简短而礼貌的点单方式。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_8c1e5cfd3af78463",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-coffee"
+    ],
+    "prompt": "（Sie）店员问咖啡要不要加糖。你的回答是不加。 Nein, ___ Zucker, bitte. (填表示“不加”的介词) 只填空格。",
+    "answers": [
+      "ohne"
+    ],
+    "hint": "回答要明确咖啡里不加什么。",
+    "explanation": "Ohne Zucker, bitte 能直接说明饮品不要加糖。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_3195e0452eceec13",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-coffee"
+    ],
+    "prompt": "（Sie）店员问要常温水还是冰水，你想要冰水。 Ein Glas ___ Wasser, bitte. (用 kalt) 只填空格。",
+    "answers": [
+      "kaltes"
+    ],
+    "hint": "用形容词把两种水区分开。",
+    "explanation": "Ein Glas kaltes Wasser, bitte 说明分量和温度。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0515067d266c58a0",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-coffee"
+    ],
+    "prompt": "（Sie）店员问茶要不要加牛奶。你要加。 Ja, ___ Milch, bitte. (填“加／带有”) 只填空格。",
+    "answers": [
+      "mit"
+    ],
+    "hint": "这个介词说明饮品里要加什么。",
+    "explanation": "Mit Milch, bitte 可以在点单后补充偏好。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_ae807df244bb44fc",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-grocery"
+    ],
+    "prompt": "（Sie）在市场，你要向摊主买三个苹果。 ___ Äpfel, bitte. (把数字写成德语词) 只填空格。",
+    "answers": [
+      "Drei"
+    ],
+    "hint": "先说数量，再说要买的商品。",
+    "explanation": "Drei Äpfel, bitte 清楚说出了数量。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_ffaaa674c95105e5",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-grocery"
+    ],
+    "prompt": "（Sie）摊主已经称好了土豆。你要问一共多少钱。 Was kostet das ___? (用 z 开头的词表示“一共”) 只填空格。",
+    "answers": [
+      "zusammen"
+    ],
+    "hint": "你问的是整个订单的价格。",
+    "explanation": "Was kostet das zusammen? 用来问总价。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a4640635bae4521b",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-grocery"
+    ],
+    "prompt": "（Sie）你在水果摊指着一盒草莓，想问这一盒的价格。 Was ___ diese Schale Erdbeeren? (用 kosten) 只填空格。",
+    "answers": [
+      "kostet"
+    ],
+    "hint": "要问的是一盒商品的价格。",
+    "explanation": "主语 diese Schale Erdbeeren 是单数，问价格用 kostet。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_dc5325d6ff1c5e63",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-grocery"
+    ],
+    "prompt": "（Sie）摊主问你要多少番茄，你要半公斤。 Ein ___ Kilo, bitte. (用 halb) 只填空格。",
+    "answers": [
+      "halbes"
+    ],
+    "hint": "Kilo 在这句话中是中性名词。",
+    "explanation": "Ein halbes Kilo 表示 500 克。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5f40b5bb7a6df34b",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-clothes"
+    ],
+    "prompt": "（Sie）想试一件衬衫 M 码，你正式问店员。 Haben Sie dieses Hemd in ___ M? (填“尺码”) 只填空格。",
+    "answers": [
+      "Größe"
+    ],
+    "hint": "字母 M 表示衣服的规格。",
+    "explanation": "In Größe M 是询问服装尺码的常用搭配。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_aaab85c23da18fec",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-clothes"
+    ],
+    "prompt": "（Sie）店员拿来 S 码裤子，你想问有没有 L 码。 Gibt es die Hose auch in Größe ___? (只填尺码) 只填空格。",
+    "answers": [
+      "L"
+    ],
+    "hint": "按商品标签上的尺码答，只写一个字母。",
+    "explanation": "Gibt es … auch in Größe …? 可用来确认同款是否有别的尺码。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_ffa6a047210fa9d0",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-clothes"
+    ],
+    "prompt": "（Sie）店员问你要多大。你要 38 码。 ___ 38, bitte. (填“尺码”) 只填空格。",
+    "answers": [
+      "Größe"
+    ],
+    "hint": "回答用名词加数字。",
+    "explanation": "Größe 38, bitte 可以直接回答尺码问题。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_d1d61cb4f1eae2d3",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-clothes"
+    ],
+    "prompt": "（Sie）店员问脚上的鞋合不合适。你觉得太小。 Nein, die Schuhe sind zu ___. (填“小”) 只填空格。",
+    "answers": [
+      "klein"
+    ],
+    "hint": "鞋的空间不够。",
+    "explanation": "Zu klein 表示比需要的尺寸小，用于给店员反馈。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a2a9542632ca63d0",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-directions"
+    ],
+    "prompt": "（Sie）你在街上向陌生人问路，想找邮局。 Entschuldigung, ___ ist die Post? (填疑问词) 只填空格。",
+    "answers": [
+      "wo"
+    ],
+    "hint": "问的是地点。",
+    "explanation": "Wo ist die Post? 是询问邮局在哪里的简短问法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_cdda86789da80d71",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-directions"
+    ],
+    "prompt": "（Sie）陌生人说：„Gehen Sie bis zur Ampel, dann nach rechts.“ 你确认一次。 An der Ampel nach ___? (填方向) 只填空格。",
+    "answers": [
+      "rechts"
+    ],
+    "hint": "拐弯的位置是红绿灯。",
+    "explanation": "用 An der Ampel nach rechts? 可以复述路线中的转弯方向。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_fd7a7c766629825e",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-directions"
+    ],
+    "prompt": "（Sie）你给陌生人指路，告诉对方一直向前。 Gehen Sie einfach ___. (填“直走”的方向词，g 开头) 只填空格。",
+    "answers": [
+      "geradeaus"
+    ],
+    "hint": "不用转弯。",
+    "explanation": "Geradeaus 表示一直朝前走。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_699ada7b69578eac",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-directions"
+    ],
+    "prompt": "（Sie）你请陌生人确认博物馆是否在这附近。 Ist das Museum hier in der ___? (填“附近”短语中的名词) 只填空格。",
+    "answers": [
+      "Nähe"
+    ],
+    "hint": "问的是走不走得远。",
+    "explanation": "Hier in der Nähe 表示就在这附近。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5d6276e1caf9f667",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-ticket"
+    ],
+    "prompt": "（Sie）在柜台买一张去 Freiburg 的车票。 Eine ___ nach Freiburg, bitte. (填 F 开头的“车票”) 只填空格。",
+    "answers": [
+      "Fahrkarte"
+    ],
+    "hint": "票用来乘火车。",
+    "explanation": "Eine Fahrkarte nach … 说清楚票数和目的地。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_3421e2bef815dab6",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-ticket"
+    ],
+    "prompt": "（Sie）柜台问：„Einfach oder hin und zurück?“ 你只要单程。 ___, bitte. (沿用柜台的说法) 只填空格。",
+    "answers": [
+      "Einfach"
+    ],
+    "hint": "你只购买去程。",
+    "explanation": "Einfach 表示单程，hin und zurück 表示往返。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_ab7d211f46d974c7",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-ticket"
+    ],
+    "prompt": "（Sie）你在柜台要买两张当天去 Bonn 的车票。 ___ Fahrkarten nach Bonn für heute, bitte. (把数字写成德语词) 只填空格。",
+    "answers": [
+      "Zwei"
+    ],
+    "hint": "你和另一位乘客都需要票。",
+    "explanation": "Zwei Fahrkarten … für heute 说清楚了数量、目的地和日期。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0952be09233044f8",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-ticket"
+    ],
+    "prompt": "（Sie）售票员问你要单程还是往返。你要往返。 Hin und ___, bitte. (补全固定说法) 只填空格。",
+    "answers": [
+      "zurück"
+    ],
+    "hint": "你还要从目的地回来。",
+    "explanation": "Hin und zurück 包含去程和返程。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_17add962ecccf3e5",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-routine"
+    ],
+    "prompt": "（du）你想问朋友平时几点起床。 Um wie viel Uhr stehst du normalerweise ___? (补起床动词的前缀) 只填空格。",
+    "answers": [
+      "auf"
+    ],
+    "hint": "句中的 stehst 已经变位。",
+    "explanation": "Aufstehen 在这个问句里要把前缀放到句末。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_903bd0dbc24c91e7",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-routine"
+    ],
+    "prompt": "（du）朋友问你几点开始工作。你八点开始。 Ich fange ___ acht Uhr an. (填时间介词) 只填空格。",
+    "answers": [
+      "um"
+    ],
+    "hint": "八点是钟点。",
+    "explanation": "Um acht Uhr 说明一个具体时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_93c090e8b201a7d5",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-routine"
+    ],
+    "prompt": "（du）你想问朋友几点开始上班，用 wann 开头。 Wann ___ deine Arbeit? (用 beginnen) 只填空格。",
+    "answers": [
+      "beginnt"
+    ],
+    "hint": "主语是 deine Arbeit。",
+    "explanation": "Wann beginnt …? 可以询问某件事什么时候开始。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_41db1bc470c1f1f2",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-routine"
+    ],
+    "prompt": "（du）朋友问：„Schläfst du am Sonntag lange?“ 你通常确实睡得晚。 Ja, ich ___ sonntags lange. (用 schlafen) 只填空格。",
+    "answers": [
+      "schlafe"
+    ],
+    "hint": "回答时要把 du 换成 ich。",
+    "explanation": "Sonntags 表示通常在星期日这样做。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_115fff9439ec65ad",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-meetup"
+    ],
+    "prompt": "（du）你问朋友星期六有没有空。 Hast du am Samstag ___? (填“空闲时间”常用名词) 只填空格。",
+    "answers": [
+      "Zeit"
+    ],
+    "hint": "问对方能否安排见面。",
+    "explanation": "Zeit haben 常用来询问某天有没有空。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_915ba1de2b2f23a3",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-meetup"
+    ],
+    "prompt": "（du）朋友问八点见面行不行。你确认时间合适。 Ja, acht Uhr ___ mir. (用 passen) 只填空格。",
+    "answers": [
+      "passt"
+    ],
+    "hint": "说明这个时间安排适合你。",
+    "explanation": "X passt mir 可以用来接受别人提出的时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_e79df179e023b3dc",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-meetup"
+    ],
+    "prompt": "（du）朋友提议星期一聚会，你不行。你想改提星期二。 Am Montag kann ich nicht. ___ dir Dienstag? (用 passen) 只填空格。",
+    "answers": [
+      "Passt"
+    ],
+    "hint": "用短问句提出另一个日期。",
+    "explanation": "Passt dir …? 适合和朋友商量备选时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0336eab85034dcf4",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-meetup"
+    ],
+    "prompt": "（du）你想跟朋友约在七点见。 Wollen wir uns ___ sieben Uhr treffen? (填时间介词) 只填空格。",
+    "answers": [
+      "um"
+    ],
+    "hint": "空格后是钟点。",
+    "explanation": "Wollen wir uns um … treffen? 可用来提议见面时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_9963d8689735ef27",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-symptom"
+    ],
+    "prompt": "（Sie）医生问：„Was fehlt Ihnen?“ 你说喉咙疼。 Mein ___ tut weh. (用 H 开头的身体部位) 只填空格。",
+    "answers": [
+      "Hals"
+    ],
+    "hint": "说话、吞咽时会用到这里。",
+    "explanation": "Mein Hals tut weh 是说明喉咙疼的直接表达。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_86d2509f188d821f",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-symptom"
+    ],
+    "prompt": "（Sie）护士问哪里疼。你的两只脚疼。 Meine Füße ___ weh. (用 wehtun 补变位部分) 只填空格。",
+    "answers": [
+      "tun"
+    ],
+    "hint": "Füße 是复数。",
+    "explanation": "Meine Füße tun weh 用复数动词表达两只脚疼。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_3c8a24231cb93821",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-coffee"
+    ],
+    "prompt": "（Sie）在咖啡馆点一杯水。店员问：„Was möchten Sie trinken?“ 回答：„Ich hätte gern ___.“（只填“一杯水”，用 Glas。）",
+    "answers": [
+      "ein Glas Wasser"
+    ],
+    "hint": "Glas 是中性名词。“一杯水”用不定冠词加 Glas，再接 Wasser。",
+    "explanation": "Ich hätte gern ein Glas Wasser. 是礼貌的点单表达。ein Glas 后直接接饮品名称 Wasser。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0fc84c7871587986",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-meetup"
+    ],
+    "prompt": "（du）你想约朋友周二晚上六点一起见面。用 Zeit 问对方是否有空，写一句德语问句。",
+    "answers": [
+      "Hast du am Dienstag um 18 Uhr Zeit?",
+      "Hast du am Dienstag um sechs Uhr abends Zeit?",
+      "Hast du am Dienstagabend um sechs Uhr Zeit?",
+      "Hast du am Dienstag um sechs Uhr am Abend Zeit?",
+      "Hast du am Dienstag um 18:00 Uhr Zeit?"
+    ],
+    "hint": "用 Hast du … Zeit? 提问。星期前用 am，具体时间前用 um。",
+    "explanation": "Hast du am Dienstag um 18 Uhr Zeit? 是向朋友询问空闲时间的常用句式。用 18 Uhr 或注明晚上六点均可。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_053c942cb820e836",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-symptom"
+    ],
+    "prompt": "（Sie）医生问：„Was fehlt Ihnen?“ 你肚子疼。回答：„Ich habe ___.“（只填以 Bauch 开头的德语名词。）",
+    "answers": [
+      "Bauchschmerzen"
+    ],
+    "hint": "把 Bauch 和表示疼痛的 Schmerzen 合成一个词。",
+    "explanation": "Ich habe Bauchschmerzen. 表示“我肚子疼”。复合名词 Bauchschmerzen 首字母大写。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a31080cf6233a37d",
+    "mode": "dialog",
+    "level": "A1",
+    "curr_tag": [
+      "d-a1-directions"
+    ],
+    "prompt": "（Sie）在街上向陌生人问药店在哪儿。用 Entschuldigung 开头，再用 wo 问出药店的位置。写出整句。",
+    "answers": [
+      "Entschuldigung, wo ist die Apotheke?",
+      "Entschuldigung, wo finde ich die Apotheke?",
+      "Entschuldigung, wo ist hier die Apotheke?",
+      "Entschuldigung, wo befindet sich die Apotheke?"
+    ],
+    "hint": "药店是 die Apotheke。可以用 Wo ist …? 问某个地点的位置。",
+    "explanation": "Entschuldigung, wo ist die Apotheke? 可以用来礼貌地向陌生人问路。",
+    "source": "curated"
+  }
+]

@@ -1,0 +1,982 @@
+[
+  {
+    "id": "gra_5917a1fef838c4b6",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5b56e73e7f989e7d",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Deshalb nehmen wir den Bus.",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fcb77c44b3cdc7c8",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_96e3ca8a57da7d5d",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "uns",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d4b8c008c57c96d6",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "dir",
+    "hint_check": true
+  },
+  {
+    "id": "gra_3e464d0bdc3d7688",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "war",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "blauen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6b9cdfed133207f0",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "habe",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5e99200c51bf1e45",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "schneller",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c4649c918ba37860",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "geesst",
+    "hint_check": true
+  },
+  {
+    "id": "gra_290236657c5630fd",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "ihm",
+    "hint_check": false
+  },
+  {
+    "id": "gra_eac170e660ec28f1",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c5063a3002fdb6d5",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "bleiben wir zu Hause",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fb1813e7be0a105d",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "meiner",
+    "hint_check": false
+  },
+  {
+    "id": "gra_95bd0215b3b36b9a",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "telefoniert",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9d740e4e999aec80",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "mir",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4f7fba2d412cd89b",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "hatten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_843ffd4f0f1beddf",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "seit",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bb5e964c6221bb41",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bd5fc1db17497070",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e3f118a261b46ca4",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "mein",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fb39fd463039590e",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "geanfangen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_793f16b4b2a7fe5b",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "beantwortet",
+    "hint_check": false
+  },
+  {
+    "id": "gra_843ffd4f0f1beddf",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "seit",
+    "hint_check": false
+  },
+  {
+    "id": "gra_eac170e660ec28f1",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "einen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_3e464d0bdc3d7688",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "warst",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6b9cdfed133207f0",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7fcd0e1ff94897be",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "habe",
+    "hint_check": true
+  },
+  {
+    "id": "gra_6416f954518967d0",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "gehen wir ins Kino",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c4fe6bb56ea962bf",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "meinem",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d616011aed7612f4",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "sie arbeiten muss",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fcb77c44b3cdc7c8",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "gra_5917a1fef838c4b6",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d4b8c008c57c96d6",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "dich",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a950aa05b52583b4",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "getrefft",
+    "hint_check": true
+  },
+  {
+    "id": "gra_5b56e73e7f989e7d",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Deshalb nehmen wir den Bus.",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c4649c918ba37860",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "gegessen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "blauen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_819e09a0c1a03e78",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_29a0dfcc9e024031",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c7f666ff5e534784",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "mussten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_65f162f9af92c94e",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "unserer",
+    "hint_check": false
+  },
+  {
+    "id": "gra_b17c898d1a366419",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "Tourist",
+    "hint_check": true
+  },
+  {
+    "id": "gra_d393651347e0c9b2",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "meinen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "blauen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e8578b5685854ff3",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bcb1b99f4cecb774",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "haben",
+    "hint_check": true
+  },
+  {
+    "id": "gra_e3f118a261b46ca4",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "meinen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d7550fd08d759c60",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d616011aed7612f4",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "sie arbeiten muss",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a950aa05b52583b4",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "getroffen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_168e4ece9d0994a0",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6b9cdfed133207f0",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5917a1fef838c4b6",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7fcd0e1ff94897be",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fcb77c44b3cdc7c8",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "der Bus pünktlich kommt",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fb39fd463039590e",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "angefangen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c4649c918ba37860",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "gegessen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_65e38d9bb2e9b301",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9de01981647cd973",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bd5fc1db17497070",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "gefindet",
+    "hint_check": true
+  },
+  {
+    "id": "gra_e9d018f2f01b48a0",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "eingekauft",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9c529b9daf474290",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "dem",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6733ed4fc6228be2",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "ihrem",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d85107de56c66611",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "mein Rad kaputt ist",
+    "hint_check": false
+  },
+  {
+    "id": "gra_65e38d9bb2e9b301",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "konnten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5917a1fef838c4b6",
+    "day": 4,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c7f666ff5e534784",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "musste",
+    "hint_check": false
+  },
+  {
+    "id": "gra_b17c898d1a366419",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Touristen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fb39fd463039590e",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "angefangen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_ea756829b61f2cab",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "die",
+    "hint_check": false
+  },
+  {
+    "id": "gra_3e8e4a22f13d2366",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "Dürft",
+    "hint_check": true
+  },
+  {
+    "id": "gra_bcb1b99f4cecb774",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "sind",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d7550fd08d759c60",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "dem",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "blauen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_65f162f9af92c94e",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "unserer",
+    "hint_check": false
+  },
+  {
+    "id": "gra_168e4ece9d0994a0",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e8578b5685854ff3",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9de01981647cd973",
+    "day": 4,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bb5e964c6221bb41",
+    "day": 4,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9c529b9daf474290",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6733ed4fc6228be2",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "ihrem",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8ca26710a97de9b7",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "ruhiges",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "blauen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_3e8e4a22f13d2366",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "Durftet",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5917a1fef838c4b6",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": false
+  },
+  {
+    "id": "gra_cc026c91ff01eb89",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "mir",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4b5a4242150f0a5c",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "ob der Laden heute öffnet",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e9d018f2f01b48a0",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "eingekauft",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a08657c41dbbcff7",
+    "day": 5,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "gra_d393651347e0c9b2",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "meinen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_29a0dfcc9e024031",
+    "day": 5,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bd5fc1db17497070",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "gefunden",
+    "hint_check": false
+  },
+  {
+    "id": "gra_56d70b319d2515f3",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "bis",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7fcd0e1ff94897be",
+    "day": 5,
+    "correctness": "incorrect",
+    "answer": "habe",
+    "hint_check": true
+  },
+  {
+    "id": "gra_7d0de54b40ffbeb4",
+    "day": 5,
+    "correctness": "incorrect",
+    "answer": "haben",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c7f666ff5e534784",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "musste",
+    "hint_check": false
+  },
+  {
+    "id": "gra_2b0e7ada5d57bb10",
+    "day": 5,
+    "correctness": "correct",
+    "answer": "Studenten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4673efda1698d019",
+    "day": 5,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e7ea20def4937029",
+    "day": 5,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e7ea20def4937029",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "warmen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9de01981647cd973",
+    "day": 6,
+    "correctness": "incorrect",
+    "answer": "war",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7fcd0e1ff94897be",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bd5fc1db17497070",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "gefunden",
+    "hint_check": false
+  },
+  {
+    "id": "gra_83933109ba97147f",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "netter",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a08657c41dbbcff7",
+    "day": 6,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "blauen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bb5e964c6221bb41",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": false
+  },
+  {
+    "id": "gra_47e8ad46dfe725fc",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "besten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7d0de54b40ffbeb4",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "sind",
+    "hint_check": false
+  },
+  {
+    "id": "gra_032b61bde4913106",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "Freunden",
+    "hint_check": false
+  },
+  {
+    "id": "gra_eac170e660ec28f1",
+    "day": 6,
+    "correctness": "incorrect",
+    "answer": "ein",
+    "hint_check": true
+  },
+  {
+    "id": "gra_fb39fd463039590e",
+    "day": 6,
+    "correctness": "incorrect",
+    "answer": "geanfangt",
+    "hint_check": true
+  },
+  {
+    "id": "gra_79888b1bb48954d0",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "ihr",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e9d018f2f01b48a0",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "eingekauft",
+    "hint_check": false
+  },
+  {
+    "id": "gra_57b83023f62c6a36",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "runden",
+    "hint_check": false
+  },
+  {
+    "id": "gra_29a0dfcc9e024031",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "die",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4b5a4242150f0a5c",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "ob der Laden heute öffnet",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5286c1f4106d5d86",
+    "day": 6,
+    "correctness": "correct",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4673efda1698d019",
+    "day": 6,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e7ea20def4937029",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "warmen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "day": 7,
+    "correctness": "incorrect",
+    "answer": "blaue",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bcb1b99f4cecb774",
+    "day": 7,
+    "correctness": "incorrect",
+    "answer": "haben",
+    "hint_check": true
+  },
+  {
+    "id": "gra_032b61bde4913106",
+    "day": 7,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a08657c41dbbcff7",
+    "day": 7,
+    "correctness": "incorrect",
+    "answer": "ihr",
+    "hint_check": true
+  },
+  {
+    "id": "gra_cc026c91ff01eb89",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "mir",
+    "hint_check": false
+  },
+  {
+    "id": "gra_59d77e2885b3cc9a",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "ich noch einkaufen muss",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fb39fd463039590e",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "angefangen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9de01981647cd973",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "waren",
+    "hint_check": false
+  },
+  {
+    "id": "gra_90276147e3b436fc",
+    "day": 7,
+    "correctness": "incorrect",
+    "answer": "gebringt",
+    "hint_check": false
+  },
+  {
+    "id": "gra_b0a3d4a90b25ea4c",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "wo die Haltestelle ist",
+    "hint_check": false
+  },
+  {
+    "id": "gra_eac170e660ec28f1",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "einen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7f147521a5840cd7",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "der Kurs morgen beginnt",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4673efda1698d019",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "Max’ Fahrrad",
+    "hint_check": true
+  },
+  {
+    "id": "gra_70787ad5294061d8",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "wann der Kurs beginnt",
+    "hint_check": false
+  },
+  {
+    "id": "gra_819e09a0c1a03e78",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "Trotzdem sitzen wir draußen.",
+    "hint_check": false
+  },
+  {
+    "id": "gra_ffd48db448b00102",
+    "day": 7,
+    "correctness": "incorrect",
+    "answer": "Polizist",
+    "hint_check": false
+  },
+  {
+    "id": "gra_47302810c1eac782",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "Lenas Tasche",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7fcd0e1ff94897be",
+    "day": 7,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_b49219d71fcaf653",
+    "day": 7,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  }
+]

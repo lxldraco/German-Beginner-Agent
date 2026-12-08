@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "format": "{mode_prefix}_{sha256_hex_prefix}",
+  "mode_prefixes": {
+    "vocabulary": "voc",
+    "dialog": "dia",
+    "grammar": "gra"
+  },
+  "normalized_prompt": {
+    "input": "prompt",
+    "steps": [
+      {
+        "operation": "unicode_normalize",
+        "form": "NFC"
+      },
+      {
+        "operation": "replace_character_runs",
+        "character_set": "Unicode White_Space",
+        "code_point_ranges": [
+          "0009-000D",
+          "0020",
+          "0085",
+          "00A0",
+          "1680",
+          "2000-200A",
+          "2028-2029",
+          "202F",
+          "205F",
+          "3000"
+        ],
+        "replacement": " "
+      },
+      {
+        "operation": "trim_character",
+        "character": " "
+      }
+    ],
+    "preserve": [
+      "case",
+      "punctuation",
+      "diacritics"
+    ],
+    "reject_empty": true
+  },
+  "hash": {
+    "algorithm": "SHA-256",
+    "input": "normalized_prompt",
+    "encoding": "UTF-8",
+    "output": "lowercase_hex",
+    "prefix_length": 16
+  },
+  "usage": {
+    "curated_loading": "Compute the ID from mode and prompt when loading every curated exercise.",
+    "simulated_history": "Reference a computed ID in the exercise index. Validate each reference.",
+    "generated_exercises": "Recompute the ID from mode and prompt. Reject duplicate IDs in a candidate plan and IDs already seen by the learner when filling new slots.",
+    "exact_review": "Resolve the original exercise by its existing ID.",
+    "conflict_policy": "Reject conflicting exercise definitions with the same computed ID. Keep the original payload resolvable for existing historical references when editing a prompt."
+  },
+  "examples": [
+    {
+      "mode": "vocabulary",
+      "input": "  Die Tür?\n",
+      "normalized_prompt": "Die Tür?",
+      "id": "voc_44495ced22d85f2c"
+    },
+    {
+      "mode": "vocabulary",
+      "input": "Die Tür?",
+      "normalized_prompt": "Die Tür?",
+      "id": "voc_44495ced22d85f2c"
+    },
+    {
+      "mode": "dialog",
+      "input": "Die Tür?",
+      "normalized_prompt": "Die Tür?",
+      "id": "dia_44495ced22d85f2c"
+    },
+    {
+      "mode": "vocabulary",
+      "input": "die Tür?",
+      "normalized_prompt": "die Tür?",
+      "id": "voc_13e419e4eda14e14"
+    }
+  ]
+}

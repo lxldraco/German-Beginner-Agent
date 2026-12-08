@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "dia_c921a0b246ca03f8",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-reschedule"
+    ],
+    "prompt": "（Sie）你原约周三上午，工作有冲突。给诊所打电话，想改到周五。 Ich muss am Mittwoch arbeiten. Könnten wir den Termin ___? (用 auf Freitag / verschieben，按顺序补全) 只填空格。",
+    "answers": [
+      "auf Freitag verschieben"
+    ],
+    "hint": "预约保留，只换日期。",
+    "explanation": "Einen Termin auf Freitag verschieben 明确把原预约改到周五。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_45cdc5cb7e2f95c1",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-reschedule"
+    ],
+    "prompt": "（Sie）前台提出周四十点，但你十点有课。你想问十二点是否也行。 Um zehn habe ich Unterricht. Wäre zwölf Uhr auch ___? (填“可行的”，m 开头) 只填空格。",
+    "answers": [
+      "möglich"
+    ],
+    "hint": "先说明冲突，再用正式句式提出时间。",
+    "explanation": "Wäre … auch möglich? 适合礼貌询问可选时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_26e7d1289d8a35db",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-reschedule"
+    ],
+    "prompt": "（Sie）修车店提出改到周一下午。你向前台确认新时间合适。 Montag um 15 Uhr ___ mir gut. (用 passen) 只填空格。",
+    "answers": [
+      "passt"
+    ],
+    "hint": "对方已经给出时间，你要明确接受。",
+    "explanation": "Ein Termin passt mir gut 表示这个安排适合自己。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_2cf7dbf155b6922d",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-reschedule"
+    ],
+    "prompt": "（Sie）机构问你为何不能到场。你要礼貌解释，你那天得照顾孩子。 Ich kann leider nicht kommen, ___ ich auf mein Kind aufpassen muss. (填原因连词) 只填空格。",
+    "answers": [
+      "weil"
+    ],
+    "hint": "后半句解释前半句的原因。",
+    "explanation": "Weil 引出不能到场的原因，放在从句前。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_31a3448f1976253b",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）你在酒店前台报姓氏，说明订了双人房。 Guten Abend. Ich habe auf den Namen Weber ___. (用 ein Doppelzimmer / reservieren，补全完成时) 只填空格。",
+    "answers": [
+      "ein Doppelzimmer reserviert"
+    ],
+    "hint": "用完成时说明预订已经做过。",
+    "explanation": "Auf den Namen Weber reserviert 说明订房用的姓氏。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_b5a66159b7e0d19d",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）你比预计早到了，想正式问能否现在入住。 Ich bin etwas früher da. Kann ich schon ___? (填英语借词的德语动词“办理入住”) 只填空格。",
+    "answers": [
+      "einchecken"
+    ],
+    "hint": "问的是能否提前完成入住手续。",
+    "explanation": "Kann ich schon einchecken? 可以在到得较早时问前台。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_1279a88a82c8d65e",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）你次日一早要出门，想问酒店早餐最早几点开始。 Ab wann gibt es bei Ihnen ___? (填“早餐”) 只填空格。",
+    "answers": [
+      "Frühstück"
+    ],
+    "hint": "用 Ab wann 询问开始提供的时间。",
+    "explanation": "Ab wann gibt es bei Ihnen Frühstück? 询问早餐从何时开始供应。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_ddccea0ce72ef974",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）房间还没准备好。你想问前台能不能先存行李。 Kann ich mein Gepäck bis dahin hier ___? (用 lassen) 只填空格。",
+    "answers": [
+      "lassen"
+    ],
+    "hint": "你想暂时把东西留在酒店。",
+    "explanation": "Gepäck hierlassen 可以解决房间暂时还不能入住的问题。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_2a0e343655e2fb45",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-connection"
+    ],
+    "prompt": "（Sie）你的车晚点，向工作人员说明没赶上接驳列车。 Mein Zug hatte Verspätung. Ich habe den Anschluss ___. (用 verpassen) 只填空格。",
+    "answers": [
+      "verpasst"
+    ],
+    "hint": "第二句说明晚点造成的结果。",
+    "explanation": "Den Anschluss verpassen 表示没赶上下一段交通工具。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_e7558532fbe4b820",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-connection"
+    ],
+    "prompt": "（Sie）你错过了去 Ulm 的车，想问下一班什么时候发车。 Wissen Sie, wann ___? (用 der nächste Zug nach Ulm / abfahren 补全间接问句) 只填空格。",
+    "answers": [
+      "der nächste Zug nach Ulm abfährt"
+    ],
+    "hint": "间接问句的变位动词在从句末尾。",
+    "explanation": "Wissen Sie, wann … abfährt? 是正式询问下一班发车时间的说法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_9fadd7f82a6225eb",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-connection"
+    ],
+    "prompt": "（Sie）工作人员说下一班车在五号站台。你想再确认站台号。 Fährt der nächste Zug also von ___ fünf ab? (填 g 开头的站台轨道标识) 只填空格。",
+    "answers": [
+      "Gleis"
+    ],
+    "hint": "站台显示屏上用这个名词加数字。",
+    "explanation": "Von Gleis fünf abfahren 表示从五号轨道发车。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0bd565461d829505",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-connection"
+    ],
+    "prompt": "（Sie）工作人员提供一条新路线。你想确认是否还要在 Köln 换乘。 Muss ich in Köln noch einmal ___? (填“换乘”) 只填空格。",
+    "answers": [
+      "umsteigen"
+    ],
+    "hint": "问的是要不要再换一趟车。",
+    "explanation": "Umsteigen 指离开一趟车，换乘另一趟车。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_72e3336df3af77b3",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-return"
+    ],
+    "prompt": "（Sie）你昨天买的水壶漏水，想请店员给你换一个。 Die Kanne ist undicht. ___? (把 kann / ich / sie / umtauschen 按疑问句语序写出) 只填空格。",
+    "answers": [
+      "Kann ich sie umtauschen?"
+    ],
+    "hint": "目标是换一件商品。",
+    "explanation": "Kann ich sie umtauschen? 是说明商品有问题后提出换货的问法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_9546b177bad3ed62",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-return"
+    ],
+    "prompt": "（Sie）你在柜台说明夹克的问题是拉链坏了。 Bei dieser Jacke ist der ___ kaputt. (填“拉链”) 只填空格。",
+    "answers": [
+      "Reißverschluss"
+    ],
+    "hint": "指出具体坏掉的部件。",
+    "explanation": "说明损坏的部件可以帮助店员判断如何处理。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_4eac4c7d2dfa2865",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-return"
+    ],
+    "prompt": "（Sie）店员问你是否带了购物凭证。你把小票递过去。 Ja, hier ist der ___. (填“购物小票”，可用全称或简称) 只填空格。",
+    "answers": [
+      "Kassenbon",
+      "Bon"
+    ],
+    "hint": "表示在收银台拿到的那张纸。",
+    "explanation": "Kassenbon 和 Bon 在这里都指店员可核对的购物小票。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_b4eddd5eb1bb71f4",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-return"
+    ],
+    "prompt": "（Sie）你退回了有问题的商品，想请店员把钱退回原卡。 Können Sie mir den Betrag auf meine Karte ___? (e 开头，填“退还款项”) 只填空格。",
+    "answers": [
+      "erstatten"
+    ],
+    "hint": "请对方把款项退回指定的支付渠道。",
+    "explanation": "Den Betrag auf die Karte erstatten 说明了退款方式。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_d18b1b8e977fd0ac",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-meal_needs"
+    ],
+    "prompt": "（Sie）你对花生过敏，正式问服务员汤里有没有花生。 Sind in der Suppe ___? (填“花生”，用复数) 只填空格。",
+    "answers": [
+      "Erdnüsse"
+    ],
+    "hint": "需要询问一种具体过敏原。",
+    "explanation": "Sind in der Suppe …? 能直接询问一道菜的成分。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_c80b779f5c1ee1a7",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-meal_needs"
+    ],
+    "prompt": "（Sie）你不吃肉，想问服务员有没有素食菜。 Haben Sie auch ein ___ Gericht? (用 vegetarisch) 只填空格。",
+    "answers": [
+      "vegetarisches"
+    ],
+    "hint": "点菜时用形容词说明饮食需求。",
+    "explanation": "Ein vegetarisches Gericht 是询问素食选项的常用表达。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5206289523845566",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-meal_needs"
+    ],
+    "prompt": "（Sie）店员说奶油酱含牛奶。你想问这道菜可否不加酱。 Kann ich das Gericht auch ___ Soße bekommen? (填“不加”的介词) 只填空格。",
+    "answers": [
+      "ohne"
+    ],
+    "hint": "问能否去掉一道配料。",
+    "explanation": "Ohne Soße bekommen 表示希望上菜时不加酱。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_70d0a1933666885b",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-meal_needs"
+    ],
+    "prompt": "（Sie）你不能吃鸡蛋，想确认蛋糕里是否有鸡蛋。 Können Sie mir sagen, ob ___? (以 im Kuchen 开头，用 Eier 和 sein 补全) 只填空格。",
+    "answers": [
+      "im Kuchen Eier sind"
+    ],
+    "hint": "用 ob 询问有没有这种成分。",
+    "explanation": "Können Sie mir sagen, ob …? 是向服务员确认成分的正式问法，动词在从句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_198c203ef56493bf",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-viewing"
+    ],
+    "prompt": "（Sie）你看到租房广告，想确认标出的租金是否包含暖气费。 Sind die Heizkosten in der Miete ___? (用 enthalten) 只填空格。",
+    "answers": [
+      "enthalten"
+    ],
+    "hint": "问的是需不需要另付一笔费用。",
+    "explanation": "In der Miete enthalten 表示该项费用已包含在租金中。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_30f468a77bef6a53",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-viewing"
+    ],
+    "prompt": "（Sie）你对公寓感兴趣，正式问房东能否周五看房。 Wäre am Freitag ___ möglich? (填“看房”及其不定冠词，名词 B 开头) 只填空格。",
+    "answers": [
+      "eine Besichtigung"
+    ],
+    "hint": "需要问的是参观房子的时段。",
+    "explanation": "Eine Besichtigung vereinbaren 表示预约现场看房。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_aae5fea8d5661aeb",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-viewing"
+    ],
+    "prompt": "（Sie）房东给了两个时段，你只能周四下班后去。 Könnte ich am Donnerstag nach der Arbeit ___? (用 kommen) 只填空格。",
+    "answers": [
+      "kommen"
+    ],
+    "hint": "让房东确认那个时段能否到场。",
+    "explanation": "Könnte ich … kommen? 适合礼貌提出适合自己的看房时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_778124cd9ba56fc9",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-viewing"
+    ],
+    "prompt": "（Sie）你要确认公寓位于哪一层。 In welchem ___ liegt die Wohnung? (填“楼层”，S 开头) 只填空格。",
+    "answers": [
+      "Stock",
+      "Stockwerk"
+    ],
+    "hint": "说的是楼内的高度。",
+    "explanation": "Stock 和 Stockwerk 都可用于询问楼层。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_71fde8fcd9f534db",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-repair"
+    ],
+    "prompt": "（Sie）你联系房东，说明暖气从昨天起不工作。 Die Heizung funktioniert ___ gestern nicht mehr. (填“从……以来”) 只填空格。",
+    "answers": [
+      "seit"
+    ],
+    "hint": "故障从昨天开始，一直持续到现在。",
+    "explanation": "Seit gestern 标记一个延续到现在的问题。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_aac7c53f04670751",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-repair"
+    ],
+    "prompt": "（Sie）厨房水龙头坏了，你想问什么时候能有人来修。 Wissen Sie, wann jemand ___? (用 vorbeikommen / können 补全) 只填空格。",
+    "answers": [
+      "vorbeikommen kann"
+    ],
+    "hint": "你希望有人到住处看看。",
+    "explanation": "Wann jemand vorbeikommen kann 询问上门时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_f8e40296231a4447",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-repair"
+    ],
+    "prompt": "（Sie）房东想知道哪里漏水。你说水槽下面在滴水。 Unter der Spüle ___ es. (用 tropfen) 只填空格。",
+    "answers": [
+      "tropft"
+    ],
+    "hint": "描述水一滴一滴掉落。",
+    "explanation": "Es tropft 是报告滴漏的常用说法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_176619cabdbf0017",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-repair"
+    ],
+    "prompt": "（Sie）维修人员说明早想上门。你只在十点以前有空。 Ich bin morgen nur ___ zehn Uhr zu Hause. (填“直到……为止”) 只填空格。",
+    "answers": [
+      "bis"
+    ],
+    "hint": "说明对方最晚什么时候可以到。",
+    "explanation": "Bis zehn Uhr 表示时间范围到十点结束。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_eb5046edc407d851",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-doctor"
+    ],
+    "prompt": "（Sie）你有咳嗽，打电话问诊所当日有没有空位。 Haben Sie heute noch einen ___ frei? (填“预约时段”) 只填空格。",
+    "answers": [
+      "Termin"
+    ],
+    "hint": "问诊所是否还能安排看诊。",
+    "explanation": "Einen Termin frei haben 表示还有一个可预约的时段。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a0146d1bd4bdfdae",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-doctor"
+    ],
+    "prompt": "（Sie）诊所问你咳嗽多久了。你说从星期一到现在。 Ich habe ___ Husten. (用 seit 和星期几补全时间短语) 只填空格。",
+    "answers": [
+      "seit Montag"
+    ],
+    "hint": "症状还在持续。",
+    "explanation": "Seit Montag 给出症状开始的时间并表明它仍在持续。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_73a75b9abed5f67f",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-doctor"
+    ],
+    "prompt": "（Sie）你约到了九点，但还要确认要不要带医保卡。 Soll ich meine ___ mitbringen? (填“医保卡”，V 开头) 只填空格。",
+    "answers": [
+      "Versicherungskarte"
+    ],
+    "hint": "这是用于证明自己有医疗保险的卡。",
+    "explanation": "Soll ich … mitbringen? 可以确认就诊要带的东西。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_e31f30b25d862eae",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-doctor"
+    ],
+    "prompt": "（Sie）诊所只能下午安排，你想正式问能否改成明天上午。 Ginge es auch morgen ___? (填“上午”，v 开头) 只填空格。",
+    "answers": [
+      "Vormittag"
+    ],
+    "hint": "你需要的是午饭之前的时段。",
+    "explanation": "Ginge es auch morgen Vormittag? 是礼貌提出备选时间的问法。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_dc9911932f255e03",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-postal"
+    ],
+    "prompt": "（Sie）你在邮局拿着包裹，想说明寄往奥地利。 Ich möchte dieses Paket ___ Österreich schicken. (填目的地介词) 只填空格。",
+    "answers": [
+      "nach"
+    ],
+    "hint": "Österreich 在这里不用冠词。",
+    "explanation": "Nach Österreich 表示包裹寄送的目的地。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5d53e328cc1e5006",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-postal"
+    ],
+    "prompt": "（Sie）你寄包裹到国外，问邮局一般要几天。 Wie lange ___ normalerweise? (用 der Versand / dauern 补全问句) 只填空格。",
+    "answers": [
+      "dauert der Versand"
+    ],
+    "hint": "你问的是寄送过程需要多长时间。",
+    "explanation": "Wie lange dauert der Versand? 用于询问预计运输时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_79116cf0704a6ae2",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-postal"
+    ],
+    "prompt": "（Sie）工作人员提供带追踪和不带追踪两种方式。你问哪种更便宜。 Welche Variante ist ___? (用 günstig 的比较级) 只填空格。",
+    "answers": [
+      "günstiger"
+    ],
+    "hint": "比较两种寄件服务的价格。",
+    "explanation": "Welche Variante ist günstiger? 可用来比较柜台提供的两个方案。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_d39ef605d18437ff",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-postal"
+    ],
+    "prompt": "（Sie）你想确认价格是否已包括包裹保险。 Ist die Versicherung im Preis ___? (用 enthalten) 只填空格。",
+    "answers": [
+      "enthalten"
+    ],
+    "hint": "问的是是否需要另外付保险费用。",
+    "explanation": "Im Preis enthalten 表示费用已经计算在报价里。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_21b435e1c3616b7d",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-course"
+    ],
+    "prompt": "（Sie）你想参加晚上的德语课程，打电话问报名方式。 Wie kann ich ___? (用 mich / für den Abendkurs / anmelden，按顺序补全) 只填空格。",
+    "answers": [
+      "mich für den Abendkurs anmelden"
+    ],
+    "hint": "问的是课程如何注册。",
+    "explanation": "Sich für einen Kurs anmelden 表示报名上课。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_578646704a63f354",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-course"
+    ],
+    "prompt": "（Sie）你知道课程周一开课，想问前台周一几点开始。 Wissen Sie, um wie viel Uhr der Kurs am Montag ___? (用 beginnen) 只填空格。",
+    "answers": [
+      "beginnt"
+    ],
+    "hint": "把变位动词放在间接问句最后。",
+    "explanation": "Wissen Sie, um wie viel Uhr …? 可以正式询问开课时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5b3b286a0d924e3f",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-course"
+    ],
+    "prompt": "（Sie）你已经报名，想问上课第一天要带哪些文件。 Welche ___ soll ich am ersten Kurstag mitbringen? (填“所需文件”，U 开头) 只填空格。",
+    "answers": [
+      "Unterlagen"
+    ],
+    "hint": "教室用品和办事材料里，你要问的是后者。",
+    "explanation": "Welche Unterlagen …? 用来询问具体要带哪些材料。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_e716c8f173ce01eb",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-course"
+    ],
+    "prompt": "（Sie）你想报名，但担心满员。正式问课程是否还有空位。 Sind für den Kurs noch ___ frei? (用 Platz 的复数) 只填空格。",
+    "answers": [
+      "Plätze"
+    ],
+    "hint": "问能否再收学员。",
+    "explanation": "Sind noch Plätze frei? 可用于询问名额是否用完。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a53b5231d1926668",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）下午四点要开会，你请熟悉的同事在三点前发报告。 Kannst du mir den Bericht ___? (填“最迟三点”的时间介词短语和 s 开头的“发送”动词) 只填空格。",
+    "answers": [
+      "bis drei Uhr schicken",
+      "bis drei Uhr senden",
+      "bis 3 Uhr schicken",
+      "bis 3 Uhr senden"
+    ],
+    "hint": "语气是请同事在截止时间前做一件事。",
+    "explanation": "Kannst du mir … bis drei Uhr schicken? 说明了事项和截止时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_61bfa7c0276a978b",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）同事请你发文件。你手头只有纸质版，先帮他扫描。 Ich habe nur die Papierfassung. Ich ___ sie dir gleich. (用 scannen) 只填空格。",
+    "answers": [
+      "scanne"
+    ],
+    "hint": "先把纸质版转换成电子文件。",
+    "explanation": "Ich scanne sie dir gleich 说明会马上处理，sie 指 Papierfassung。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_51b95acc01f71477",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）你要把客户邮件转给同事，告诉对方马上转发。 Ich leite dir die E-Mail gleich ___. (填可分前缀) 只填空格。",
+    "answers": [
+      "weiter"
+    ],
+    "hint": "邮件已经收到，需要转给对方。",
+    "explanation": "Eine E-Mail weiterleiten 表示转发已收到的邮件。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_b2dde71c65ce935e",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）原定周二一起校对报告，但同事要开会。你问他周三是否方便。 Geht es bei dir auch am ___? (填周三) 只填空格。",
+    "answers": [
+      "Mittwoch"
+    ],
+    "hint": "星期二之后的那一天。",
+    "explanation": "Geht es bei dir auch am …? 用于非正式商量新的工作安排。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a34e5ce94d8d42a7",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）朋友问周末做了什么。你去了 Freiburg 看望朋友。 Ich bin nach Freiburg gefahren und habe eine Freundin ___. (用 besuchen) 只填空格。",
+    "answers": [
+      "besucht"
+    ],
+    "hint": "第二段说你去那里做了什么。",
+    "explanation": "Besucht 是 besuchen 的过去分词，接在 habe 后面。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_e10deb13c7c4c495",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）朋友问：„Warum bist du am Samstag zu Hause geblieben?“ 你因为下雨没出门。 Ich bin zu Hause geblieben, ___. (用 weil / es / regnen，补全完成时从句) 只填空格。",
+    "answers": [
+      "weil es geregnet hat"
+    ],
+    "hint": "补充留在家的原因。",
+    "explanation": "Weil es geregnet hat 用过去时表达天气导致的结果。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_bdf26ce9340ab704",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）你周日去了新展览，问朋友是否也去过。 Hast du die neue Ausstellung auch ___? (用 sehen) 只填空格。",
+    "answers": [
+      "gesehen"
+    ],
+    "hint": "用完成时问对方是否有过同样的经历。",
+    "explanation": "Hast du … auch gesehen? 可以引出双方共享的经历。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5da2af042b13cb66",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）周末去徒步，你想告诉朋友你们直到晚上才回来。 Wir sind erst am Abend ___. (用 zurückkommen) 只填空格。",
+    "answers": [
+      "zurückgekommen"
+    ],
+    "hint": "用分词说明已返回。",
+    "explanation": "Erst am Abend 强调到晚上才回来。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_156b2f7027f54bc5",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-alternatives"
+    ],
+    "prompt": "（du）你和朋友商量出行。火车比大巴贵，你提议改坐大巴。 Der Zug ist teurer. Wollen wir lieber ___? (用 mit dem Bus / fahren 补全) 只填空格。",
+    "answers": [
+      "mit dem Bus fahren"
+    ],
+    "hint": "提出更便宜的交通方式。",
+    "explanation": "Wollen wir lieber …? 建议选择另一种方案。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_b436f99382927c26",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-alternatives"
+    ],
+    "prompt": "（du）你和朋友打算周日去野餐。朋友担心下雨，你提议下雨就去博物馆。 ___ es regnet, gehen wir ins Museum. (在 wenn / weil 中选) 只填空格。",
+    "answers": [
+      "Wenn"
+    ],
+    "hint": "是否去博物馆取决于天气。",
+    "explanation": "Wenn 引出采用备选方案的条件。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5964417aff53f099",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-reschedule"
+    ],
+    "prompt": "（Sie）你原定周二下午去市政厅，但那天你要上班。请用德语正式提议把预约改到周四。",
+    "answers": [
+      "Könnten wir den Termin auf Donnerstag verschieben?",
+      "Könnten Sie den Termin auf Donnerstag verschieben?"
+    ],
+    "hint": "用 Könnten wir 或 Könnten Sie 提出新日期。",
+    "explanation": "Einen Termin auf Donnerstag verschieben 表示预约保留、日期改到周四。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_968138611d4a11aa",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）酒店退房时间是十点，你的火车下午才开。请用一个德语问句询问能否把行李寄存到下午两点。",
+    "answers": [
+      "Kann ich mein Gepäck bis 14 Uhr hier lassen?",
+      "Könnte ich mein Gepäck bis zwei Uhr nachmittags hier lassen?"
+    ],
+    "hint": "用 bis 加时间，说明行李要留到几点。",
+    "explanation": "Das Gepäck bis 14 Uhr hier lassen 表示把行李留在这里直到下午两点。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_75b07373e85ccea4",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-connection"
+    ],
+    "prompt": "（Sie）你错过了去 Bonn 的接驳车，问工作人员下一班是否直达。 Wissen Sie, ob ___? (用 der nächste Zug / direkt nach Bonn / fährt，排序补全) 只填空格。",
+    "answers": [
+      "der nächste Zug direkt nach Bonn fährt"
+    ],
+    "hint": "间接问句中的可变位动词放到最后。",
+    "explanation": "Ob 引导间接一般疑问句。这里把 fährt 放在从句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_c1e632bd9d6721b9",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-return"
+    ],
+    "prompt": "（Sie）你昨天买的台灯打不开。请用一句德语正式问店员，能否换一盏。",
+    "answers": [
+      "Kann ich die Lampe umtauschen?",
+      "Könnte ich die Lampe umtauschen?",
+      "Könnten Sie die Lampe umtauschen?"
+    ],
+    "hint": "用 umtauschen 表示换货。",
+    "explanation": "Eine Lampe umtauschen 表示把这盏灯退还并换一盏。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0ebb987f924ea495",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-meal_needs"
+    ],
+    "prompt": "（Sie）你对鸡蛋过敏。请用一句德语正式问服务员，这份酱汁里是否有鸡蛋。",
+    "answers": [
+      "Sind in der Soße Eier?",
+      "Enthält die Soße Eier?",
+      "Können Sie mir sagen, ob in der Soße Eier sind?"
+    ],
+    "hint": "可以从 Sind in der Soße …? 开始。",
+    "explanation": "用 Eier 询问酱汁里有没有鸡蛋。问题可以直接提出，也可以用 Können Sie mir sagen, ob …?。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_9f1236ddd00a931b",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-viewing"
+    ],
+    "prompt": "（Sie）看到一套公寓的照片后，你想问房东周六十点能否看房。请用一个德语问句提出这个时间。",
+    "answers": [
+      "Könnte ich die Wohnung am Samstag um zehn Uhr besichtigen?",
+      "Wäre eine Besichtigung am Samstag um zehn Uhr möglich?"
+    ],
+    "hint": "用 am 说明星期几，用 um 说明几点。",
+    "explanation": "Die Wohnung besichtigen 是看房。星期与钟点前分别用 am 和 um。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_565591e70f12b54e",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-repair"
+    ],
+    "prompt": "（Sie）你给房东打电话说家里的热水坏了。请正式问对方，明天能不能安排人来修。",
+    "answers": [
+      "Könnten Sie morgen jemanden zur Reparatur schicken?",
+      "Könnten Sie morgen jemanden schicken, der das Problem behebt?"
+    ],
+    "hint": "用 jemanden schicken 表达“派个人来”。",
+    "explanation": "Könnten Sie …? 是正式的请求。Morgen 明确了希望上门的日期。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0d03d85e9b4d2e1a",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-doctor"
+    ],
+    "prompt": "（Sie）你打电话给诊所，说你从昨天起一直头疼。 Seit gestern ___ ich Kopfschmerzen. (只填 haben 的正确形式。)",
+    "answers": [
+      "habe"
+    ],
+    "hint": "主语是 ich。",
+    "explanation": "Kopfschmerzen haben 表示头疼。Seit gestern 表示从昨天持续到现在。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_5cac1f6261996d30",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-postal"
+    ],
+    "prompt": "（Sie）你要把包裹寄到法国，而且希望能查物流。请正式问店员，带追踪的寄送方式要多少钱。",
+    "answers": [
+      "Was kostet der Versand mit Sendungsverfolgung?",
+      "Können Sie mir sagen, was der Versand mit Sendungsverfolgung kostet?"
+    ],
+    "hint": "用 Sendungsverfolgung 表示物流追踪。",
+    "explanation": "Mit Sendungsverfolgung 表示可以查询包裹的运输状态。Was kostet …? 用来问费用。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_3f276dadac62729a",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-course"
+    ],
+    "prompt": "（Sie）你想报名德语课，请正式问课程办公室最迟哪一天能报名。 Wissen Sie, bis wann ___? (用 man / sich / anmelden / kann，按顺序补全) 只填空格。",
+    "answers": [
+      "man sich anmelden kann"
+    ],
+    "hint": "这里询问报名截止时间，注意间接问句语序。",
+    "explanation": "在 bis wann 引导的间接问句中，可变位动词 kann 位于句末。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_25dd9d8df07076ed",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）你下班前要核对文件。请直接称呼同事，用一个问句请对方在下午四点前给你发最新版。",
+    "answers": [
+      "Kannst du mir die aktuelle Version vor 16 Uhr schicken?",
+      "Kannst du mir die neueste Version vor vier Uhr nachmittags schicken?"
+    ],
+    "hint": "用 Kannst du mir …? 加 vor 和钟点。",
+    "explanation": "Kannst du …? 用于熟悉的同事。Vor 16 Uhr 表示四点之前。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_c9f1ded2b4424104",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）朋友问你周日做了什么。你在家读了一本书。 Am Sonntag habe ich zu Hause ein Buch ___. (用 lesen 补全完成时) 只填空格。",
+    "answers": [
+      "gelesen"
+    ],
+    "hint": "这个过去分词属于强变化，以 -en 结尾。",
+    "explanation": "Lesen 的过去分词是 gelesen。这里用 haben 构成完成时。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_50026ee645154e21",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）朋友问周六过得如何。你和朋友一起吃了披萨。 Am Samstag habe ich mit Freunden Pizza ___. (用 essen 补全完成时) 只填空格。",
+    "answers": [
+      "gegessen"
+    ],
+    "hint": "这是强变化分词。留意词尾，别套用规则分词的 -t。",
+    "explanation": "Essen 的过去分词是 gegessen。Ich habe Pizza gegessen 表示“我吃了披萨”。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_86f28c1a48bad15e",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-alternatives"
+    ],
+    "prompt": "（du）露天电影院比室内的便宜，但可能下雨。请先提议去露天电影院，再说如果下雨就待在家里。用一至两句德语回答。",
+    "answers": [
+      "Wollen wir ins Freiluftkino gehen? Wenn es regnet, bleiben wir zu Hause.",
+      "Lass uns ins Freiluftkino gehen. Wenn es regnet, bleiben wir zu Hause."
+    ],
+    "hint": "用 Wollen wir …? 提议，用 Wenn … 表达替代方案。",
+    "explanation": "Wenn es regnet 表示“如果下雨”。从句在前时，主句以 bleiben wir 开始。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_21cdf38d7f9d9adb",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-alternatives"
+    ],
+    "prompt": "（du）朋友想开车进城，但找停车位太难。请用一个问句提议改骑自行车。",
+    "answers": [
+      "Wollen wir lieber mit dem Fahrrad fahren?",
+      "Können wir stattdessen mit dem Fahrrad fahren?"
+    ],
+    "hint": "用 lieber 或 stattdessen 引出另一种出行方式。",
+    "explanation": "Mit dem Fahrrad fahren 表示骑自行车。Lieber 可以用来提出更倾向的选择。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0417302e7dd22df7",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-alternatives"
+    ],
+    "prompt": "（du）朋友提议去贵一些的咖啡馆。你觉得公园更安静，提议去公园。 Im Park ist es ___. Wollen wir lieber dorthin gehen? (只填 ruhig 的比较级。)",
+    "answers": [
+      "ruhiger"
+    ],
+    "hint": "比较两个地方的安静程度。",
+    "explanation": "Ruhiger 是 ruhig 的比较级。Lieber dorthin gehen 表达更愿意去那里。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_61f084e45e086ecd",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-reschedule"
+    ],
+    "prompt": "（Sie）给牙医办公室回电。工作人员提出改到下周一九点，你能去。请用一句德语确认星期几和几点。",
+    "answers": [
+      "Montag um neun Uhr passt mir gut.",
+      "Der Termin am Montag um neun Uhr passt mir."
+    ],
+    "hint": "可以用 … passt mir gut 确认。",
+    "explanation": "确认改约时重复 Montag 和 neun Uhr，可以让对方知道你同意哪个时间。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_37dd39a27b80115d",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）你预订的是单人间，但前台把订单读成了双人间。请用一句德语礼貌说明你订的是单人间。",
+    "answers": [
+      "Entschuldigung, ich habe ein Einzelzimmer gebucht.",
+      "Ich habe ein Einzelzimmer reserviert."
+    ],
+    "hint": "用 Einzelzimmer 说明房型，并用完成时说明已预订。",
+    "explanation": "Ein Einzelzimmer buchen 或 reservieren 都表示预订一间单人房。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_37ca34498afc6ed6",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）昨天你答应发合同，但忘了。你对同事说： Entschuldige, ich habe es gestern ___. (用 vergessen 补全完成时) 只填空格。",
+    "answers": [
+      "vergessen"
+    ],
+    "hint": "ver- 不可分，过去分词不另加 ge-。",
+    "explanation": "Vergessen 的不定式和过去分词拼写相同。Ich habe es vergessen 表示“我忘了”。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_d11b02d069bfb132",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）朋友问你周日去了哪里。你骑车去了湖边。 Am Sonntag ___ ich mit dem Fahrrad zum See gefahren. (用 sein 或 haben 补全完成时) 只填空格。",
+    "answers": [
+      "bin"
+    ],
+    "hint": "句子说的是从一处移动到另一处。",
+    "explanation": "用 zum See gefahren 描述到达另一处的移动时，以 sein 作完成时助动词。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_a07f3849edcbe9c3",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-hotel"
+    ],
+    "prompt": "（Sie）你明早得在早餐开始前离开酒店。向前台问可否把早餐带走。Kann ich ___?（用 das Frühstück / mitnehmen 补全。）",
+    "answers": [
+      "das Frühstück mitnehmen"
+    ],
+    "hint": "mitnehmen 表示把东西带走。Kann ich …? 的末尾用不定式。",
+    "explanation": "Kann ich das Frühstück mitnehmen? 是向酒店前台询问能否把早餐带走的表达。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_4cf672330c5077cd",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-doctor"
+    ],
+    "prompt": "（Sie）打电话给诊所：„Seit drei Tagen habe ich Husten.“ 接着问今天下午还能否来就诊。Können Sie mir sagen, ob ___?（用 ich / heute Nachmittag / noch / vorbeikommen / können 补全。）",
+    "answers": [
+      "ich heute Nachmittag noch vorbeikommen kann",
+      "ich noch heute Nachmittag vorbeikommen kann"
+    ],
+    "hint": "用 vorbeikommen 表示过来一趟，把 kann 放在 ob 从句末尾。",
+    "explanation": "Können Sie mir sagen, ob ich heute Nachmittag noch vorbeikommen kann? 用间接问句确认当天下午是否还能就诊。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_2a9b2e130e69e98c",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-repair"
+    ],
+    "prompt": "（Sie）你告诉物业：„Seit gestern funktioniert die Heizung nicht mehr.“ 现在你想问今天是否能派人来。Könnten Sie mir sagen, ob ___?（用 Sie / heute / jemanden / schicken / können 补全。）",
+    "answers": [
+      "Sie heute jemanden schicken können",
+      "Sie jemanden heute schicken können"
+    ],
+    "hint": "给对方的正式称谓写 Sie。ob 从句最后放能够与 Sie 搭配的动词形式。",
+    "explanation": "Könnten Sie mir sagen, ob Sie heute jemanden schicken können? 礼貌地确认物业今天能否派人。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_0848250fb6e39cb1",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-colleague"
+    ],
+    "prompt": "（du）你明天上午九点有医生预约。请同事明天九点替你一下。用 vertreten 写一句礼貌的德语问句。",
+    "answers": [
+      "Kannst du mich morgen um neun Uhr vertreten?",
+      "Könntest du mich morgen um neun Uhr vertreten?",
+      "Kannst du mich morgen um 9 Uhr vertreten?",
+      "Könntest du mich morgen um 9 Uhr vertreten?",
+      "Könntest du mich morgen um neun Uhr bitte vertreten?",
+      "Kannst du mich morgen um neun Uhr bitte vertreten?"
+    ],
+    "hint": "替我一下用 mich vertreten。可以用 Kannst du …? 或 Könntest du …? 提问。",
+    "explanation": "Könntest du mich morgen um neun Uhr vertreten? 向以 du 相称的同事提出礼貌请求。",
+    "source": "curated"
+  },
+  {
+    "id": "dia_57869596df2f8bb2",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-weekend"
+    ],
+    "prompt": "（du）朋友问：„Was hast du am Samstag gemacht?“ 用完成时回答：周六上午你写了一封邮件。用 schreiben 和 E-Mail，写一句完整的德语陈述句。",
+    "answers": [
+      "Am Samstagvormittag habe ich eine E-Mail geschrieben.",
+      "Ich habe am Samstagvormittag eine E-Mail geschrieben.",
+      "Am Samstagmorgen habe ich eine E-Mail geschrieben.",
+      "Ich habe am Samstagmorgen eine E-Mail geschrieben.",
+      "Am Samstag habe ich vormittags eine E-Mail geschrieben.",
+      "Ich habe am Samstag vormittags eine E-Mail geschrieben."
+    ],
+    "hint": "可以用 Am Samstagvormittag 开头。schreiben 的完成时用 haben 和不规则过去分词。",
+    "explanation": "Am Samstagvormittag habe ich eine E-Mail geschrieben. 时间成分可放在句首或主句中间。过去分词 geschrieben 放句末。",
+    "source": "curated"
+  }
+]

@@ -37,6 +37,7 @@ class Exercise:
     level: str = "A1"
     topic: str = ""
     source: str = "curated"
+    curr_tag: tuple[str, ...] = ()
 
 
 def normalize_answer(text):
@@ -246,14 +247,17 @@ def select_exercise(mode, state, day, bank):
 class GermanBeginnerAgent:
     """Agent = bounded LLM decisions + deterministic tools + persistent learner history."""
     def __init__(self, data_dir=None, llm=None, initialize_with_llm=True, user_id="demo",
-                 settings_path=None, async_persistence=None, cache_dir=None, *, settings=None):
+                 settings_path=None, async_persistence=None, cache_dir=None, *, settings=None,
+                 bank=None, users=None):
         self.data_dir = Path(data_dir or os.getenv("GBA_DATA_DIR", Path(__file__).parent / "data"))
         self.settings = settings if settings is not None else TestSettings.load(settings_path)
         self.llm = llm if llm is not None else LLMAdapter()
-        self.bank = ExerciseBank(self.data_dir, self.llm, initialize_with_llm)
+        self.bank = bank if bank is not None else ExerciseBank(self.data_dir, self.llm, initialize_with_llm)
         if async_persistence is None:
             async_persistence = data_dir is None and os.getenv("GBA_ASYNC_SAVE", "0") == "1"
-        self.users = UserStore(self.data_dir, async_persistence=async_persistence, cache_dir=cache_dir)
+        self.users = users if users is not None else UserStore(
+            self.data_dir, async_persistence=async_persistence, cache_dir=cache_dir
+        )
         self.profile = self.users.ensure_demo() if user_id == "demo" else self.users.get(user_id)
         if self.profile is None:
             raise ValueError("Unknown user")

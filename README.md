@@ -11,19 +11,19 @@ The hosted demo runs from `full-app-v0.3`.
 | `ui/streamlit/app.py` | Streamlit entry point |
 | `ui/streamlit/frontend/` | Practice screen, Framework7 styles and exported SVGs |
 | `ui/streamlit/theme.json` | UI color palette |
-| `ui/streamlit/demo.json` | Sample learner names and levels |
 | `ui/streamlit/interface.py` | Versioned UI event boundary |
 | `backend/` | Agent Core, rules, offline question bank and practice session |
+| `v0.4_data/` | Read-only learner profiles, current plans, histories, Curated bank and demo defaults |
 | [V0.3_INTEGRATION_DEFAULTS.md](V0.3_INTEGRATION_DEFAULTS.md) | Demo defaults and open product decisions |
 
-Run the integrated demo from the `full-app-v0.3` checkout with Python 3.10 or later.
+Run the local v0.4 development build from the `full-app-v0.4` checkout with Python 3.10 or later.
 
 ```bash
 python -m pip install -r ui/streamlit/requirements.txt
 python -m streamlit run ui/streamlit/app.py
 ```
 
-The local demo needs no API key. Alex and Sam each have their own progress and settings for the current Streamlit session. **Confirm** saves settings for the next demo day and **Reset** restores the last confirmed settings. Notebook, Dashboard and Profile are placeholders.
+The local build starts offline. Alex resumes on Day 4 and Sam on Day 7. Each browser tab starts from the supplied data and keeps the two learners' progress in its own Streamlit session. Confirmed practice settings apply to each learner's next day in that session. Grading and next-day planning still use the v0.3 logic during this development stage.
 
 Run the integration tests with `python -m unittest backend.test_practice_session`.
 

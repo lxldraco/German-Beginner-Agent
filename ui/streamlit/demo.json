@@ -1,7 +1,0 @@
-{
-  "activeUser": "alex",
-  "users": [
-    {"id": "alex", "name": "Alex", "level": "A1"},
-    {"id": "sam", "name": "Sam", "level": "A1"}
-  ]
-}

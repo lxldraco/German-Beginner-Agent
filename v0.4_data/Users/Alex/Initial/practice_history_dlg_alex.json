@@ -1,0 +1,562 @@
+[
+  {
+    "id": "dia_e30916cc19960b43",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "heiße",
+    "hint_check": false
+  },
+  {
+    "id": "dia_6932ca1eb2adc621",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Kugelschreiber",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fbeb6d09efad521b",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Dein",
+    "hint_check": true
+  },
+  {
+    "id": "dia_da107b5a86f213b8",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "dia_5f40b5bb7a6df34b",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Größe",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fde69d3ad2f089ae",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "widerholen",
+    "hint_check": true
+  },
+  {
+    "id": "dia_ab7d211f46d974c7",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Zwei",
+    "hint_check": false
+  },
+  {
+    "id": "dia_699ada7b69578eac",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Nähe",
+    "hint_check": false
+  },
+  {
+    "id": "dia_e7c47ef51217ec62",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Nachname",
+    "hint_check": false
+  },
+  {
+    "id": "dia_31d6e045b9dd0815",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "bitte",
+    "hint_check": false
+  },
+  {
+    "id": "dia_cdda86789da80d71",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "links",
+    "hint_check": true
+  },
+  {
+    "id": "dia_0515067d266c58a0",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_183c0e2b6c76a635",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Hallo",
+    "hint_check": false
+  },
+  {
+    "id": "dia_ffa6a047210fa9d0",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Größe",
+    "hint_check": false
+  },
+  {
+    "id": "dia_0c51c377cad21b8b",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "dia_1c57ac6fb15f6e3e",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Tee",
+    "hint_check": false
+  },
+  {
+    "id": "dia_86d2509f188d821f",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_9510a65cc64d95bb",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_30fc2982a9ecebcd",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_8c1e5cfd3af78463",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_6932ca1eb2adc621",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Bleistift",
+    "hint_check": false
+  },
+  {
+    "id": "dia_3195e0452eceec13",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "kalte",
+    "hint_check": false
+  },
+  {
+    "id": "dia_5d6276e1caf9f667",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Fahrkarte",
+    "hint_check": false
+  },
+  {
+    "id": "dia_cdda86789da80d71",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "rechts",
+    "hint_check": false
+  },
+  {
+    "id": "dia_ffaaa674c95105e5",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "gesamt",
+    "hint_check": true
+  },
+  {
+    "id": "dia_fde69d3ad2f089ae",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "wiederholen",
+    "hint_check": true
+  },
+  {
+    "id": "dia_ae807df244bb44fc",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Drei",
+    "hint_check": false
+  },
+  {
+    "id": "dia_aaab85c23da18fec",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "L",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fbeb6d09efad521b",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Ihr",
+    "hint_check": false
+  },
+  {
+    "id": "dia_da107b5a86f213b8",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_699ada7b69578eac",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "dia_e7c47ef51217ec62",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Familienname",
+    "hint_check": false
+  },
+  {
+    "id": "dia_1c57ac6fb15f6e3e",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Tee",
+    "hint_check": false
+  },
+  {
+    "id": "dia_92f6fe1e66b8875f",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "verstehen",
+    "hint_check": true
+  },
+  {
+    "id": "dia_9963d8689735ef27",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fbf2e36a4a5a3cca",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Schwester",
+    "hint_check": false
+  },
+  {
+    "id": "dia_3421e2bef815dab6",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "Zweimal",
+    "hint_check": true
+  },
+  {
+    "id": "dia_5f40b5bb7a6df34b",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_93c090e8b201a7d5",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_0515067d266c58a0",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_e79df179e023b3dc",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Passt",
+    "hint_check": false
+  },
+  {
+    "id": "dia_9963d8689735ef27",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Hals",
+    "hint_check": false
+  },
+  {
+    "id": "dia_92f6fe1e66b8875f",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "verstanden",
+    "hint_check": false
+  },
+  {
+    "id": "dia_86d2509f188d821f",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "tut",
+    "hint_check": true
+  },
+  {
+    "id": "dia_dc5325d6ff1c5e63",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "dia_a2a9542632ca63d0",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "wohin",
+    "hint_check": true
+  },
+  {
+    "id": "dia_3421e2bef815dab6",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Einfach",
+    "hint_check": false
+  },
+  {
+    "id": "dia_a4640635bae4521b",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "kostet",
+    "hint_check": false
+  },
+  {
+    "id": "dia_d1d61cb4f1eae2d3",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_3195e0452eceec13",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "kaltes",
+    "hint_check": false
+  },
+  {
+    "id": "dia_0952be09233044f8",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "zurück",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fbeb6d09efad521b",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "ihr",
+    "hint_check": false
+  },
+  {
+    "id": "dia_cdda86789da80d71",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "rechts",
+    "hint_check": false
+  },
+  {
+    "id": "dia_9510a65cc64d95bb",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Eltern",
+    "hint_check": false
+  },
+  {
+    "id": "dia_8c1e5cfd3af78463",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "ohne",
+    "hint_check": false
+  },
+  {
+    "id": "dia_da107b5a86f213b8",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Vater",
+    "hint_check": false
+  },
+  {
+    "id": "dia_699ada7b69578eac",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_ffaaa674c95105e5",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_0515067d266c58a0",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_dc8119c79b074736",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "dia_a6db24419ff4c559",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "langsamer",
+    "hint_check": false
+  },
+  {
+    "id": "dia_699ada7b69578eac",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Nähe",
+    "hint_check": false
+  },
+  {
+    "id": "dia_30fc2982a9ecebcd",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "dich",
+    "hint_check": false
+  },
+  {
+    "id": "dia_dc5325d6ff1c5e63",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "halbes",
+    "hint_check": false
+  },
+  {
+    "id": "dia_641a4862db56550a",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "noch einmal",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fd7a7c766629825e",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "geradeaus",
+    "hint_check": false
+  },
+  {
+    "id": "dia_d1d61cb4f1eae2d3",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "klein",
+    "hint_check": false
+  },
+  {
+    "id": "dia_cdda86789da80d71",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "links",
+    "hint_check": false
+  },
+  {
+    "id": "dia_fbeb6d09efad521b",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Ihr",
+    "hint_check": true
+  },
+  {
+    "id": "dia_a2a9542632ca63d0",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "wo",
+    "hint_check": false
+  },
+  {
+    "id": "dia_93c090e8b201a7d5",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "beginnen",
+    "hint_check": true
+  },
+  {
+    "id": "dia_903bd0dbc24c91e7",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "um",
+    "hint_check": false
+  },
+  {
+    "id": "dia_ffaaa674c95105e5",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "zusammen",
+    "hint_check": false
+  },
+  {
+    "id": "dia_0515067d266c58a0",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "mit",
+    "hint_check": false
+  },
+  {
+    "id": "dia_d418b4be722f1360",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "leihen",
+    "hint_check": true
+  },
+  {
+    "id": "dia_9963d8689735ef27",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "Kopf",
+    "hint_check": false
+  },
+  {
+    "id": "dia_115fff9439ec65ad",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Zeit",
+    "hint_check": false
+  },
+  {
+    "id": "dia_17add962ecccf3e5",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "auf",
+    "hint_check": false
+  },
+  {
+    "id": "dia_86d2509f188d821f",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "tun",
+    "hint_check": false
+  },
+  {
+    "id": "dia_0336eab85034dcf4",
+    "day": 4,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "id": "Sam",
+  "level": "A2",
+  "days": 7,
+  "accuracy_vcb": 89.1,
+  "accuracy_dlg": 87.0,
+  "accuracy_grm": 78.4,
+  "practice_history": {
+    "vcb": "practice_history_vcb_sam.json",
+    "dlg": "practice_history_dlg_sam.json",
+    "grm": "practice_history_grm_sam.json"
+  },
+  "current_day_plan": {
+    "vcb": "current_day_plan_vcb_sam.json",
+    "dlg": "current_day_plan_dlg_sam.json",
+    "grm": "current_day_plan_grm_sam.json"
+  },
+  "next_day_plan": {},
+  "next_day_practice": {},
+  "weak_tag": [
+    "Verb Tenses",
+    "Verb Conjugation",
+    "Accusative Case"
+  ],
+  "persona": "A2 初段。高频 A1 词汇和日常对话比较稳定，能根据场合切换 du 和 Sie，例如在正式场合用 Können Sie mir helfen?。多数时候先独立作答，再用反馈检查词形。熟题复习得较快，遇到多个类似例外时仍会混淆。\n\nVocabulary：常用名词会连冠词一起记。遇到需要在句中写出弱变化阳性名词的词形时，有时会保留词典形式，例如写 Ich sehe den Student（正确为 Ich sehe den Studenten）。\n\nDialog：能应付问路、预约和请对方重复，较少依赖提示。用过去时描述经历时，往往已经能表达事情和时间，仍可能把不规则分词写成规则形式。\n\nGrammar：规则动词的完成时较稳，如 gelernt，但可能类推出 geesst（正确为 gegessen），或在 Ich ___ gestern im Kino gewesen 里填 habe（正确为 bin）。订正后复习原句可能正确，换一个动词时仍可能把分词或助动词选错。"
+}

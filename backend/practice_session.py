@@ -1,16 +1,14 @@
-"""Adapt the v0.3 Agent Core to the Streamlit practice screen."""
+"""Connect the Streamlit practice screen to the demo's per-session Agent Core."""
 
-from collections import Counter
 from dataclasses import dataclass, field, replace
-from pathlib import Path
-from shutil import copyfile
-from tempfile import TemporaryDirectory
 
 from .agent_core import MODES, GermanBeginnerAgent, checkpoint_ranges, day_settings, score_for
+from .demo_data import (
+    DATA_ROOT, LEARNERS, DemoDefaults, SessionExerciseBank, SessionUserStore, load_curated, load_learner,
+)
 from .llm_adapter import LLMAdapter
 from .settings import TestSettings
 
-BANK_PATH = Path(__file__).with_name("exercise_bank.json")
 QUANTITIES = range(4, 25, 2)
 RATIOS = range(0, 101, 5)
 QUESTION_EVENTS = {"check_answer", "skip_question", "next_question", "toggle_bookmark"}
@@ -21,45 +19,49 @@ def first_attempts(day, mode):
             if day["records"].get(qid, {}).get("attempts")]
 
 
-def accuracy(attempts):
-    return round(100 * sum(a["correct"] for a in attempts) / len(attempts)) if attempts else None
+def accuracy(attempts, precision=None):
+    return round(100 * sum(a["correct"] for a in attempts) / len(attempts), precision) if attempts else None
 
 
 @dataclass
 class DemoLearner:
     agent: GermanBeginnerAgent
-    confirmed: dict[str, int]
-    fixed_ratio: bool = False
     bookmarks: set[str] = field(default_factory=set)
     feedback: dict[str, str] = field(default_factory=dict)
 
 
 class PracticeSession:
-    def __init__(self, demo, settings_path=None):
-        self.users = {user["id"]: user for user in demo["users"]}
-        self.user_id = demo["activeUser"]
-        self.settings = TestSettings.load(settings_path)
-        self.quantity_locked = bool(settings_path) or self.settings.questions_per_module not in QUANTITIES
+    def __init__(self, settings_path=None, *, data_root=DATA_ROOT):
+        preset = DemoDefaults.load(data_root)
+        self.user_id = preset.default_learner_id.lower()
+        self.settings = (TestSettings.load(settings_path) if settings_path
+                         else TestSettings(questions_per_module=preset.questions_per_module))
         ratio = self.settings.old_new_ratio
         self.defaults = {
             "quantity": self.settings.questions_per_module,
-            "newRatio": round(100 * ratio["new"] / (ratio["old"] + ratio["new"])) if ratio else 50,
+            "newRatio": round(100 * ratio["new"] / (ratio["old"] + ratio["new"]))
+            if ratio else preset.new_practice_ratio,
         }
-        self.data = TemporaryDirectory(prefix="gba-practice-")
+        self.quantity_locked = bool(settings_path) or self.defaults["quantity"] not in QUANTITIES
+        self.ratio_locked = ratio is not None or self.defaults["newRatio"] not in RATIOS
+        self.confirmed = self.defaults.copy()
+        curated = load_curated(data_root)
         self.learners = {}
+        self.users = {}
+        for name in LEARNERS:
+            profile = load_learner(data_root, name, curated, self.settings)
+            user_id = profile["id"]
+            agent = GermanBeginnerAgent(
+                user_id=user_id, llm=LLMAdapter(api_key=""), settings=self.settings,
+                bank=SessionExerciseBank(curated), users=SessionUserStore(profile),
+            )
+            self.learners[user_id] = DemoLearner(agent)
+            self.users[user_id] = {"id": user_id, "name": name, "level": profile["initial"]["level"]}
         self.request_id = 0
         self.status = ""
 
     @property
     def learner(self):
-        if self.user_id not in self.learners:
-            data_dir = Path(self.data.name) / self.user_id
-            data_dir.mkdir()
-            copyfile(BANK_PATH, data_dir / BANK_PATH.name)
-            agent = GermanBeginnerAgent(data_dir=data_dir, llm=LLMAdapter(api_key=""),
-                                        initialize_with_llm=False, settings=self.settings)
-            agent.load_today()
-            self.learners[self.user_id] = DemoLearner(agent, self.defaults.copy())
         return self.learners[self.user_id]
 
     def question(self, mode):
@@ -87,32 +89,29 @@ class PracticeSession:
                 self.user_id = target
                 self.status = ""
         elif name == "confirm_settings":
-            self._confirm_settings(payload, learner)
+            self._confirm_settings(payload)
         elif name == "reset_settings":
             self.status = "Restored saved settings."
         elif name == "next_day":
-            ratio = self.settings.old_new_ratio
-            if ratio is None and learner.fixed_ratio:
-                new = learner.confirmed["newRatio"]
-                ratio = {"old": 100 - new, "new": new}
-            agent.settings = replace(self.settings, questions_per_module=learner.confirmed["quantity"],
+            new = self.confirmed["newRatio"]
+            ratio = self.settings.old_new_ratio or {"old": 100 - new, "new": new}
+            agent.settings = replace(self.settings, questions_per_module=self.confirmed["quantity"],
                                      old_new_ratio=ratio)
             agent.plan_tomorrow()
             agent.load_today()
             learner.feedback.clear()
             self.status = f"Day {agent.day['number']} started."
 
-    def _confirm_settings(self, payload, learner):
+    def _confirm_settings(self, payload):
         quantity, ratio = payload.get("quantity"), payload.get("newRatio")
         if (not self.quantity_locked and (type(quantity) is not int or quantity not in QUANTITIES)
-                or self.settings.old_new_ratio is None and (type(ratio) is not int or ratio not in RATIOS)):
+                or not self.ratio_locked and (type(ratio) is not int or ratio not in RATIOS)):
             self.status = "Choose values within the available settings."
             return
-        learner.confirmed = {
+        self.confirmed = {
             "quantity": self.defaults["quantity"] if self.quantity_locked else quantity,
-            "newRatio": self.defaults["newRatio"] if self.settings.old_new_ratio is not None else ratio,
+            "newRatio": self.defaults["newRatio"] if self.ratio_locked else ratio,
         }
-        learner.fixed_ratio = True
         self.status = "Settings saved for the next day."
 
     def _question_event(self, name, payload, learner):
@@ -159,8 +158,10 @@ class PracticeSession:
                                            if day["records"][qid]["attempts"]])
         item, feedback = None, None
         if question:
+            new_ids = day["plan"][mode].get("new_ids")
+            is_new = question.id in new_ids if new_ids is not None else ids.index(question.id) >= review
             item = {"id": question.id, "level": question.level, "prompt": question.prompt,
-                    "topic": question.topic, "hint": question.hint, "isNew": ids.index(question.id) >= review,
+                    "topic": question.topic, "hint": question.hint, "isNew": is_new,
                     "bookmarked": question.id in learner.bookmarks}
             if mode in learner.feedback:
                 attempt = day["records"][question.id]["attempts"][0]
@@ -174,16 +175,13 @@ class PracticeSession:
         agent = learner.agent
         day = agent.day
         history = [*agent.learning["history"], day]
-        weakness = Counter(agent.bank.items[qid].topic for past in history for qid, record in past["records"].items()
-                           if record["attempts"] and not record["attempts"][0]["correct"])
         user = {**self.users[self.user_id], "days": day["number"],
-                "accuracy": {mode: accuracy([a for past in history for a in first_attempts(past, mode)])
+                "accuracy": {mode: accuracy([a for past in history for a in first_attempts(past, mode)], 1)
                              for mode in MODES},
-                "weaknesses": ", ".join(topic for topic, _ in weakness.most_common(3)) or "—"}
+                "weaknesses": ", ".join(agent.profile["initial"]["weak_tag"]) or "—"}
         return {"requestId": self.request_id, "activeUser": self.user_id, "day": day["number"],
                 "users": list(self.users.values()), "user": user, "status": self.status,
-                "settings": {"confirmed": learner.confirmed, "quantityLocked": self.quantity_locked,
-                             "ratioLocked": self.settings.old_new_ratio is not None,
-                             "automaticRatio": not learner.fixed_ratio and self.settings.old_new_ratio is None},
+                "settings": {"confirmed": self.confirmed, "quantityLocked": self.quantity_locked,
+                             "ratioLocked": self.ratio_locked, "automaticRatio": False},
                 "modules": {mode: self._module_view(mode) for mode in MODES},
                 "totalAccuracy": accuracy([a for mode in MODES for a in first_attempts(day, mode)])}

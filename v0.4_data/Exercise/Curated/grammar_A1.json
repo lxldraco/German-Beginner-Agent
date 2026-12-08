@@ -1,0 +1,752 @@
+[
+  {
+    "id": "gra_5ed848b8be980f37",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-01"
+    ],
+    "prompt": "Lena ist neu hier. ___ kommt aus Rom.",
+    "answers": [
+      "Sie"
+    ],
+    "hint": "代替一个女性名字。",
+    "explanation": "用主格人称代词替换已提到的人或事物。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_94d9c3fe41474fae",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-01"
+    ],
+    "prompt": "Jan und ich sind Nachbarn. ___ wohnen hier.",
+    "answers": [
+      "Wir"
+    ],
+    "hint": "把自己和另一人视为一个整体。",
+    "explanation": "用主格人称代词替换已提到的人或事物。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_9234fd3e06d7c903",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-02"
+    ],
+    "prompt": "Du ___ in Mainz. (wohnen)",
+    "answers": [
+      "wohnst"
+    ],
+    "hint": "主语是第二人称单数。",
+    "explanation": "规则动词的现在时词尾随主语变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_422a8c2d5c66e97f",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-02"
+    ],
+    "prompt": "Ihr ___ Deutsch. (lernen)",
+    "answers": [
+      "lernt"
+    ],
+    "hint": "主语是第二人称复数。",
+    "explanation": "规则动词的现在时词尾随主语变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_f9c5cd4125582d79",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-03"
+    ],
+    "prompt": "Ich ___ heute frei. (sein)",
+    "answers": [
+      "bin"
+    ],
+    "hint": "主语是第一人称单数。",
+    "explanation": "sein 的现在时有不规则形式，按主语选择。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_7172104bd2f0fed0",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-03"
+    ],
+    "prompt": "Ihr ___ pünktlich. (sein)",
+    "answers": [
+      "seid"
+    ],
+    "hint": "主语是第二人称复数。",
+    "explanation": "sein 的现在时有不规则形式，按主语选择。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_3f8cf707f224a08d",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-04"
+    ],
+    "prompt": "Du ___ morgen Geburtstag. (haben)",
+    "answers": [
+      "hast"
+    ],
+    "hint": "留意 du 的不规则形式。",
+    "explanation": "haben 要随主语变位，部分单数形式会失去 b。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_573bbe6cc68bd8db",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-04"
+    ],
+    "prompt": "Das Hotel ___ zehn Zimmer. (haben)",
+    "answers": [
+      "hat"
+    ],
+    "hint": "主语是第三人称单数。",
+    "explanation": "haben 要随主语变位，部分单数形式会失去 b。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_bf18cfe2912c610d",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-05"
+    ],
+    "prompt": "用所给词排序，Heute 开头：heute / Nora / arbeitet",
+    "answers": [
+      "Heute arbeitet Nora."
+    ],
+    "hint": "先放时间，再找变位动词。",
+    "explanation": "时间成分占据第一位时，变位动词仍紧接其后。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5a7c89697f8f5cd9",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-05"
+    ],
+    "prompt": "用所给词排序，Am Abend 开头：am Abend / wir / kochen",
+    "answers": [
+      "Am Abend kochen wir."
+    ],
+    "hint": "把 am Abend 看成一个整体。",
+    "explanation": "时间成分占据第一位时，变位动词仍紧接其后。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_fc0502980bd91ea8",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-06"
+    ],
+    "prompt": "排序成一般疑问句：du / Deutsch / lernst",
+    "answers": [
+      "Lernst du Deutsch?"
+    ],
+    "hint": "这是能用 ja 或 nein 回答的问题。",
+    "explanation": "一般疑问句以变位动词开头，主语紧随其后。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_98e7b2334bca834d",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-06"
+    ],
+    "prompt": "排序成一般疑问句：Sie / Wasser / möchten",
+    "answers": [
+      "Möchten Sie Wasser?"
+    ],
+    "hint": "把变位动词放到 Sie 前面。",
+    "explanation": "一般疑问句以变位动词开头，主语紧随其后。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4f4e2fc7c8019f90",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-07"
+    ],
+    "prompt": "___ wohnst du? – In Bonn. (Wo / Wohin / Woher)",
+    "answers": [
+      "Wo"
+    ],
+    "hint": "回答给出所在地。",
+    "explanation": "用对应疑问词询问所需信息。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5ad813184dbd574e",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-07"
+    ],
+    "prompt": "___ kommt Mia? – Aus Wien. (Wo / Wohin / Woher)",
+    "answers": [
+      "Woher"
+    ],
+    "hint": "回答给出来源。",
+    "explanation": "用对应疑问词询问所需信息。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_642262c33fff0348",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-08"
+    ],
+    "prompt": "___ Fenster ist offen. (der / die / das)",
+    "answers": [
+      "Das"
+    ],
+    "hint": "Fenster 是中性名词。",
+    "explanation": "主格单数定冠词由名词的性决定。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_edcbd0ae26905800",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-08"
+    ],
+    "prompt": "___ Schlüssel liegt hier. (der / die / das)",
+    "answers": [
+      "Der"
+    ],
+    "hint": "Schlüssel 是阳性名词。",
+    "explanation": "主格单数定冠词由名词的性决定。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_6fcb9fa75cd652c8",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-09"
+    ],
+    "prompt": "用 Buch 的复数填空：Auf dem Tisch liegen zwei ___.",
+    "answers": [
+      "Bücher"
+    ],
+    "hint": "这个复数既有元音变化，也有词尾变化。",
+    "explanation": "常见名词复数有不同词尾，有时也改变元音。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_e0ee6371d1ccd0c5",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-09"
+    ],
+    "prompt": "用 Tasche 的复数填空：Hier sind drei ___.",
+    "answers": [
+      "Taschen"
+    ],
+    "hint": "词干不变，在单数词形后加一个字母。",
+    "explanation": "常见名词复数有不同词尾，有时也改变元音。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_77407b99227b5ece",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-10"
+    ],
+    "prompt": "Das ist ___ Lampe. (ein / eine)",
+    "answers": [
+      "eine"
+    ],
+    "hint": "Lampe 是阴性名词。",
+    "explanation": "主格单数里，阳性和中性用 ein，阴性用 eine。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b49ef0b13bc0c7b9",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-10"
+    ],
+    "prompt": "Das ist ___ Fahrrad. (ein / eine)",
+    "answers": [
+      "ein"
+    ],
+    "hint": "Fahrrad 是中性名词。",
+    "explanation": "主格单数里，阳性和中性用 ein，阴性用 eine。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_8ac604be61ceeab7",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-11"
+    ],
+    "prompt": "Ich suche ___ Hund. (ein / einen)",
+    "answers": [
+      "einen"
+    ],
+    "hint": "Hund 是阳性，且是 suchen 的直接宾语。",
+    "explanation": "阳性单数直接宾语的冠词使用宾格词形。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_fc9b98a0f699b05a",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-11"
+    ],
+    "prompt": "Sie öffnet ___ Schrank. (der / den / dem)",
+    "answers": [
+      "den"
+    ],
+    "hint": "Schrank 是阳性，且是 öffnen 的直接宾语。",
+    "explanation": "阳性单数直接宾语的冠词使用宾格词形。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4c913db9983c4118",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-12"
+    ],
+    "prompt": "Ich bin Eva. Das ist ___ Tasche. (mein-)",
+    "answers": [
+      "meine"
+    ],
+    "hint": "物主是 ich，Tasche 是阴性。",
+    "explanation": "先看物主是谁，再根据后接名词选词尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_8b0c44240b775c7a",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-12"
+    ],
+    "prompt": "Du bist Paul. Ist das ___ Fahrrad? (dein-)",
+    "answers": [
+      "dein"
+    ],
+    "hint": "物主是 du，Fahrrad 是中性。",
+    "explanation": "先看物主是谁，再根据后接名词选词尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5d682b70bc25feea",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-13"
+    ],
+    "prompt": "Wir haben ___ Drucker. (kein-)",
+    "answers": [
+      "keinen"
+    ],
+    "hint": "Drucker 是阳性，受 haben 支配。",
+    "explanation": "kein 用来否定名词，词尾依格和性数变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_e32af3f089e8ab0d",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-13"
+    ],
+    "prompt": "Das ist ___ Lampe. (kein-)",
+    "answers": [
+      "keine"
+    ],
+    "hint": "Lampe 是主格阴性单数。",
+    "explanation": "kein 用来否定名词，词尾依格和性数变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_a93c2e74500102ae",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-14"
+    ],
+    "prompt": "Das Wasser ist ___ warm. (用 nicht 否定)",
+    "answers": [
+      "nicht"
+    ],
+    "hint": "要否定的是形容词 warm。",
+    "explanation": "nicht 可以否定动作，也可以放在被否定的形容词前。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_96b9a62f8c94c08f",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-14"
+    ],
+    "prompt": "把 nicht 放在句末，改写：Ich arbeite heute.",
+    "answers": [
+      "Ich arbeite heute nicht."
+    ],
+    "hint": "保留原句，给今天是否工作加上否定。",
+    "explanation": "nicht 可以否定动作，也可以放在被否定的形容词前。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_ad88d0edad8903d7",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-15"
+    ],
+    "prompt": "Du ___ heute mit dem Bus. (fahren)",
+    "answers": [
+      "fährst"
+    ],
+    "hint": "留意 a 的变化，以及 du 的词尾。",
+    "explanation": "一些常见动词在第二、第三人称单数时改变词干元音。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_febcd390993666eb",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-15"
+    ],
+    "prompt": "Paul ___ am Abend ein Buch. (lesen)",
+    "answers": [
+      "liest"
+    ],
+    "hint": "第三人称单数时，词干元音发生变化。",
+    "explanation": "一些常见动词在第二、第三人称单数时改变词干元音。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_9731c2332f5b8ae4",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-16"
+    ],
+    "prompt": "Ich rufe dich später ___. (anrufen)",
+    "answers": [
+      "an"
+    ],
+    "hint": "变位部分已经在句中，填前缀。",
+    "explanation": "可分动词的前缀通常移到简单主句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b09a93dfc676ad01",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-16"
+    ],
+    "prompt": "Paul steht am Sonntag spät ___. (aufstehen)",
+    "answers": [
+      "auf"
+    ],
+    "hint": "变位部分已经在句中，填前缀。",
+    "explanation": "可分动词的前缀通常移到简单主句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_fd9d99c866b63a4b",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-17"
+    ],
+    "prompt": "Wir ___ morgen früh arbeiten. (müssen)",
+    "answers": [
+      "müssen"
+    ],
+    "hint": "主语是 wir。",
+    "explanation": "情态动词变位，搭配的实义动词用原形。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_22213492e761ac2b",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-17"
+    ],
+    "prompt": "Du kannst hier ___. (warten)",
+    "answers": [
+      "warten"
+    ],
+    "hint": "变位已经体现在 kannst 上。",
+    "explanation": "情态动词变位，搭配的实义动词用原形。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_8e8ac93b617d4c3a",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-18"
+    ],
+    "prompt": "用 warten 的 du 祈使形式补全：___ bitte hier!",
+    "answers": [
+      "Warte"
+    ],
+    "hint": "直接对一个熟人说话，不加人称代词。",
+    "explanation": "对单个熟人用 du 祈使形式，对正式对象用动词加 Sie。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b70a3f0b1b541e96",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-18"
+    ],
+    "prompt": "用 kommen 的 Sie 祈使形式补全：___ bitte herein!",
+    "answers": [
+      "Kommen Sie"
+    ],
+    "hint": "正式称呼，保留人称代词。",
+    "explanation": "对单个熟人用 du 祈使形式，对正式对象用动词加 Sie。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_169e7883b1f52dba",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-19"
+    ],
+    "prompt": "Ich komme, ___ Anna bleibt zu Hause. (表示转折，und / aber)",
+    "answers": [
+      "aber"
+    ],
+    "hint": "前后两人的安排不同，要突出对比。",
+    "explanation": "und 和 aber 并列连接成分，aber 引出对比。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_6edf5ff4253bc0aa",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-19"
+    ],
+    "prompt": "Mia singt, ___ Ben spielt Gitarre. (只表示并列，und / aber)",
+    "answers": [
+      "und"
+    ],
+    "hint": "把两件同时发生的事连起来。",
+    "explanation": "und 和 aber 并列连接成分，aber 引出对比。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4f20f93ac4d27a00",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-20"
+    ],
+    "prompt": "Der Bus kommt ___ acht Uhr. (um / am / im)",
+    "answers": [
+      "um"
+    ],
+    "hint": "八点是具体钟点。",
+    "explanation": "具体钟点用 um，星期几用 am，月份用 im。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_8ea3b64f30274d75",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-20"
+    ],
+    "prompt": "Der Deutschkurs beginnt ___ September. (um / am / im)",
+    "answers": [
+      "im"
+    ],
+    "hint": "September 是月份。",
+    "explanation": "具体钟点用 um，星期几用 am，月份用 im。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_10a4c4cf60296942",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-21"
+    ],
+    "prompt": "Ich komme ___ Bremen. (aus / nach)",
+    "answers": [
+      "aus"
+    ],
+    "hint": "这里问的是来自哪里。",
+    "explanation": "来源地常用 aus，无冠词的城市作为目的地时用 nach。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_08cefdc304c64682",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-21"
+    ],
+    "prompt": "Wir fahren morgen ___ Ulm. (aus / nach)",
+    "answers": [
+      "nach"
+    ],
+    "hint": "Ulm 是要去的城市。",
+    "explanation": "来源地常用 aus，无冠词的城市作为目的地时用 nach。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_a3cbe9cdc5a1b00d",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-22"
+    ],
+    "prompt": "Wo ist Tom? Ich sehe ___. (ihn / ihm)",
+    "answers": [
+      "ihn"
+    ],
+    "hint": "sehen 的人物宾语用宾格。",
+    "explanation": "宾格人称代词可以替代直接宾语。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_a300af2685b65c09",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-22"
+    ],
+    "prompt": "Wo seid ihr? Ich höre ___. (euch / ihr)",
+    "answers": [
+      "euch"
+    ],
+    "hint": "这里代替第二人称复数宾语。",
+    "explanation": "宾格人称代词可以替代直接宾语。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_2358eea0ae049a67",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-23"
+    ],
+    "prompt": "Wir fahren mit ___ U-Bahn. (die / der)",
+    "answers": [
+      "der"
+    ],
+    "hint": "U-Bahn 是阴性，mit 后改变冠词。",
+    "explanation": "介词 mit 后用与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_c7dba45a3f2525f4",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-23"
+    ],
+    "prompt": "Er kommt mit ___ Bus. (der / dem)",
+    "answers": [
+      "dem"
+    ],
+    "hint": "Bus 是阳性，mit 后改变冠词。",
+    "explanation": "介词 mit 后用与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_676ff24c316942a9",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-24"
+    ],
+    "prompt": "Ich ___ einen Tee, bitte. (möchte / möchten)",
+    "answers": [
+      "möchte"
+    ],
+    "hint": "选择 ich 的形式。",
+    "explanation": "möchte 随人称变化，常用来礼貌地提出愿望。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_181164985d0d3771",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-24"
+    ],
+    "prompt": "Wir ___ zwei Stück Kuchen, bitte. (möchte / möchten)",
+    "answers": [
+      "möchten"
+    ],
+    "hint": "选择 wir 的形式。",
+    "explanation": "möchte 随人称变化，常用来礼貌地提出愿望。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_0e3537f334452e78",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-25"
+    ],
+    "prompt": "Ich habe gestern lange ___. (lernen)",
+    "answers": [
+      "gelernt"
+    ],
+    "hint": "助动词已经给出，填过去分词。",
+    "explanation": "规则动词的完成时分词常用 ge- 加词干加 -t，这里的助动词是 haben。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d82c7c741eb0e0a7",
+    "mode": "grammar",
+    "level": "A1",
+    "curr_tag": [
+      "g-a1-25"
+    ],
+    "prompt": "Wir ___ gestern Suppe gekocht. (haben)",
+    "answers": [
+      "haben"
+    ],
+    "hint": "分词已经给出，按 wir 变位助动词。",
+    "explanation": "规则动词的完成时分词常用 ge- 加词干加 -t，这里的助动词是 haben。",
+    "source": "curated"
+  }
+]

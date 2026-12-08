@@ -1,0 +1,562 @@
+[
+  {
+    "id": "voc_45077818d44cb864",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_e97a070f3219ab79",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Brot",
+    "hint_check": false
+  },
+  {
+    "id": "voc_e835b3d1b70dd53e",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Milk",
+    "hint_check": false
+  },
+  {
+    "id": "voc_1580b2b55e175854",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "bar",
+    "hint_check": false
+  },
+  {
+    "id": "voc_415d1e2c98d70f4d",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "fenster",
+    "hint_check": true
+  },
+  {
+    "id": "voc_e03e1900e83c2687",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "die Tür",
+    "hint_check": false
+  },
+  {
+    "id": "voc_c06df2ace957750f",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Hemd",
+    "hint_check": false
+  },
+  {
+    "id": "voc_dfd46b05b560d5e3",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "dushen",
+    "hint_check": true
+  },
+  {
+    "id": "voc_dcbf2ab03c473470",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Name",
+    "hint_check": false
+  },
+  {
+    "id": "voc_f422eaa133505dfe",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Address",
+    "hint_check": true
+  },
+  {
+    "id": "voc_b4c42068c446f4d6",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "hier",
+    "hint_check": false
+  },
+  {
+    "id": "voc_36ba8ca8e91504c4",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_83279d6e939fce20",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Brother",
+    "hint_check": false
+  },
+  {
+    "id": "voc_a0bb20482a768a89",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Mutter",
+    "hint_check": false
+  },
+  {
+    "id": "voc_7b175a7952fe7d24",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Tisch",
+    "hint_check": false
+  },
+  {
+    "id": "voc_a20744e3edd1242a",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "voc_8febaf00973e3700",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_0859a2ad6bd1cd23",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_509f28ce63e1efb5",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_05ce8f53bc62edf4",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_45077818d44cb864",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "und",
+    "hint_check": false
+  },
+  {
+    "id": "voc_415d1e2c98d70f4d",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "voc_1580b2b55e175854",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "bar",
+    "hint_check": false
+  },
+  {
+    "id": "voc_8febaf00973e3700",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "frustucken",
+    "hint_check": true
+  },
+  {
+    "id": "voc_f422eaa133505dfe",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Adresse",
+    "hint_check": true
+  },
+  {
+    "id": "voc_dfd46b05b560d5e3",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_832e5890fb260ec9",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "zwanzich",
+    "hint_check": true
+  },
+  {
+    "id": "voc_e835b3d1b70dd53e",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Milch",
+    "hint_check": false
+  },
+  {
+    "id": "voc_b8e006fa5462413e",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Geburtstag",
+    "hint_check": false
+  },
+  {
+    "id": "voc_e15b789bfccf7a53",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Haltestelle",
+    "hint_check": false
+  },
+  {
+    "id": "voc_83279d6e939fce20",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Bruder",
+    "hint_check": false
+  },
+  {
+    "id": "voc_76f341e38aca8521",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "Schlussel",
+    "hint_check": true
+  },
+  {
+    "id": "voc_2dcacf42b91a978c",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "School",
+    "hint_check": false
+  },
+  {
+    "id": "voc_6d6b5245c5b1c314",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_85bc9f9fa716f470",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "müde",
+    "hint_check": false
+  },
+  {
+    "id": "voc_a20744e3edd1242a",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Äpfel",
+    "hint_check": false
+  },
+  {
+    "id": "voc_843394f73c03fde1",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_36ba8ca8e91504c4",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_65176c24b2943cef",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_e03e1900e83c2687",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_220778e898ceb35b",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Land",
+    "hint_check": false
+  },
+  {
+    "id": "voc_7b175a7952fe7d24",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Tisch",
+    "hint_check": false
+  },
+  {
+    "id": "voc_8febaf00973e3700",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "frühstücken",
+    "hint_check": false
+  },
+  {
+    "id": "voc_76f341e38aca8521",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Schlüssel",
+    "hint_check": false
+  },
+  {
+    "id": "voc_dfd46b05b560d5e3",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "duschen",
+    "hint_check": false
+  },
+  {
+    "id": "voc_65176c24b2943cef",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Januar",
+    "hint_check": false
+  },
+  {
+    "id": "voc_e15b789bfccf7a53",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "Haltestele",
+    "hint_check": true
+  },
+  {
+    "id": "voc_7fdfd722b5a733d6",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "voc_2e4648000ebd6e84",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_3c3ca616207dca0b",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "Banhof",
+    "hint_check": true
+  },
+  {
+    "id": "voc_46a9694d13fb4b48",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "das",
+    "hint_check": false
+  },
+  {
+    "id": "voc_5ba97831251aa2d6",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Bein",
+    "hint_check": false
+  },
+  {
+    "id": "voc_093911bcd8c7e18e",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "Bucher",
+    "hint_check": true
+  },
+  {
+    "id": "voc_c6d00d507ffdfb85",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "malen",
+    "hint_check": false
+  },
+  {
+    "id": "voc_a20744e3edd1242a",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "Apfels",
+    "hint_check": false
+  },
+  {
+    "id": "voc_2dcacf42b91a978c",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Schule",
+    "hint_check": false
+  },
+  {
+    "id": "voc_832e5890fb260ec9",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_db2069566a0e9819",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_415d1e2c98d70f4d",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_6d6b5245c5b1c314",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_db2069566a0e9819",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "shwimmen",
+    "hint_check": true
+  },
+  {
+    "id": "voc_832e5890fb260ec9",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "zwanzig",
+    "hint_check": false
+  },
+  {
+    "id": "voc_7fdfd722b5a733d6",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "water",
+    "hint_check": false
+  },
+  {
+    "id": "voc_a20744e3edd1242a",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Äpfel",
+    "hint_check": false
+  },
+  {
+    "id": "voc_093911bcd8c7e18e",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Bücher",
+    "hint_check": false
+  },
+  {
+    "id": "voc_354abf2bcaf7e4e1",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "krank",
+    "hint_check": false
+  },
+  {
+    "id": "voc_4d116bde1d41d626",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "groß",
+    "hint_check": false
+  },
+  {
+    "id": "voc_8af9d71fa5de4927",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "sonnig",
+    "hint_check": false
+  },
+  {
+    "id": "voc_843394f73c03fde1",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Lehrerin",
+    "hint_check": false
+  },
+  {
+    "id": "voc_36ba8ca8e91504c4",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "Monday",
+    "hint_check": false
+  },
+  {
+    "id": "voc_e15b789bfccf7a53",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Haltestelle",
+    "hint_check": false
+  },
+  {
+    "id": "voc_6d6b5245c5b1c314",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "sehr",
+    "hint_check": false
+  },
+  {
+    "id": "voc_0d51dd548d651503",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "Koph",
+    "hint_check": true
+  },
+  {
+    "id": "voc_3c3ca616207dca0b",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Bahnhof",
+    "hint_check": true
+  },
+  {
+    "id": "voc_6d51c9cdf8a4c1e9",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Kind",
+    "hint_check": false
+  },
+  {
+    "id": "voc_0859a2ad6bd1cd23",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "wohnen",
+    "hint_check": false
+  },
+  {
+    "id": "voc_2e4648000ebd6e84",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "Fahrkarte",
+    "hint_check": false
+  },
+  {
+    "id": "voc_7d6e589434a55c30",
+    "day": 4,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "voc_415d1e2c98d70f4d",
+    "day": 4,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "voc_443d66aadc4dd797",
+    "day": 4,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  }
+]

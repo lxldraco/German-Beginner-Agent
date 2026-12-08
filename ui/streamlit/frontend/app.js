@@ -100,7 +100,7 @@ function initialize(root, initialModel) {
     role("progress").textContent = `Module progress: ${completed} / ${quantity}`;
     role("question").textContent = question?.prompt ?? `${name} practice complete`;
     role("topic").textContent = question
-      ? `${question.isNew ? "New" : "Review"} · ${question.topic}` : "All questions for this day are complete.";
+      ? [question.isNew ? "New" : "Review", question.topic].filter(Boolean).join(" · ") : "All questions for this day are complete.";
     role("answer-form").hidden = !question;
     if (key !== renderedKey) {
       answer.value = drafts.get(key) ?? "";

@@ -1,0 +1,5 @@
+{
+  "questions_per_module": 20,
+  "new_practice_ratio": 50,
+  "default_learner_id": "Alex"
+}

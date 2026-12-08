@@ -6,22 +6,13 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
+from .demo_data import DATA_ROOT, ExerciseIdRules, load_curated, load_json
 from .practice_session import PracticeSession
-
-DEMO = Path(__file__).parents[1] / "ui" / "streamlit" / "demo.json"
 
 
 class PracticeSessionTest(unittest.TestCase):
     def setUp(self):
-        env = patch.dict("os.environ", {"GBA_TEST_SETTINGS": "", "OPENAI_API_KEY": "unused"})
-        env.start()
-        self.addCleanup(env.stop)
-        self.session = self.create_session()
-
-    def create_session(self, settings_path=None):
-        session = PracticeSession(json.loads(DEMO.read_text(encoding="utf-8")), settings_path)
-        self.addCleanup(session.data.cleanup)
-        return session
+        self.session = PracticeSession()
 
     def send(self, name, mode=None, **data):
         view = self.session.view()
@@ -32,74 +23,113 @@ class PracticeSessionTest(unittest.TestCase):
         self.session.receive(event)
         return event
 
-    def test_answers_and_skips_update_live_progress_once(self):
-        view = self.session.view()
-        self.assertIsNone(view["totalAccuracy"])
-        self.assertNotIn("answers", view["modules"]["vocabulary"]["question"])
-        event = self.send("check_answer", "vocabulary", answer="  DIE TUER!  ")
-        self.session.receive(event)
-        self.send("check_answer", "vocabulary", answer="already graded")
-        self.send("check_answer", "dialogue", answer="wrong")
-        self.send("skip_question", "grammar")
-        view = self.session.view()
-        self.assertEqual(view["totalAccuracy"], 50)
-        self.assertEqual([m["completed"] for m in view["modules"].values()], [1, 1, 1])
-        self.assertTrue(view["modules"]["vocabulary"]["feedback"]["correct"])
-        self.assertFalse(view["modules"]["dialogue"]["feedback"]["correct"])
-        self.assertIsNone(view["modules"]["grammar"]["accuracy"])
-        self.assertEqual(self.session.learner.agent.state.attempts, 2)
-        self.send("next_question", "dialogue")
-        self.assertIn("Thank you", self.session.view()["modules"]["dialogue"]["question"]["prompt"])
+    def assert_progress(self, expected):
+        self.assertEqual(
+            [x["completed"] for x in self.session.view()["modules"].values()], expected
+        )
 
-    def test_confirmed_next_day_plan_and_learner_isolation(self):
-        self.send("check_answer", "vocabulary", answer="die Tür")
-        self.send("toggle_bookmark", "vocabulary", marked=True)
+    def test_curated_ids_follow_the_rules(self):
+        path = DATA_ROOT / "Agent_Core_Rules" / "Exercise_ID_Rules.json"
+        rules = ExerciseIdRules(path)
+        for example in load_json(path)["examples"]:
+            self.assertEqual(rules.exercise_id(example["mode"], example["input"]), example["id"])
+        self.assertEqual(len(load_curated(DATA_ROOT)), 387)
+
+    def test_initial_plans_and_cumulative_accuracy(self):
+        view = self.session.view()
+        self.assertEqual([u["name"] for u in view["users"]], ["Alex", "Sam"])
+        self.assertEqual((view["activeUser"], view["day"]), ("alex", 4))
+        self.assert_progress([18, 20, 20])
+        self.assertEqual([m["quantity"] for m in view["modules"].values()], [20, 20, 20])
+        self.assertEqual(list(view["user"]["accuracy"].values()), [70.2, 75.4, 56.1])
+        vocabulary = view["modules"]["vocabulary"]["question"]
+        self.assertEqual(vocabulary["id"], "voc_415d1e2c98d70f4d")
+        self.assertFalse(vocabulary["isNew"])
+        self.assertNotIn("answers", vocabulary)
+        self.send("change_user", targetUserId="sam")
+        view = self.session.view()
+        self.assertEqual((view["day"], view["user"]["level"]), (7, "A2"))
+        self.assert_progress([20, 19, 19])
+        self.assertEqual([m["quantity"] for m in view["modules"].values()], [20, 20, 20])
+        self.assertEqual(list(view["user"]["accuracy"].values()), [89.2, 87.3, 77.5])
+        self.assertTrue(view["modules"]["dialogue"]["question"]["isNew"])
+
+    def test_answers_and_skips_update_live_progress_once(self):
+        self.send("change_user", targetUserId="sam")
+        event = self.send("check_answer", "dialogue", answer="wrong")
+        self.session.receive(event)
+        self.send("check_answer", "dialogue", answer="already graded")
+        self.send("skip_question", "grammar")
+        self.assert_progress([20, 20, 20])
+        view = self.session.view()
+        feedback = view["modules"]["dialogue"]["feedback"]
+        self.assertFalse(feedback["correct"])
+        self.assertEqual(feedback["answer"], "wrong")
+        self.assertIsNone(view["modules"]["grammar"]["feedback"])
+        self.send("next_question", "dialogue")
+        self.assertIsNone(self.session.view()["modules"]["dialogue"]["question"])
+
+    def test_live_progress_stays_in_memory_and_survives_switching(self):
+        with patch("backend.storage.write_json", side_effect=AssertionError("Unexpected disk write")):
+            self.session = PracticeSession()
+            self.send("check_answer", "vocabulary", answer="Fenster")
+            self.assert_progress([19, 20, 20])
+            self.assertTrue(self.session.view()["modules"]["vocabulary"]["feedback"]["correct"])
+            self.send("change_user", targetUserId="sam")
+            self.assert_progress([20, 19, 19])
+            self.send("change_user", targetUserId="alex")
+            self.assert_progress([19, 20, 20])
+            self.send("next_question", "vocabulary")
+            self.assertIn("Wir gehen heute", self.session.view()["modules"]["vocabulary"]["question"]["prompt"])
+            self.session = PracticeSession()
+            self.assert_progress([18, 20, 20])
+
+    def test_confirmed_next_day_settings_are_shared_in_this_session(self):
         self.send("confirm_settings", quantity=4, newRatio=0)
         self.send("reset_settings")
         self.send("next_day")
         view = self.session.view()
-        self.assertEqual(view["day"], 2)
+        self.assertEqual(view["day"], 5)
         self.assertEqual(view["modules"]["vocabulary"]["quantity"], 4)
-        self.assertEqual(view["modules"]["vocabulary"]["review"], 25)
-        self.assertTrue(view["modules"]["vocabulary"]["question"]["bookmarked"])
-        self.assertEqual(view["user"]["accuracy"]["vocabulary"], 100)
+        self.assertEqual(view["modules"]["vocabulary"]["review"], 100)
         self.assertIsNone(view["totalAccuracy"])
         self.send("change_user", targetUserId="sam")
         view = self.session.view()
-        self.assertEqual(view["day"], 1)
+        self.assertEqual(view["day"], 7)
         self.assertEqual(view["modules"]["vocabulary"]["quantity"], 20)
-        self.assertFalse(view["modules"]["vocabulary"]["question"]["bookmarked"])
+        self.assertEqual(view["settings"]["confirmed"], {"quantity": 4, "newRatio": 0})
         self.send("change_user", targetUserId="alex")
-        self.assertEqual(self.session.view()["day"], 2)
+        self.assertEqual(self.session.view()["day"], 5)
 
     def test_stale_question_and_wrong_day_are_rejected(self):
-        self.send("skip_question", "grammar", questionId="unknown")
-        self.send("skip_question", "grammar", day=2)
+        self.send("skip_question", "vocabulary", questionId="unknown")
+        self.send("skip_question", "vocabulary", day=3)
         self.send("confirm_settings", quantity=500, newRatio=-1)
         view = self.session.view()
-        self.assertEqual(view["modules"]["grammar"]["completed"], 0)
+        self.assert_progress([18, 20, 20])
         self.assertEqual(view["settings"]["confirmed"], {"quantity": 20, "newRatio": 50})
         self.assertEqual(view["requestId"], 3)
 
-    def test_explicit_config_precedes_sidebar_and_sets_checkpoint(self):
+    def test_explicit_config_precedes_sidebar_for_the_next_day(self):
         with TemporaryDirectory() as directory:
             path = Path(directory) / "settings.json"
             path.write_text(json.dumps({"questions_per_module": 3, "accuracy_interval": 2,
                                         "old_new_ratio": {"old": 1, "new": 0}}), encoding="utf-8")
-            self.session = self.create_session(path)
+            self.session = PracticeSession(path)
             self.send("confirm_settings", quantity=12, newRatio=100)
-            self.send("skip_question", "grammar")
-            self.send("skip_question", "grammar")
             view = self.session.view()
             self.assertTrue(view["settings"]["quantityLocked"])
             self.assertTrue(view["settings"]["ratioLocked"])
             self.assertEqual(view["settings"]["confirmed"], {"quantity": 3, "newRatio": 0})
+            self.assert_progress([18, 20, 20])
+            self.send("next_day")
+            self.send("skip_question", "grammar")
+            self.send("skip_question", "grammar")
+            view = self.session.view()
             self.assertEqual(view["modules"]["grammar"]["checkpoint"],
                              {"start": 1, "end": 2, "size": 2, "accuracy": None})
-            self.send("next_day")
-            view = self.session.view()
             self.assertEqual(view["modules"]["grammar"]["quantity"], 3)
-            self.assertAlmostEqual(view["modules"]["grammar"]["review"], 200 / 3)
+            self.assertEqual(view["modules"]["grammar"]["review"], 100)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,26 @@
+{
+  "id": "Alex",
+  "level": "A1",
+  "days": 4,
+  "accuracy_vcb": 67.5,
+  "accuracy_dlg": 73.8,
+  "accuracy_grm": 53.8,
+  "practice_history": {
+    "vcb": "practice_history_vcb_alex.json",
+    "dlg": "practice_history_dlg_alex.json",
+    "grm": "practice_history_grm_alex.json"
+  },
+  "current_day_plan": {
+    "vcb": "current_day_plan_vcb_alex.json",
+    "dlg": "current_day_plan_dlg_alex.json",
+    "grm": "current_day_plan_grm_alex.json"
+  },
+  "next_day_plan": {},
+  "next_day_practice": {},
+  "weak_tag": [
+    "Spelling",
+    "Dative Case",
+    "Accusative Case"
+  ],
+  "persona": "英语母语，刚开始学德语。会先记住能马上开口的整句，例如 Guten Morgen、Vielen Dank，因此熟悉场景里的 Dialog 表现通常好于 Vocabulary 和 Grammar。遇到长一点的问句时，他往往先找自己认识的词，仍不确定时再看提示，有时会跳过从没见过的题。\n\nVocabulary：遇到英语里长得像的词，会顺手写出英语拼法，例如把 der Kaffee 写成 der Coffee。常见词如 das Buch 已经能直接想起来。看过反馈后，他能记住 Kaffee 的拼法，但碰到另一个相近词仍可能沿用英语拼写。\n\nDialog：能按场景说出常见问候和感谢，也能整句记住 Ich möchte einen Kaffee。同一个 einen 换到没背过的句子里，他可能就想不起来。\n\nGrammar：容易沿用主格冠词，或把直接宾语和动词要求的与格混在一起。比如 Ich sehe ___ Hund 会填 ein（正确为 einen），Kannst du ___ helfen? 会在 mir 和 mich 之间选错。做完后会读解析，复习时可能答对原句，换成 Das Buch gehört ___ 时仍需从动词重新判断。"
+}

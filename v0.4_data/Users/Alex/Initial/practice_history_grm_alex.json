@@ -1,0 +1,562 @@
+[
+  {
+    "id": "gra_f9c5cd4125582d79",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_b49ef0b13bc0c7b9",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "ein",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c7dba45a3f2525f4",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": true
+  },
+  {
+    "id": "gra_2358eea0ae049a67",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "die",
+    "hint_check": true
+  },
+  {
+    "id": "gra_3f8cf707f224a08d",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "hast",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4f4e2fc7c8019f90",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Wohin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_9234fd3e06d7c903",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "wohnst",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5ed848b8be980f37",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "Sie",
+    "hint_check": false
+  },
+  {
+    "id": "gra_ad88d0edad8903d7",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a93c2e74500102ae",
+    "day": 1,
+    "correctness": "correct",
+    "answer": "nicht",
+    "hint_check": false
+  },
+  {
+    "id": "gra_422a8c2d5c66e97f",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "lernen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fc9b98a0f699b05a",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8ac604be61ceeab7",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "ein",
+    "hint_check": true
+  },
+  {
+    "id": "gra_8ea3b64f30274d75",
+    "day": 1,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "gra_6fcb9fa75cd652c8",
+    "day": 1,
+    "correctness": "incorrect",
+    "answer": "Büche",
+    "hint_check": true
+  },
+  {
+    "id": "gra_d82c7c741eb0e0a7",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6edf5ff4253bc0aa",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8e8ac93b617d4c3a",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_e32af3f089e8ab0d",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_642262c33fff0348",
+    "day": 1,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4f4e2fc7c8019f90",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Wo",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fc9b98a0f699b05a",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "gra_2358eea0ae049a67",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "die",
+    "hint_check": true
+  },
+  {
+    "id": "gra_422a8c2d5c66e97f",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "lernt",
+    "hint_check": true
+  },
+  {
+    "id": "gra_94d9c3fe41474fae",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_96b9a62f8c94c08f",
+    "day": 2,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6fcb9fa75cd652c8",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Bücher",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8ea3b64f30274d75",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "im",
+    "hint_check": false
+  },
+  {
+    "id": "gra_f9c5cd4125582d79",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "ist",
+    "hint_check": false
+  },
+  {
+    "id": "gra_98e7b2334bca834d",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "Möchten Sie Wasser?",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c7dba45a3f2525f4",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8ac604be61ceeab7",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "einen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5d682b70bc25feea",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "kein",
+    "hint_check": true
+  },
+  {
+    "id": "gra_a3cbe9cdc5a1b00d",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "ihm",
+    "hint_check": true
+  },
+  {
+    "id": "gra_181164985d0d3771",
+    "day": 2,
+    "correctness": "correct",
+    "answer": "möchten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bf18cfe2912c610d",
+    "day": 2,
+    "correctness": "incorrect",
+    "answer": "Heute Nora arbeitet.",
+    "hint_check": true
+  },
+  {
+    "id": "gra_febcd390993666eb",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_ad88d0edad8903d7",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7172104bd2f0fed0",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_169e7883b1f52dba",
+    "day": 2,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_edcbd0ae26905800",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Der",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4c913db9983c4118",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "meine",
+    "hint_check": false
+  },
+  {
+    "id": "gra_96b9a62f8c94c08f",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "Ich arbeite heute nicht.",
+    "hint_check": false
+  },
+  {
+    "id": "gra_ad88d0edad8903d7",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "fährst",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a3cbe9cdc5a1b00d",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "ihn",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8b0c44240b775c7a",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "deine",
+    "hint_check": false
+  },
+  {
+    "id": "gra_b09a93dfc676ad01",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "stehen",
+    "hint_check": true
+  },
+  {
+    "id": "gra_5d682b70bc25feea",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "keinen",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fc9b98a0f699b05a",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": true
+  },
+  {
+    "id": "gra_f9c5cd4125582d79",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "bin",
+    "hint_check": false
+  },
+  {
+    "id": "gra_2358eea0ae049a67",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "die",
+    "hint_check": true
+  },
+  {
+    "id": "gra_c7dba45a3f2525f4",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "dem",
+    "hint_check": false
+  },
+  {
+    "id": "gra_94d9c3fe41474fae",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6edf5ff4253bc0aa",
+    "day": 3,
+    "correctness": "incorrect",
+    "answer": "aber",
+    "hint_check": false
+  },
+  {
+    "id": "gra_4f20f93ac4d27a00",
+    "day": 3,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "gra_a300af2685b65c09",
+    "day": 3,
+    "correctness": "correct",
+    "answer": "euch",
+    "hint_check": false
+  },
+  {
+    "id": "gra_5a7c89697f8f5cd9",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_bf18cfe2912c610d",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8e8ac93b617d4c3a",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_169e7883b1f52dba",
+    "day": 3,
+    "correctness": "unseen",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_febcd390993666eb",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "lest",
+    "hint_check": true
+  },
+  {
+    "id": "gra_10a4c4cf60296942",
+    "day": 4,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": false
+  },
+  {
+    "id": "gra_d82c7c741eb0e0a7",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "haben",
+    "hint_check": false
+  },
+  {
+    "id": "gra_0e3537f334452e78",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "gelernt",
+    "hint_check": false
+  },
+  {
+    "id": "gra_77407b99227b5ece",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "ein",
+    "hint_check": false
+  },
+  {
+    "id": "gra_08cefdc304c64682",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "nach",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8ea3b64f30274d75",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "am",
+    "hint_check": false
+  },
+  {
+    "id": "gra_fc0502980bd91ea8",
+    "day": 4,
+    "correctness": "skipped",
+    "answer": "",
+    "hint_check": true
+  },
+  {
+    "id": "gra_2358eea0ae049a67",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "die",
+    "hint_check": true
+  },
+  {
+    "id": "gra_fc9b98a0f699b05a",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "den",
+    "hint_check": true
+  },
+  {
+    "id": "gra_b09a93dfc676ad01",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "auf",
+    "hint_check": false
+  },
+  {
+    "id": "gra_6edf5ff4253bc0aa",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "und",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8b0c44240b775c7a",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "dein",
+    "hint_check": false
+  },
+  {
+    "id": "gra_c7dba45a3f2525f4",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "der",
+    "hint_check": true
+  },
+  {
+    "id": "gra_22213492e761ac2b",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "warten",
+    "hint_check": false
+  },
+  {
+    "id": "gra_a3cbe9cdc5a1b00d",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "ihn",
+    "hint_check": false
+  },
+  {
+    "id": "gra_8ac604be61ceeab7",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "ein",
+    "hint_check": true
+  },
+  {
+    "id": "gra_573bbe6cc68bd8db",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "hat",
+    "hint_check": false
+  },
+  {
+    "id": "gra_7172104bd2f0fed0",
+    "day": 4,
+    "correctness": "correct",
+    "answer": "seid",
+    "hint_check": false
+  },
+  {
+    "id": "gra_96b9a62f8c94c08f",
+    "day": 4,
+    "correctness": "incorrect",
+    "answer": "Ich arbeite nicht heute.",
+    "hint_check": false
+  }
+]

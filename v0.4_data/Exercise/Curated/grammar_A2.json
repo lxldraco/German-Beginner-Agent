@@ -1,0 +1,1188 @@
+[
+  {
+    "id": "gra_c4649c918ba37860",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-01"
+    ],
+    "prompt": "Die Kinder haben schon ___. (essen)",
+    "answers": [
+      "gegessen"
+    ],
+    "hint": "这个强变化分词以 -en 结尾。",
+    "explanation": "强变化和混合动词的过去分词需要留意词干变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_90276147e3b436fc",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-01"
+    ],
+    "prompt": "Ich habe meine Nachbarin zur Praxis ___. (bringen)",
+    "answers": [
+      "gebracht"
+    ],
+    "hint": "这是混合动词，分词词干会变，但仍以 -t 结尾。",
+    "explanation": "强变化和混合动词的过去分词需要留意词干变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_e9d018f2f01b48a0",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-02"
+    ],
+    "prompt": "Wir haben gestern für die Feier ___. (einkaufen)",
+    "answers": [
+      "eingekauft"
+    ],
+    "hint": "保留前缀 ein，再考虑 ge 放在哪里。",
+    "explanation": "可分前缀动词的 ge 插在前缀后，以 -ieren 结尾的动词分词不加 ge。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_95bd0215b3b36b9a",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-02"
+    ],
+    "prompt": "Die Ärztin hat gestern mit mir ___. (telefonieren)",
+    "answers": [
+      "telefoniert"
+    ],
+    "hint": "以 -ieren 结尾的动词，其过去分词不用加 ge。",
+    "explanation": "可分前缀动词的 ge 插在前缀后，以 -ieren 结尾的动词分词不加 ge。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_7d0de54b40ffbeb4",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-03"
+    ],
+    "prompt": "Die Gäste ___ erst nach Mitternacht angekommen. (sein / haben)",
+    "answers": [
+      "sind"
+    ],
+    "hint": "分词表示到达，主语是复数。",
+    "explanation": "ankommen 和 bleiben 在完成时用 sein，助动词随主语变位。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_6b9cdfed133207f0",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-03"
+    ],
+    "prompt": "Ich ___ wegen des Regens zu Hause geblieben. (sein / haben)",
+    "answers": [
+      "bin"
+    ],
+    "hint": "bleiben 的助动词与 gehen 相同。",
+    "explanation": "ankommen 和 bleiben 在完成时用 sein，助动词随主语变位。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_3e464d0bdc3d7688",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-04"
+    ],
+    "prompt": "Wo ___ du gestern um acht? (sein，过去时)",
+    "answers": [
+      "warst"
+    ],
+    "hint": "把过去时词干和 du 的词尾结合。",
+    "explanation": "war- 和 hatt- 分别是 sein 和 haben 的过去时词干。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4f7fba2d412cd89b",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-04"
+    ],
+    "prompt": "Wir ___ gestern keinen Internetzugang. (haben，过去时)",
+    "answers": [
+      "hatten"
+    ],
+    "hint": "主语是 wir，选过去时复数形式。",
+    "explanation": "war- 和 hatt- 分别是 sein 和 haben 的过去时词干。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_c7f666ff5e534784",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-05"
+    ],
+    "prompt": "Ich ___ den Termin absagen, weil ich krank war. (müssen，过去时)",
+    "answers": [
+      "musste"
+    ],
+    "hint": "过去时词干里没有变音符。",
+    "explanation": "情态动词的过去时有专门词干，实义动词仍用原形。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_65e38d9bb2e9b301",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-05"
+    ],
+    "prompt": "Wegen der Verspätung ___ wir erst um elf einchecken. (können，过去时)",
+    "answers": [
+      "konnten"
+    ],
+    "hint": "主语为复数，留意词干元音。",
+    "explanation": "情态动词的过去时有专门词干，实义动词仍用原形。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_bb5e964c6221bb41",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-06"
+    ],
+    "prompt": "Sie spielt im Hof mit ___ Kindern. (定冠词)",
+    "answers": [
+      "den"
+    ],
+    "hint": "mit 要求与格，Kindern 是复数。",
+    "explanation": "与格复数定冠词用 den，名词能加 -n 时通常也加。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_032b61bde4913106",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-06"
+    ],
+    "prompt": "Er spricht mit den ___ über die Fahrkarte. (Freund，复数)",
+    "answers": [
+      "Freunden"
+    ],
+    "hint": "在普通复数 Freunde 后还要变一个词尾。",
+    "explanation": "与格复数定冠词用 den，名词能加 -n 时通常也加。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_9d740e4e999aec80",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-07"
+    ],
+    "prompt": "Kannst du ___ bitte mit dem Gepäck helfen? Ich schaffe es nicht allein. (ich)",
+    "answers": [
+      "mir"
+    ],
+    "hint": "说话人需要帮助，helfen 要求与格。",
+    "explanation": "与格代词随所指的人称变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_290236657c5630fd",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-07"
+    ],
+    "prompt": "Der Nachbar hat uns geholfen. Wir danken ___ dafür. (er)",
+    "answers": [
+      "ihm"
+    ],
+    "hint": "感谢的对象用与格。",
+    "explanation": "与格代词随所指的人称变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_fb1813e7be0a105d",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-08"
+    ],
+    "prompt": "Die blaue Tasche gehört ___ Schwester. (mein-)",
+    "answers": [
+      "meiner"
+    ],
+    "hint": "这是阴性名词，所属动词要求与格。",
+    "explanation": "gehören 和 gefallen 的人物宾语用与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_778eba0113101e46",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-08"
+    ],
+    "prompt": "Der neue Kurs gefällt ___ Teilnehmerin sehr gut. (定冠词)",
+    "answers": [
+      "der"
+    ],
+    "hint": "喜欢课程的人用与格，Teilnehmerin 是阴性。",
+    "explanation": "gehören 和 gefallen 的人物宾语用与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_c4fe6bb56ea962bf",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-09"
+    ],
+    "prompt": "Ich schicke ___ Kollegen die Unterlagen. (mein-，单数)",
+    "answers": [
+      "meinem"
+    ],
+    "hint": "Kollege 是收件人。",
+    "explanation": "这里收件人用与格，递送或转交的物品用宾格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5917a1fef838c4b6",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-09"
+    ],
+    "prompt": "Sie gibt dem Gast ___ Schlüssel. (定冠词，单数)",
+    "answers": [
+      "den"
+    ],
+    "hint": "Schlüssel 是被交给客人的物品。",
+    "explanation": "这里收件人用与格，递送或转交的物品用宾格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_e8578b5685854ff3",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-10"
+    ],
+    "prompt": "Nach ___ Besprechung beantworten wir die E-Mails. (定冠词)",
+    "answers": [
+      "der"
+    ],
+    "hint": "Besprechung 是阴性，nach 要求与格。",
+    "explanation": "nach 和 bei 在这些短语中支配与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_6733ed4fc6228be2",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-10"
+    ],
+    "prompt": "Sie wohnt vorübergehend bei ___ Bruder. (ihr-)",
+    "answers": [
+      "ihrem"
+    ],
+    "hint": "Bruder 是阳性，bei 后用与格。",
+    "explanation": "nach 和 bei 在这些短语中支配与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d393651347e0c9b2",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-11"
+    ],
+    "prompt": "Die Unterlagen sind für ___ neuen Kollegen. (mein-，单数)",
+    "answers": [
+      "meinen"
+    ],
+    "hint": "Kollege 是阳性名词。",
+    "explanation": "für 和 ohne 支配宾格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_e3f118a261b46ca4",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-11"
+    ],
+    "prompt": "Ohne ___ Ausweis kann ich das Paket nicht abholen. (mein-)",
+    "answers": [
+      "meinen"
+    ],
+    "hint": "Ausweis 是阳性，介词决定它的格。",
+    "explanation": "für 和 ohne 支配宾格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d7550fd08d759c60",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-12"
+    ],
+    "prompt": "Der Brief liegt auf ___ Tisch. (定冠词)",
+    "answers": [
+      "dem"
+    ],
+    "hint": "回答 Wo?，Tisch 是阳性。",
+    "explanation": "auf 和 neben 描述所在位置时用与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5286c1f4106d5d86",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-12"
+    ],
+    "prompt": "Die Schuhe stehen neben ___ Tür. (定冠词)",
+    "answers": [
+      "der"
+    ],
+    "hint": "回答 Wo?，Tür 是阴性。",
+    "explanation": "auf 和 neben 描述所在位置时用与格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_9c529b9daf474290",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-13"
+    ],
+    "prompt": "Ich stelle die Tasse auf ___ Tisch. (定冠词)",
+    "answers": [
+      "den"
+    ],
+    "hint": "问的是把杯子放到哪里。",
+    "explanation": "auf 和 in 描述目标位置时用宾格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_29a0dfcc9e024031",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-13"
+    ],
+    "prompt": "Leg bitte den Brief in ___ Schublade. (定冠词)",
+    "answers": [
+      "die"
+    ],
+    "hint": "抽屉是信放进去的目标，Schublade 是阴性。",
+    "explanation": "auf 和 in 描述目标位置时用宾格。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_843ffd4f0f1beddf",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-14"
+    ],
+    "prompt": "Ich wohne ___ drei Monaten hier. (持续至今，seit / vor / bis)",
+    "answers": [
+      "seit"
+    ],
+    "hint": "搬来之后一直住在这里。",
+    "explanation": "seit 表示从过去持续到现在，bis 表示截止点。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_56d70b319d2515f3",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-14"
+    ],
+    "prompt": "Wir müssen die Unterlagen ___ Freitag abgeben. (截止周五，seit / vor / bis)",
+    "answers": [
+      "bis"
+    ],
+    "hint": "此处要说明最晚可在哪天提交。",
+    "explanation": "seit 表示从过去持续到现在，bis 表示截止点。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d4b8c008c57c96d6",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-15"
+    ],
+    "prompt": "Du interessierst ___ für den Kurs, oder? (填反身代词)",
+    "answers": [
+      "dich"
+    ],
+    "hint": "反身代词指回 du。",
+    "explanation": "反身代词与句子的主语对应。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_96e3ca8a57da7d5d",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-15"
+    ],
+    "prompt": "Wir treffen ___ nach der Arbeit vor dem Kino. (填反身代词)",
+    "answers": [
+      "uns"
+    ],
+    "hint": "反身代词指回 wir。",
+    "explanation": "反身代词与句子的主语对应。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_2b0e7ada5d57bb10",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-16"
+    ],
+    "prompt": "Sie hat den ___ um eine Auskunft gebeten. (Student，单数)",
+    "answers": [
+      "Studenten"
+    ],
+    "hint": "den 表明这里是阳性宾格。",
+    "explanation": "这些弱变化阳性名词在宾格或与格单数里用 -en。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_ffd48db448b00102",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-16"
+    ],
+    "prompt": "Ich habe mit dem ___ über den Unfall gesprochen. (Polizist，单数)",
+    "answers": [
+      "Polizisten"
+    ],
+    "hint": "mit dem 引出与格，注意名词本身也要变。",
+    "explanation": "这些弱变化阳性名词在宾格或与格单数里用 -en。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5e99200c51bf1e45",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-17"
+    ],
+    "prompt": "Die Fahrt mit dem Zug ist ___ als die Fahrt mit dem Bus. (schnell)",
+    "answers": [
+      "schneller"
+    ],
+    "hint": "als 已给出，填形容词比较级。",
+    "explanation": "比较级常与 als 连用，某些形容词有不规则变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_47e8ad46dfe725fc",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-17"
+    ],
+    "prompt": "Von den drei Vorschlägen gefällt mir dieser am ___. (gut)",
+    "answers": [
+      "besten"
+    ],
+    "hint": "am 引出最高级，gut 的词干有变化。",
+    "explanation": "比较级常与 als 连用，某些形容词有不规则变化。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4861c719ff025eee",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-18"
+    ],
+    "prompt": "Ich nehme den ___ Mantel, bitte. (blau)",
+    "answers": [
+      "blauen"
+    ],
+    "hint": "定冠词 den 已标记阳性宾格。",
+    "explanation": "定冠词后的形容词在这类宾格和与格搭配中常用 -en。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_57b83023f62c6a36",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-18"
+    ],
+    "prompt": "Wir sitzen an dem ___ Tisch am Fenster. (rund)",
+    "answers": [
+      "runden"
+    ],
+    "hint": "定冠词 dem 已标记与格。",
+    "explanation": "定冠词后的形容词在这类宾格和与格搭配中常用 -en。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_83933109ba97147f",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-19"
+    ],
+    "prompt": "Das ist ein ___ Nachbar. (nett)",
+    "answers": [
+      "netter"
+    ],
+    "hint": "阳性主格的 ein 本身没有词尾。",
+    "explanation": "不定冠词未标明名词性或格时，形容词词尾常承担这一作用。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_8ca26710a97de9b7",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-19"
+    ],
+    "prompt": "Wir suchen ein ___ Zimmer. (ruhig)",
+    "answers": [
+      "ruhiges"
+    ],
+    "hint": "Zimmer 是中性，ein 在这里没有词尾。",
+    "explanation": "不定冠词未标明名词性或格时，形容词词尾常承担这一作用。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d85107de56c66611",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-20"
+    ],
+    "prompt": "排序补全从句：Ich nehme den Bus, weil ___. (mein Rad / kaputt / ist)",
+    "answers": [
+      "mein Rad kaputt ist"
+    ],
+    "hint": "先找从句主语，再把变位动词留到最后。",
+    "explanation": "weil 引导原因从句，变位动词放在从句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d616011aed7612f4",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-20"
+    ],
+    "prompt": "排序补全从句：Mila sagt ab, weil ___. (sie / arbeiten / muss)",
+    "answers": [
+      "sie arbeiten muss"
+    ],
+    "hint": "情态动词是这里的变位动词。",
+    "explanation": "weil 引导原因从句，变位动词放在从句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_7f147521a5840cd7",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-21"
+    ],
+    "prompt": "以 der Kurs 开头，排序补全从句：Ich weiß, dass ___. (der Kurs / morgen / beginnt)",
+    "answers": [
+      "der Kurs morgen beginnt"
+    ],
+    "hint": "主语在前，变位动词在最后，时间词放在两者中间。",
+    "explanation": "dass 引导陈述内容，从句的变位动词放在末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_fcb77c44b3cdc7c8",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-21"
+    ],
+    "prompt": "排序补全从句：Wir hoffen, dass ___. (der Bus / pünktlich / kommt)",
+    "answers": [
+      "der Bus pünktlich kommt"
+    ],
+    "hint": "把表示到达的变位动词留到末尾。",
+    "explanation": "dass 引导陈述内容，从句的变位动词放在末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_c5063a3002fdb6d5",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-22"
+    ],
+    "prompt": "排序补全主句：Wenn es regnet, ___. (wir / bleiben / zu Hause)",
+    "answers": [
+      "bleiben wir zu Hause"
+    ],
+    "hint": "前面的整个条件从句已经占据第一位。",
+    "explanation": "wenn 从句表示条件。整个从句在前时，主句紧接变位动词。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_6416f954518967d0",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-22"
+    ],
+    "prompt": "排序补全主句：Wenn du Zeit hast, ___. (wir / gehen / ins Kino)",
+    "answers": [
+      "gehen wir ins Kino"
+    ],
+    "hint": "条件说完后，主句先用变位动词。",
+    "explanation": "wenn 从句表示条件。整个从句在前时，主句紧接变位动词。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_5b56e73e7f989e7d",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-23"
+    ],
+    "prompt": "排序，必须以 deshalb 开头：Der Zug fällt aus. (deshalb / wir / nehmen / den Bus)",
+    "answers": [
+      "Deshalb nehmen wir den Bus."
+    ],
+    "hint": "原因已在上一句，接下来说明结果。",
+    "explanation": "deshalb 表结果，trotzdem 表让步。它们置于句首时，主句动词紧跟其后。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_819e09a0c1a03e78",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-23"
+    ],
+    "prompt": "排序，必须以 trotzdem 开头：Es ist kalt. (trotzdem / wir / sitzen / draußen)",
+    "answers": [
+      "Trotzdem sitzen wir draußen."
+    ],
+    "hint": "虽然天气冷，后面的计划仍继续。",
+    "explanation": "deshalb 表结果，trotzdem 表让步。它们置于句首时，主句动词紧跟其后。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4b5a4242150f0a5c",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-24"
+    ],
+    "prompt": "以 ob der Laden 开头，排序补全从句：Wissen Sie, ___? (ob / der Laden / heute / öffnet)",
+    "answers": [
+      "ob der Laden heute öffnet"
+    ],
+    "hint": "问的是店今天开不开。",
+    "explanation": "间接一般疑问句用 ob，间接特殊疑问句保留疑问词，变位动词在从句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_70787ad5294061d8",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-24"
+    ],
+    "prompt": "排序补全从句：Können Sie mir sagen, ___? (wann / der Kurs / beginnt)",
+    "answers": [
+      "wann der Kurs beginnt"
+    ],
+    "hint": "保留时间疑问词，把动词放到末尾。",
+    "explanation": "间接一般疑问句用 ob，间接特殊疑问句保留疑问词，变位动词在从句末尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_47302810c1eac782",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-25"
+    ],
+    "prompt": "把“Lena 的包”写成以名字开头的德语名词短语。",
+    "answers": [
+      "Lenas Tasche"
+    ],
+    "hint": "把名字放在 Tasche 前面，用一个词尾表示所属。",
+    "explanation": "人名前置表所属时通常加 s，原本以 s 音结尾的名字用撇号。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_4673efda1698d019",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-25"
+    ],
+    "prompt": "把“Max 的自行车”写成以名字开头的德语名词短语。",
+    "answers": [
+      "Max’ Fahrrad",
+      "Max' Fahrrad"
+    ],
+    "hint": "Max 的词尾已经是 s 音，看看如何用标点表示所属。",
+    "explanation": "人名前置表所属时通常加 s，原本以 s 音结尾的名字用撇号。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_a950aa05b52583b4",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-01"
+    ],
+    "prompt": "Ich habe gestern im Zug einen alten Freund ___. (treffen；只填过去分词)",
+    "answers": [
+      "getroffen"
+    ],
+    "hint": "强变化分词末尾是 -en，词干元音也会变。",
+    "explanation": "Treffen 的过去分词是 getroffen。Ich habe einen Freund getroffen。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_bd5fc1db17497070",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-01"
+    ],
+    "prompt": "Wir haben den Schlüssel unter dem Sofa ___. (finden；只填过去分词)",
+    "answers": [
+      "gefunden"
+    ],
+    "hint": "这是强变化分词。留意词干元音。",
+    "explanation": "Finden 的过去分词是 gefunden。它以 ge- 开头，以 -en 结尾。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_793f16b4b2a7fe5b",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-02"
+    ],
+    "prompt": "Ich habe die E-Mail am Sonntag ___. (beantworten；只填过去分词)",
+    "answers": [
+      "beantwortet"
+    ],
+    "hint": "be- 是不可分前缀。",
+    "explanation": "Beantworten 的过去分词是 beantwortet。带不可分前缀 be- 的动词不另加 ge-。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_fb39fd463039590e",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-02"
+    ],
+    "prompt": "Der Kurs hat diese Woche ___. (anfangen；只填过去分词)",
+    "answers": [
+      "angefangen"
+    ],
+    "hint": "an- 是可分前缀，ge- 放在可分前缀后。",
+    "explanation": "Anfangen 的过去分词是 angefangen。Ge- 插在 an- 和词干之间。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_7fcd0e1ff94897be",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-03"
+    ],
+    "prompt": "Ich ___ gestern im Kino gewesen. (sein / haben；只填完成时助动词)",
+    "answers": [
+      "bin"
+    ],
+    "hint": "想一想 gewesen 是哪个动词的过去分词。",
+    "explanation": "Sein 的完成时用 sein 作助动词。第一人称单数是 ich bin gewesen。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_bcb1b99f4cecb774",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-03"
+    ],
+    "prompt": "Meine Eltern ___ erst gestern aus Wien zurückgefahren. (sein / haben；只填完成时助动词)",
+    "answers": [
+      "sind"
+    ],
+    "hint": "句子说的是从维也纳返回。",
+    "explanation": "Zurückfahren 表示返回、发生位置移动时，完成时用 sein。Meine Eltern 搭配 sind。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_9de01981647cd973",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-04"
+    ],
+    "prompt": "Wir ___ vor zwei Jahren noch Nachbarn. (sein；只填过去时变位)",
+    "answers": [
+      "waren"
+    ],
+    "hint": "用 sein 的简单过去时，并看主语人称。",
+    "explanation": "Sein 的简单过去时中，wir 对应 waren。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_3e8e4a22f13d2366",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-05"
+    ],
+    "prompt": "___ ihr gestern schon früher gehen? (dürfen；只填过去时变位)",
+    "answers": [
+      "Durftet"
+    ],
+    "hint": "既要用简单过去时，也要和 ihr 一致。",
+    "explanation": "Dürfen 的过去时词干是 durft-。Ihr 对应 durftet，句首写作 Durftet。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b49219d71fcaf653",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-06"
+    ],
+    "prompt": "Wir fahren heute mit den ___ zum Bahnhof. (Bus；复数，只填名词)",
+    "answers": [
+      "Bussen"
+    ],
+    "hint": "先构成复数，再检查 mit 后的第三格。",
+    "explanation": "Bus 的复数是 Busse。第三格复数在 Busse 后加 -n，成为 Bussen。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_79888b1bb48954d0",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-07"
+    ],
+    "prompt": "Ich möchte dieser Frau danken. Ich danke ___ für ihre Hilfe. (只填与 dieser Frau 对应的第三格人称代词)",
+    "answers": [
+      "ihr"
+    ],
+    "hint": "所指的人是单数女性。",
+    "explanation": "Danken 搭配第三格。Dieser Frau 可替换为 ihr。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_cc026c91ff01eb89",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-08"
+    ],
+    "prompt": "Kannst du ___ bitte beim Tragen helfen? (ich；只填人称代词)",
+    "answers": [
+      "mir"
+    ],
+    "hint": "Helfen 要求第三格。",
+    "explanation": "Ich 的第三格是 mir。Kannst du mir helfen? 表示“你能帮我吗？”。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_168e4ece9d0994a0",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-09"
+    ],
+    "prompt": "Unser Nachbar zeigt dem Kind ___ Garten. (定冠词；Garten 为单数)",
+    "answers": [
+      "den"
+    ],
+    "hint": "孩子是接收者，花园是被展示的事物。",
+    "explanation": "Zeigen 的接收者用第三格，事物用第四格。Garten 是阳性名词，第四格为 den Garten。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_65f162f9af92c94e",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-10"
+    ],
+    "prompt": "Lea und ich gehen nach dem Kurs zu ___ Lehrerin. (unser-；只填物主限定词)",
+    "answers": [
+      "unserer"
+    ],
+    "hint": "Zu 要求第三格。Lehrerin 是阴性单数。",
+    "explanation": "阴性单数第三格的物主限定词是 unserer，例如 zu unserer Lehrerin。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_eac170e660ec28f1",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-11"
+    ],
+    "prompt": "Der Brief ist für ___ neuen Teilnehmer. (ein-；阳性单数，只填不定冠词)",
+    "answers": [
+      "einen"
+    ],
+    "hint": "Für 后用第四格，名词这里是阳性单数。",
+    "explanation": "第四格阳性单数的不定冠词是 einen。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_ea756829b61f2cab",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-13"
+    ],
+    "prompt": "Häng bitte den Kalender an ___ Wand. (定冠词；只填空格)",
+    "answers": [
+      "die"
+    ],
+    "hint": "这里问挂到哪里，表达的是位置的变化。",
+    "explanation": "An 表示去向时接第四格。Wand 是阴性名词，第四格定冠词为 die。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_a08657c41dbbcff7",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-15"
+    ],
+    "prompt": "Warum meldet ihr ___ nicht für den Kurs an? (只填反身代词)",
+    "answers": [
+      "euch"
+    ],
+    "hint": "看主语 ihr 对应的反身形式。",
+    "explanation": "Sich anmelden 中，主语为 ihr 时用 euch。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b17c898d1a366419",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-16"
+    ],
+    "prompt": "Die Frau fragt den ___ nach dem Weg. (Tourist；单数，只填名词)",
+    "answers": [
+      "Touristen"
+    ],
+    "hint": "Den 表示阳性第四格。注意此处名词也需要变化。",
+    "explanation": "Tourist 是弱变化阳性名词。第四格单数写作 den Touristen。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_e7ea20def4937029",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-19"
+    ],
+    "prompt": "Ich suche einen ___ Mantel für den Winter. (warm；只填形容词)",
+    "answers": [
+      "warmen"
+    ],
+    "hint": "Einen 已经标明阳性第四格，想一想随后的形容词词尾。",
+    "explanation": "在 einen 后，阳性第四格形容词用 -en：einen warmen Mantel。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_59d77e2885b3cc9a",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-20"
+    ],
+    "prompt": "以 ich 开头，排序补全从句：Ich komme später, weil ___. (ich / noch / einkaufen / muss)",
+    "answers": [
+      "ich noch einkaufen muss"
+    ],
+    "hint": "情态动词放在 weil 从句末尾。",
+    "explanation": "Weil 从句中，情态动词 muss 位于句末，动词原形 einkaufen 放在它前面。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b0a3d4a90b25ea4c",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-24"
+    ],
+    "prompt": "以 wo die Haltestelle 开头，排序补全间接问句：Können Sie mir sagen, ___? (wo / die Haltestelle / ist)",
+    "answers": [
+      "wo die Haltestelle ist"
+    ],
+    "hint": "间接问句中，可变位动词放在最后。",
+    "explanation": "Wo 引导间接问句。完成的从句是 wo die Haltestelle ist。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_1413e4c3bf763205",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-01"
+    ],
+    "prompt": "Lena hat gestern einen langen Brief ___. (schreiben，只填第二分词。)",
+    "answers": [
+      "geschrieben"
+    ],
+    "hint": "这个动词的过去分词以 ge- 开头、-en 结尾，词干中的元音拼作 ie。",
+    "explanation": "schreiben 的第二分词是 geschrieben。hat … geschrieben 是完成时。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_58c5907fb5cae31d",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-02"
+    ],
+    "prompt": "Zum Picknick haben wir eine Decke ___. (mitbringen，只填第二分词。)",
+    "answers": [
+      "mitgebracht"
+    ],
+    "hint": "mit- 是可分前缀。先想 bringen 的过去分词，再加上 mit-。",
+    "explanation": "bringen → gebracht，所以 mitbringen → mitgebracht。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_f563c8201b760639",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-03"
+    ],
+    "prompt": "Das Kind ___ im Auto eingeschlafen. (只填完成时助动词的正确形式。)",
+    "answers": [
+      "ist"
+    ],
+    "hint": "einschlafen 表示状态发生变化。主语 Das Kind 是第三人称单数。",
+    "explanation": "einschlafen 的完成时助动词用 sein。第三人称单数是 ist。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_42326f0599fc3517",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-04"
+    ],
+    "prompt": "Du ___ gestern keine Zeit für einen Spaziergang. (haben，填简单过去时。)",
+    "answers": [
+      "hattest"
+    ],
+    "hint": "haben 的过去时词干是 hatt-。按 du 添加相应的词尾。",
+    "explanation": "haben 的简单过去时中，du 对应 hattest。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_59ef0c12b9b554f2",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-05"
+    ],
+    "prompt": "Wir ___ früher im Sommer immer ans Meer fahren. (wollen，填简单过去时。)",
+    "answers": [
+      "wollten"
+    ],
+    "hint": "过去时词干是 wollt-。主语 wir 使用复数形式。",
+    "explanation": "wollen 的简单过去时中，wir 对应 wollten。不定式 fahren 放在句末。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b3d61d3b20d4d43a",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-09"
+    ],
+    "prompt": "Paul braucht die Fotos. Ich schicke ___ die Fotos heute Abend. (er，只填接收者的人称代词。)",
+    "answers": [
+      "ihm"
+    ],
+    "hint": "接收者用与格。回想 er 的与格形式。",
+    "explanation": "schicken 在这里用与格表示接收者，用宾格表示寄出的东西。er 的与格为 ihm。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_499a9d5acdc537ed",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-11"
+    ],
+    "prompt": "Mein Bruder zieht morgen um. Ich habe für ___ einen Transporter gemietet. (er，只填人称代词。)",
+    "answers": [
+      "ihn"
+    ],
+    "hint": "für 后面用宾格，空格指代 Mein Bruder。",
+    "explanation": "für 要求宾格。第三人称单数阳性 er 的宾格是 ihn。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_d341e7b0326c976a",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-16"
+    ],
+    "prompt": "Wegen der Bestellung rufe ich den ___ später an. (der Kunde；单数，只填名词。)",
+    "answers": [
+      "Kunden"
+    ],
+    "hint": "Kunde 是弱变化阳性名词。这里是宾格单数，词尾要变化。",
+    "explanation": "der Kunde 的宾格单数是 den Kunden。anrufen 在这里接宾格宾语。",
+    "source": "curated"
+  },
+  {
+    "id": "gra_b6a107b1878a9d6a",
+    "mode": "grammar",
+    "level": "A2",
+    "curr_tag": [
+      "g-a2-23"
+    ],
+    "prompt": "Nora hat morgen Frühschicht. Deshalb ___. (用 sie / früher / aufstehen，填完主句。)",
+    "answers": [
+      "steht sie früher auf"
+    ],
+    "hint": "Deshalb 已占主句第一位。把变位动词放在第二位，可分前缀放到句末。",
+    "explanation": "Deshalb steht sie früher auf. Deshalb 占第一位，steht 在第二位，auf 放句末。",
+    "source": "curated"
+  }
+]

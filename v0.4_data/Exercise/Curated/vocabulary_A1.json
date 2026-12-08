@@ -1,0 +1,797 @@
+[
+  {
+    "id": "voc_dcbf2ab03c473470",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-identity"
+    ],
+    "prompt": "Wie ist Ihr ___? 根据“姓名”填空，只写缺失的词。",
+    "answers": [
+      "Name"
+    ],
+    "hint": "表格上通常和姓氏一起出现。",
+    "explanation": "der Name 表示“姓名”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_f422eaa133505dfe",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-identity"
+    ],
+    "prompt": "Meine ___ ist Gartenstraße 8. 根据“地址”填空，只写缺失的词。",
+    "answers": [
+      "Adresse"
+    ],
+    "hint": "这里要填街道和门牌号所属的信息。",
+    "explanation": "die Adresse 表示“地址”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_220778e898ceb35b",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-identity"
+    ],
+    "prompt": "Deutschland ist ein ___ in Europa. 根据“国家”填空，只写缺失的词。",
+    "answers": [
+      "Land"
+    ],
+    "hint": "德国和法国都属于这一类。",
+    "explanation": "das Land 表示“国家”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_0859a2ad6bd1cd23",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-identity"
+    ],
+    "prompt": "Wo ___ Sie? – In Bonn. 根据“居住”填空，只写缺失的词。",
+    "answers": [
+      "wohnen"
+    ],
+    "hint": "询问对方住在哪里，填动词原形。",
+    "explanation": "wohnen 在这里表示“居住”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_aeab43b06c65df5a",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-identity"
+    ],
+    "prompt": "Wie ___ Sie? – Lea Wolf. 根据“名叫”填空，只写缺失的词。",
+    "answers": [
+      "heißen"
+    ],
+    "hint": "问名字常用这个动词，填原形。",
+    "explanation": "heißen 在这里表示“名叫”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_a0bb20482a768a89",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-people"
+    ],
+    "prompt": "Meine ___ heißt Anna. (妈妈) 只填空格。",
+    "answers": [
+      "Mutter"
+    ],
+    "hint": "与 Vater 对应。",
+    "explanation": "die Mutter 表示“母亲”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_83279d6e939fce20",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-people"
+    ],
+    "prompt": "Mein ___ ist zwölf Jahre alt. (哥哥／弟弟) 只填空格。",
+    "answers": [
+      "Bruder"
+    ],
+    "hint": "与 Schwester 对应。",
+    "explanation": "der Bruder 表示“兄弟（男性手足）”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_6d51c9cdf8a4c1e9",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-people"
+    ],
+    "prompt": "Das ___ ist erst drei Jahre alt. 根据“孩子”填空，只写缺失的词。",
+    "answers": [
+      "Kind"
+    ],
+    "hint": "说的是年龄很小的人。",
+    "explanation": "das Kind 表示“孩子”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_0a69603294a4f946",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-people"
+    ],
+    "prompt": "Meine ___ sind beide zu Hause. (父母) 只填空格。",
+    "answers": [
+      "Eltern"
+    ],
+    "hint": "这个词指爸爸和妈妈，用复数。",
+    "explanation": "die Eltern 表示“父母”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_832e5890fb260ec9",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-time"
+    ],
+    "prompt": "Schreiben Sie 20 als Wort.",
+    "answers": [
+      "zwanzig"
+    ],
+    "hint": "它介于十九和二十一之间。",
+    "explanation": "zwanzig 在这里表示“二十”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_36ba8ca8e91504c4",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-time"
+    ],
+    "prompt": "Der Kurs beginnt am ___. (星期一) 只填空格。",
+    "answers": [
+      "Montag"
+    ],
+    "hint": "一周中紧接星期日的那天。",
+    "explanation": "der Montag 表示“星期一”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_65176c24b2943cef",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-time"
+    ],
+    "prompt": "Der erste Monat im Jahr ist der ___. 根据“一月”填空，只写缺失的词。",
+    "answers": [
+      "Januar"
+    ],
+    "hint": "这个月在 Februar 之前。",
+    "explanation": "der Januar 表示“一月”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_b8e006fa5462413e",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-time"
+    ],
+    "prompt": "Heute habe ich ___. Ich werde 20. 根据“生日”填空，只写缺失的词。",
+    "answers": [
+      "Geburtstag"
+    ],
+    "hint": "每年在出生的日期庆祝。",
+    "explanation": "der Geburtstag 表示“生日”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_8febaf00973e3700",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-routine"
+    ],
+    "prompt": "Wir ___ jeden Morgen um sieben. 根据“吃早餐”填空，只写缺失的词。",
+    "answers": [
+      "frühstücken"
+    ],
+    "hint": "填一个表示吃一天中第一餐的动词原形。",
+    "explanation": "frühstücken 在这里表示“吃早餐”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_c6585596a4b1e609",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-routine"
+    ],
+    "prompt": "Babys ___ oft auch am Tag. 根据“睡觉”填空，只写缺失的词。",
+    "answers": [
+      "schlafen"
+    ],
+    "hint": "填表示睡觉的动词原形。",
+    "explanation": "schlafen 在这里表示“睡觉”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_dfd46b05b560d5e3",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-routine"
+    ],
+    "prompt": "Nach dem Sport möchte ich ___. (淋浴) 只填空格。",
+    "answers": [
+      "duschen"
+    ],
+    "hint": "这个动词表示在花洒下洗澡。",
+    "explanation": "duschen 在这里表示“淋浴”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_85bc9f9fa716f470",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-routine"
+    ],
+    "prompt": "Es ist spät und ich bin ___. Ich möchte schlafen. 根据“疲倦的”填空，只写缺失的词。",
+    "answers": [
+      "müde"
+    ],
+    "hint": "填一个表示想休息的形容词。",
+    "explanation": "müde 在这里表示“疲倦的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e03e1900e83c2687",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-home"
+    ],
+    "prompt": "“门”的德语怎么说？请写定冠词和名词。",
+    "answers": [
+      "die Tür"
+    ],
+    "hint": "它通常装在墙上的开口处，人可以从这里进出。",
+    "explanation": "Tür 是阴性名词，主格单数用定冠词 die。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_415d1e2c98d70f4d",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-home"
+    ],
+    "prompt": "Durch das ___ sehe ich den Garten. (窗户) 只填空格。",
+    "answers": [
+      "Fenster"
+    ],
+    "hint": "它通常有玻璃，可以让光进来。",
+    "explanation": "das Fenster 表示“窗户”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_7b175a7952fe7d24",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-home"
+    ],
+    "prompt": "Das Essen steht schon auf dem ___. (桌子) 只填空格。",
+    "answers": [
+      "Tisch"
+    ],
+    "hint": "家具，可以在上面吃饭。",
+    "explanation": "der Tisch 表示“桌子”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_46a9694d13fb4b48",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-home"
+    ],
+    "prompt": "选择 Bett 的主格单数定冠词（der / die / das）。",
+    "answers": [
+      "das"
+    ],
+    "hint": "Bett 是中性名词。",
+    "explanation": "表示“床”的 Bett 是中性单数，定冠词是 das。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_76f341e38aca8521",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-home"
+    ],
+    "prompt": "Mit dem ___ öffne ich die Tür. 根据“钥匙”填空，只写缺失的词。",
+    "answers": [
+      "Schlüssel"
+    ],
+    "hint": "它通常很小，可以插进锁里。",
+    "explanation": "der Schlüssel 表示“钥匙”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_3c3ca616207dca0b",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-mobility"
+    ],
+    "prompt": "Am ___ warten wir auf den Zug. 根据“火车站”填空，只写缺失的词。",
+    "answers": [
+      "Bahnhof"
+    ],
+    "hint": "这里有站台，火车从这里出发。",
+    "explanation": "der Bahnhof 表示“火车站”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e15b789bfccf7a53",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-mobility"
+    ],
+    "prompt": "An der ___ warten wir auf den Bus. (站点) 只填空格。",
+    "answers": [
+      "Haltestelle"
+    ],
+    "hint": "通常有一个标牌，公交车在那里停。",
+    "explanation": "die Haltestelle 表示“公交站点”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_2e4648000ebd6e84",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-mobility"
+    ],
+    "prompt": "Eine ___ nach Ulm, bitte. (车票) 只填空格。",
+    "answers": [
+      "Fahrkarte"
+    ],
+    "hint": "买了它就能乘车。",
+    "explanation": "die Fahrkarte 表示“车票”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_05ce8f53bc62edf4",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-mobility"
+    ],
+    "prompt": "Gehen Sie immer ___, bis zur Ampel. (直行) 只填空格。",
+    "answers": [
+      "geradeaus"
+    ],
+    "hint": "不需要向左或向右转。",
+    "explanation": "geradeaus 在这里表示“直走”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_a20744e3edd1242a",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-food"
+    ],
+    "prompt": "写出 Apfel 的复数，不带冠词。 Ich kaufe zwei ___.",
+    "answers": [
+      "Äpfel"
+    ],
+    "hint": "这个词的复数词尾不增加字母，但首元音有变化。",
+    "explanation": "Apfel 的复数是 Äpfel，首字母的 A 变为 Ä。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e97a070f3219ab79",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-food"
+    ],
+    "prompt": "Zum Frühstück esse ich eine Scheibe ___. (面包) 只填空格。",
+    "answers": [
+      "Brot"
+    ],
+    "hint": "这种主食常切成片。",
+    "explanation": "das Brot 表示“面包”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e835b3d1b70dd53e",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-food"
+    ],
+    "prompt": "Ich trinke meinen Kaffee mit ___. (牛奶) 只填空格。",
+    "answers": [
+      "Milch"
+    ],
+    "hint": "一种白色饮品，常加进咖啡。",
+    "explanation": "die Milch 表示“牛奶”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_7fdfd722b5a733d6",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-food"
+    ],
+    "prompt": "Ein Glas ___, bitte. (水) 只填空格。",
+    "answers": [
+      "Wasser"
+    ],
+    "hint": "日常喝的透明液体。",
+    "explanation": "das Wasser 表示“水”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_ecfe77e36db5422d",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-shopping"
+    ],
+    "prompt": "Die ___ ist mir zu lang. (裤子) 只填空格。",
+    "answers": [
+      "Hose"
+    ],
+    "hint": "它是穿在腿上的衣物，有两个裤腿。",
+    "explanation": "die Hose 表示“裤子”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_c06df2ace957750f",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-shopping"
+    ],
+    "prompt": "Das ___ hat einen Kragen und Knöpfe. (衬衫) 只填空格。",
+    "answers": [
+      "Hemd"
+    ],
+    "hint": "有领子，上半身穿。",
+    "explanation": "das Hemd 表示“衬衫”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_7d6e589434a55c30",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-shopping"
+    ],
+    "prompt": "Die Ampel ist ___. Wir müssen warten. 根据“红色的”填空，只写缺失的词。",
+    "answers": [
+      "rot"
+    ],
+    "hint": "是交通信号灯上表示停的颜色。",
+    "explanation": "rot 在这里表示“红色的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_1580b2b55e175854",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-shopping"
+    ],
+    "prompt": "Ich zahle ___. Hier sind zehn Euro. 根据“用现金”填空，只写缺失的词。",
+    "answers": [
+      "bar"
+    ],
+    "hint": "对方递出现金来付钱。",
+    "explanation": "bar 在这里表示“用现金”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_2dcacf42b91a978c",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-study_work"
+    ],
+    "prompt": "Die Kinder gehen in die ___. (学校) 只填空格。",
+    "answers": [
+      "Schule"
+    ],
+    "hint": "孩子们在那里上课。",
+    "explanation": "die Schule 表示“学校”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_093911bcd8c7e18e",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-study_work"
+    ],
+    "prompt": "写出 Buch 的复数，不带冠词。 Im Regal stehen viele ___.",
+    "answers": [
+      "Bücher"
+    ],
+    "hint": "词干的元音变化，还要加一个常见的复数词尾。",
+    "explanation": "Buch 的复数 Bücher 既有变音，又加了 -er。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_a971745533906416",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-study_work"
+    ],
+    "prompt": "Hast du einen ___? Ich muss etwas schreiben. (泛指笔) 只填空格。",
+    "answers": [
+      "Stift"
+    ],
+    "hint": "它是用来写字的工具。",
+    "explanation": "der Stift 表示“笔”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_843394f73c03fde1",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-study_work"
+    ],
+    "prompt": "Frau Neumann ist meine ___. (女教师) 只填空格。",
+    "answers": [
+      "Lehrerin"
+    ],
+    "hint": "给学生上课的女性。",
+    "explanation": "die Lehrerin 表示“女教师”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_db2069566a0e9819",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-free_time"
+    ],
+    "prompt": "Im Sommer gehe ich im See ___. (游泳) 只填空格。",
+    "answers": [
+      "schwimmen"
+    ],
+    "hint": "填一个在水里进行的运动的动词原形。",
+    "explanation": "schwimmen 在这里表示“游泳”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_c6d00d507ffdfb85",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-free_time"
+    ],
+    "prompt": "Mia möchte ein Bild mit Wasserfarben ___. 根据“画画（用颜料）”填空，只写缺失的词。",
+    "answers": [
+      "malen"
+    ],
+    "hint": "填用颜料画画的动词原形。",
+    "explanation": "malen 在这里表示“画画（用颜料）”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_443d66aadc4dd797",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-free_time"
+    ],
+    "prompt": "Wir gehen heute in den ___. (公园) 只填空格。",
+    "answers": [
+      "Park"
+    ],
+    "hint": "城市里常有树木、长椅和步道的地方。",
+    "explanation": "der Park 表示“公园”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_8af9d71fa5de4927",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-free_time"
+    ],
+    "prompt": "Heute ist es ___. Wir brauchen eine Sonnenbrille. (阳光充足) 只填空格。",
+    "answers": [
+      "sonnig"
+    ],
+    "hint": "用一个形容词描述阳光充足的天气。",
+    "explanation": "sonnig 在这里表示“晴朗的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_0d51dd548d651503",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-body_health"
+    ],
+    "prompt": "Mein ___ tut weh. (头) 只填空格。",
+    "answers": [
+      "Kopf"
+    ],
+    "hint": "眼睛和耳朵都长在这个部位。",
+    "explanation": "der Kopf 表示“头”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_509f28ce63e1efb5",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-body_health"
+    ],
+    "prompt": "Mein ___ tut nach dem Essen weh. (肚子) 只填空格。",
+    "answers": [
+      "Bauch"
+    ],
+    "hint": "在胸部下面，是日常说的肚子。",
+    "explanation": "der Bauch 表示“肚子”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_5ba97831251aa2d6",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-body_health"
+    ],
+    "prompt": "Mein rechtes ___ tut beim Gehen weh. (腿) 只填空格。",
+    "answers": [
+      "Bein"
+    ],
+    "hint": "走路需要这个身体部位。",
+    "explanation": "das Bein 表示“腿”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_354abf2bcaf7e4e1",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-body_health"
+    ],
+    "prompt": "Ich bin ___. Ich bleibe heute im Bett. (生病的) 只填空格。",
+    "answers": [
+      "krank"
+    ],
+    "hint": "与 gesund 意思相反。",
+    "explanation": "krank 在这里表示“生病的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_45077818d44cb864",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-function"
+    ],
+    "prompt": "Ich kaufe Tomaten ___ Brot. (和) 只填空格。",
+    "answers": [
+      "und"
+    ],
+    "hint": "两个东西都买。",
+    "explanation": "und 在这里表示“和（连接两个词）”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_b4c42068c446f4d6",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-function"
+    ],
+    "prompt": "Ich bin schon ___. Wo bist du? (这里) 只填空格。",
+    "answers": [
+      "hier"
+    ],
+    "hint": "指说话人所在的地方。",
+    "explanation": "hier 在这里表示“这里”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_6d6b5245c5b1c314",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-function"
+    ],
+    "prompt": "Das Wasser ist ___ kalt. (非常) 只填空格。",
+    "answers": [
+      "sehr"
+    ],
+    "hint": "放在形容词前，加强程度。",
+    "explanation": "sehr 在这里表示“非常”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_4d116bde1d41d626",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-function"
+    ],
+    "prompt": "Der Garten ist ___, nicht klein. 根据“大的”填空，只写缺失的词。",
+    "answers": [
+      "groß"
+    ],
+    "hint": "与 klein 意思相反。",
+    "explanation": "groß 在这里表示“大的”。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_a4e001a886fe40cd",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-home"
+    ],
+    "prompt": "Im Schlafzimmer steht ein ___. (床，只填名词。)",
+    "answers": [
+      "Bett"
+    ],
+    "hint": "这个家具用来睡觉，是中性名词。",
+    "explanation": "床是 das Bett。题面已给出 ein，只填 Bett。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_e052b6cd706da2c3",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-food"
+    ],
+    "prompt": "Auf meinem Brot ist ___. (奶酪，只填名词。)",
+    "answers": [
+      "Käse"
+    ],
+    "hint": "这个阳性名词以 K 开头，含有变音字母。",
+    "explanation": "奶酪是 der Käse。名词首字母 K 大写。",
+    "source": "curated"
+  },
+  {
+    "id": "voc_f51aff8d50cceb81",
+    "mode": "vocabulary",
+    "level": "A1",
+    "curr_tag": [
+      "v-a1-mobility"
+    ],
+    "prompt": "Ich fahre mit dem ___ zur Schule. (公共汽车，只填名词。)",
+    "answers": [
+      "Bus"
+    ],
+    "hint": "这个交通工具有很多座位，单词以 B 开头。",
+    "explanation": "公共汽车是 der Bus。mit dem Bus 表示乘公共汽车。",
+    "source": "curated"
+  }
+]
