@@ -1,979 +1,979 @@
 [
   {
-    "id": "voc_1c9915e986453ba7",
+    "id": "voc_ef693a6545087eee",
     "day": 1,
     "correctness": "correct",
     "answer": "Geschenk",
     "hint_check": false
   },
   {
-    "id": "voc_2db0a6a3ab03742b",
+    "id": "voc_b2833b4fd4ada36c",
     "day": 1,
     "correctness": "correct",
     "answer": "Abteilung",
     "hint_check": false
   },
   {
-    "id": "voc_2d1a7ea6e57cc072",
+    "id": "voc_c0489224b6d389e6",
     "day": 1,
     "correctness": "correct",
     "answer": "absagen",
     "hint_check": false
   },
   {
-    "id": "voc_ec3360752358922c",
+    "id": "voc_9f32ace43cf6aacf",
     "day": 1,
     "correctness": "skipped",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_c4bb5d06269e5102",
+    "id": "voc_00bb0eaa9b3a6b5b",
     "day": 1,
     "correctness": "correct",
     "answer": "bestätigen",
     "hint_check": false
   },
   {
-    "id": "voc_05f109f5f48fa254",
+    "id": "voc_46f03a3ff8a307dd",
     "day": 1,
     "correctness": "correct",
     "answer": "Rezept",
     "hint_check": false
   },
   {
-    "id": "voc_9f39b1764fa7377a",
+    "id": "voc_b5f4b7418a0b060c",
     "day": 1,
     "correctness": "correct",
     "answer": "die Quittung",
     "hint_check": false
   },
   {
-    "id": "voc_3f47a70dcd9b73e4",
+    "id": "voc_5c15b7c58958751a",
     "day": 1,
     "correctness": "correct",
     "answer": "Ausstellung",
     "hint_check": false
   },
   {
-    "id": "voc_69c5c6017749bfdf",
+    "id": "voc_fb1e065e064e8de5",
     "day": 1,
     "correctness": "correct",
     "answer": "pünktlich",
     "hint_check": false
   },
   {
-    "id": "voc_78326521f499e0ba",
+    "id": "voc_cca0b73254113aeb",
     "day": 1,
     "correctness": "incorrect",
     "answer": "Student",
     "hint_check": false
   },
   {
-    "id": "voc_68b1b145d8fc934f",
+    "id": "voc_6fdc99fa7fb833e2",
     "day": 1,
     "correctness": "correct",
     "answer": "Nachbarin",
     "hint_check": false
   },
   {
-    "id": "voc_bb1a6fa5e9cb27ec",
+    "id": "voc_9a3ed089fb86784e",
     "day": 1,
     "correctness": "correct",
     "answer": "Gepäck",
     "hint_check": false
   },
   {
-    "id": "voc_9b9beb29b0dbcaad",
+    "id": "voc_d5aee0a981751adb",
     "day": 1,
     "correctness": "correct",
     "answer": "Anschluss",
     "hint_check": false
   },
   {
-    "id": "voc_57c39be468aa6021",
+    "id": "voc_4de229a77e3b438a",
     "day": 1,
     "correctness": "correct",
     "answer": "Einladung",
     "hint_check": false
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "day": 1,
     "correctness": "incorrect",
     "answer": "Nachbaren",
     "hint_check": false
   },
   {
-    "id": "voc_8dea7f6e978074a2",
+    "id": "voc_404f5d4ee213a518",
     "day": 1,
     "correctness": "correct",
     "answer": "Anmeldung",
     "hint_check": false
   },
   {
-    "id": "voc_59ff8e2ed2740225",
+    "id": "voc_14ea04469ba939c7",
     "day": 1,
     "correctness": "correct",
     "answer": "recyceln",
     "hint_check": false
   },
   {
-    "id": "voc_dfe3e225c93ea157",
+    "id": "voc_4cebc865ee2c41ad",
     "day": 1,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_0a50393254e57934",
+    "id": "voc_02d28d5c072b525b",
     "day": 1,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_13dc2827805e5996",
+    "id": "voc_5599d960a321e2fb",
     "day": 1,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_78326521f499e0ba",
+    "id": "voc_cca0b73254113aeb",
     "day": 2,
     "correctness": "correct",
     "answer": "Studenten",
     "hint_check": false
   },
   {
-    "id": "voc_13dc2827805e5996",
+    "id": "voc_5599d960a321e2fb",
     "day": 2,
     "correctness": "correct",
     "answer": "umsteigen",
     "hint_check": false
   },
   {
-    "id": "voc_3f47a70dcd9b73e4",
+    "id": "voc_5c15b7c58958751a",
     "day": 2,
     "correctness": "correct",
     "answer": "Ausstellung",
     "hint_check": false
   },
   {
-    "id": "voc_5961e767c85d2be8",
+    "id": "voc_a382d64e843d67ba",
     "day": 2,
     "correctness": "correct",
     "answer": "stornieren",
     "hint_check": false
   },
   {
-    "id": "voc_ec3360752358922c",
+    "id": "voc_9f32ace43cf6aacf",
     "day": 2,
     "correctness": "correct",
     "answer": "Tablette",
     "hint_check": false
   },
   {
-    "id": "voc_04ba8bbdb7800ded",
+    "id": "voc_2c4f142a8722fbbf",
     "day": 2,
     "correctness": "correct",
     "answer": "Portion",
     "hint_check": false
   },
   {
-    "id": "voc_bb1a6fa5e9cb27ec",
+    "id": "voc_9a3ed089fb86784e",
     "day": 2,
     "correctness": "correct",
     "answer": "Gepäck",
     "hint_check": false
   },
   {
-    "id": "voc_526c4336c0c9b4f9",
+    "id": "voc_33ffc1f71ae032a2",
     "day": 2,
     "correctness": "correct",
     "answer": "Trotzdem",
     "hint_check": false
   },
   {
-    "id": "voc_1ed4466408c08ce4",
+    "id": "voc_fd91db6efb6e088a",
     "day": 2,
     "correctness": "incorrect",
     "answer": "zuruckgeben",
     "hint_check": true
   },
   {
-    "id": "voc_68b1b145d8fc934f",
+    "id": "voc_6fdc99fa7fb833e2",
     "day": 2,
     "correctness": "correct",
     "answer": "Nachbarin",
     "hint_check": false
   },
   {
-    "id": "voc_9f39b1764fa7377a",
+    "id": "voc_b5f4b7418a0b060c",
     "day": 2,
     "correctness": "incorrect",
     "answer": "der Quittung",
     "hint_check": false
   },
   {
-    "id": "voc_eb4e8fd19869d9fa",
+    "id": "voc_c17044c73d760950",
     "day": 2,
     "correctness": "correct",
     "answer": "vorziehen",
     "hint_check": false
   },
   {
-    "id": "voc_69230ad7fd622093",
+    "id": "voc_ca968437d4c289da",
     "day": 2,
     "correctness": "correct",
     "answer": "Umtausch",
     "hint_check": false
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "day": 2,
     "correctness": "correct",
     "answer": "Nachbarn",
     "hint_check": false
   },
   {
-    "id": "voc_b24fed175afbbcca",
+    "id": "voc_00a44c4ab527f93d",
     "day": 2,
     "correctness": "correct",
     "answer": "verschieben",
     "hint_check": false
   },
   {
-    "id": "voc_9b9beb29b0dbcaad",
+    "id": "voc_d5aee0a981751adb",
     "day": 2,
     "correctness": "skipped",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_8dea7f6e978074a2",
+    "id": "voc_404f5d4ee213a518",
     "day": 2,
     "correctness": "correct",
     "answer": "Anmeldung",
     "hint_check": false
   },
   {
-    "id": "voc_2d1a7ea6e57cc072",
+    "id": "voc_c0489224b6d389e6",
     "day": 2,
     "correctness": "correct",
     "answer": "absagen",
     "hint_check": false
   },
   {
-    "id": "voc_8e7c4a794fbd8dca",
+    "id": "voc_335c32de53043d05",
     "day": 2,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_d4235ad198992835",
+    "id": "voc_0478c5615247cf32",
     "day": 2,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_ec3360752358922c",
+    "id": "voc_9f32ace43cf6aacf",
     "day": 3,
     "correctness": "correct",
     "answer": "Tablette",
     "hint_check": false
   },
   {
-    "id": "voc_1ed4466408c08ce4",
+    "id": "voc_fd91db6efb6e088a",
     "day": 3,
     "correctness": "correct",
     "answer": "zurückgeben",
     "hint_check": false
   },
   {
-    "id": "voc_a89fa577546dd56d",
+    "id": "voc_353412603effbf0c",
     "day": 3,
     "correctness": "correct",
     "answer": "Schälen",
     "hint_check": false
   },
   {
-    "id": "voc_86f87443b2bb8bc3",
+    "id": "voc_164b8248c1c02db2",
     "day": 3,
     "correctness": "correct",
     "answer": "Zeugnis",
     "hint_check": false
   },
   {
-    "id": "voc_f29526de8549bc72",
+    "id": "voc_17cc4eecda09395d",
     "day": 3,
     "correctness": "correct",
     "answer": "Prüfung",
     "hint_check": false
   },
   {
-    "id": "voc_985e5fc1fe5a6379",
+    "id": "voc_95a5c8d6184ecc26",
     "day": 3,
     "correctness": "correct",
     "answer": "Husten",
     "hint_check": false
   },
   {
-    "id": "voc_9b9beb29b0dbcaad",
+    "id": "voc_d5aee0a981751adb",
     "day": 3,
     "correctness": "correct",
     "answer": "Anschluss",
     "hint_check": false
   },
   {
-    "id": "voc_81fe4be8c209ec53",
+    "id": "voc_65905f7c6c656ac8",
     "day": 3,
     "correctness": "correct",
     "answer": "besichtigen",
     "hint_check": false
   },
   {
-    "id": "voc_78326521f499e0ba",
+    "id": "voc_cca0b73254113aeb",
     "day": 3,
     "correctness": "incorrect",
     "answer": "Student",
     "hint_check": false
   },
   {
-    "id": "voc_ec20e9f7b7fa2089",
+    "id": "voc_5286b0c3f851dc52",
     "day": 3,
     "correctness": "correct",
     "answer": "Vorteil",
     "hint_check": false
   },
   {
-    "id": "voc_13dc2827805e5996",
+    "id": "voc_5599d960a321e2fb",
     "day": 3,
     "correctness": "skipped",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_9f39b1764fa7377a",
+    "id": "voc_b5f4b7418a0b060c",
     "day": 3,
     "correctness": "correct",
     "answer": "die Quittung",
     "hint_check": false
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "day": 3,
     "correctness": "correct",
     "answer": "Nachbarn",
     "hint_check": false
   },
   {
-    "id": "voc_af96decc813eee3d",
+    "id": "voc_4476c0128e70565f",
     "day": 3,
     "correctness": "correct",
     "answer": "vegetarisch",
     "hint_check": false
   },
   {
-    "id": "voc_bb1a6fa5e9cb27ec",
+    "id": "voc_9a3ed089fb86784e",
     "day": 3,
     "correctness": "correct",
     "answer": "Gepäck",
     "hint_check": false
   },
   {
-    "id": "voc_b24fed175afbbcca",
+    "id": "voc_00a44c4ab527f93d",
     "day": 3,
     "correctness": "correct",
     "answer": "verschieben",
     "hint_check": false
   },
   {
-    "id": "voc_5961e767c85d2be8",
+    "id": "voc_a382d64e843d67ba",
     "day": 3,
     "correctness": "incorrect",
     "answer": "stornierren",
     "hint_check": true
   },
   {
-    "id": "voc_bd8a46836cb44f0d",
+    "id": "voc_cd80083be8a365dd",
     "day": 3,
     "correctness": "correct",
     "answer": "Schicht",
     "hint_check": false
   },
   {
-    "id": "voc_ab66b2904957cbfe",
+    "id": "voc_bfe6f63556d2d24b",
     "day": 3,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_0bc8e2acf827ef38",
+    "id": "voc_0d10066403402d9a",
     "day": 3,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_b6deb6161660f4bb",
+    "id": "voc_e26900f7c220caf8",
     "day": 4,
     "correctness": "incorrect",
     "answer": "Kontto",
     "hint_check": true
   },
   {
-    "id": "voc_9b9beb29b0dbcaad",
+    "id": "voc_d5aee0a981751adb",
     "day": 4,
     "correctness": "correct",
     "answer": "Anschluss",
     "hint_check": false
   },
   {
-    "id": "voc_af96decc813eee3d",
+    "id": "voc_4476c0128e70565f",
     "day": 4,
     "correctness": "correct",
     "answer": "vegetarisch",
     "hint_check": false
   },
   {
-    "id": "voc_2db0a6a3ab03742b",
+    "id": "voc_b2833b4fd4ada36c",
     "day": 4,
     "correctness": "correct",
     "answer": "Abteilung",
     "hint_check": false
   },
   {
-    "id": "voc_86f87443b2bb8bc3",
+    "id": "voc_164b8248c1c02db2",
     "day": 4,
     "correctness": "correct",
     "answer": "Zeugnis",
     "hint_check": false
   },
   {
-    "id": "voc_81fe4be8c209ec53",
+    "id": "voc_65905f7c6c656ac8",
     "day": 4,
     "correctness": "correct",
     "answer": "besichtigen",
     "hint_check": false
   },
   {
-    "id": "voc_ab66b2904957cbfe",
+    "id": "voc_bfe6f63556d2d24b",
     "day": 4,
     "correctness": "correct",
     "answer": "Esslöffel",
     "hint_check": false
   },
   {
-    "id": "voc_985e5fc1fe5a6379",
+    "id": "voc_95a5c8d6184ecc26",
     "day": 4,
     "correctness": "correct",
     "answer": "Husten",
     "hint_check": false
   },
   {
-    "id": "voc_f29526de8549bc72",
+    "id": "voc_17cc4eecda09395d",
     "day": 4,
     "correctness": "correct",
     "answer": "Prüfung",
     "hint_check": false
   },
   {
-    "id": "voc_20f97c9cb7d43737",
+    "id": "voc_3630e2fbf8e505ab",
     "day": 4,
     "correctness": "correct",
     "answer": "Praxis",
     "hint_check": false
   },
   {
-    "id": "voc_13dc2827805e5996",
+    "id": "voc_5599d960a321e2fb",
     "day": 4,
     "correctness": "correct",
     "answer": "umsteigen",
     "hint_check": false
   },
   {
-    "id": "voc_7f4376d50b99162f",
+    "id": "voc_cad291bb511a8cb7",
     "day": 4,
     "correctness": "correct",
     "answer": "bestehen",
     "hint_check": false
   },
   {
-    "id": "voc_5b6ca7630e6aba91",
+    "id": "voc_9e7a4240e96e26ba",
     "day": 4,
     "correctness": "skipped",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_5961e767c85d2be8",
+    "id": "voc_a382d64e843d67ba",
     "day": 4,
     "correctness": "correct",
     "answer": "stornieren",
     "hint_check": false
   },
   {
-    "id": "voc_dfe3e225c93ea157",
+    "id": "voc_4cebc865ee2c41ad",
     "day": 4,
     "correctness": "correct",
     "answer": "Garantie",
     "hint_check": false
   },
   {
-    "id": "voc_19d77bcd90ce2e07",
+    "id": "voc_2d11b16fe9f6ced6",
     "day": 4,
     "correctness": "incorrect",
     "answer": "Unterlage",
     "hint_check": false
   },
   {
-    "id": "voc_78326521f499e0ba",
+    "id": "voc_cca0b73254113aeb",
     "day": 4,
     "correctness": "correct",
     "answer": "Studenten",
     "hint_check": false
   },
   {
-    "id": "voc_b2f4b2d21b082489",
+    "id": "voc_8e01eca83358f16f",
     "day": 4,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_0bc8e2acf827ef38",
+    "id": "voc_0d10066403402d9a",
     "day": 4,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_23e1e94fb5d8f73e",
+    "id": "voc_05273110ab1445d5",
     "day": 4,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_aa056762762e9d9c",
+    "id": "voc_2a3d1435c94369ca",
     "day": 5,
     "correctness": "correct",
     "answer": "Fieber",
     "hint_check": false
   },
   {
-    "id": "voc_78326521f499e0ba",
+    "id": "voc_cca0b73254113aeb",
     "day": 5,
     "correctness": "correct",
     "answer": "Studenten",
     "hint_check": false
   },
   {
-    "id": "voc_5b6ca7630e6aba91",
+    "id": "voc_9e7a4240e96e26ba",
     "day": 5,
     "correctness": "correct",
     "answer": "spätestens",
     "hint_check": false
   },
   {
-    "id": "voc_9a86323b37434faf",
+    "id": "voc_2395edf565170884",
     "day": 5,
     "correctness": "correct",
     "answer": "Klingel",
     "hint_check": false
   },
   {
-    "id": "voc_dfe3e225c93ea157",
+    "id": "voc_4cebc865ee2c41ad",
     "day": 5,
     "correctness": "correct",
     "answer": "Garantie",
     "hint_check": false
   },
   {
-    "id": "voc_985e5fc1fe5a6379",
+    "id": "voc_95a5c8d6184ecc26",
     "day": 5,
     "correctness": "correct",
     "answer": "Husten",
     "hint_check": false
   },
   {
-    "id": "voc_19d77bcd90ce2e07",
+    "id": "voc_2d11b16fe9f6ced6",
     "day": 5,
     "correctness": "correct",
     "answer": "Unterlagen",
     "hint_check": false
   },
   {
-    "id": "voc_2d794b515ed2dc87",
+    "id": "voc_5613c2c125085c96",
     "day": 5,
     "correctness": "correct",
     "answer": "Veranstaltung",
     "hint_check": false
   },
   {
-    "id": "voc_d4235ad198992835",
+    "id": "voc_0478c5615247cf32",
     "day": 5,
     "correctness": "correct",
     "answer": "Miete",
     "hint_check": false
   },
   {
-    "id": "voc_f772bb8e317cbf50",
+    "id": "voc_71bb5e7d76eb3aeb",
     "day": 5,
     "correctness": "correct",
     "answer": "Wald",
     "hint_check": false
   },
   {
-    "id": "voc_2db0a6a3ab03742b",
+    "id": "voc_b2833b4fd4ada36c",
     "day": 5,
     "correctness": "correct",
     "answer": "Abteilung",
     "hint_check": false
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "day": 5,
     "correctness": "incorrect",
     "answer": "Nachbare",
     "hint_check": false
   },
   {
-    "id": "voc_20f97c9cb7d43737",
+    "id": "voc_3630e2fbf8e505ab",
     "day": 5,
     "correctness": "correct",
     "answer": "Praxis",
     "hint_check": false
   },
   {
-    "id": "voc_0bc8e2acf827ef38",
+    "id": "voc_0d10066403402d9a",
     "day": 5,
     "correctness": "correct",
     "answer": "vergleichen",
     "hint_check": false
   },
   {
-    "id": "voc_ab66b2904957cbfe",
+    "id": "voc_bfe6f63556d2d24b",
     "day": 5,
     "correctness": "correct",
     "answer": "Esslöffel",
     "hint_check": false
   },
   {
-    "id": "voc_9adc350971fb959c",
+    "id": "voc_3bd09f4707f46952",
     "day": 5,
     "correctness": "correct",
     "answer": "gratulieren",
     "hint_check": false
   },
   {
-    "id": "voc_afd55864db58679b",
+    "id": "voc_86b8d7334f153f22",
     "day": 5,
     "correctness": "correct",
     "answer": "Deshalb",
     "hint_check": false
   },
   {
-    "id": "voc_b6deb6161660f4bb",
+    "id": "voc_e26900f7c220caf8",
     "day": 5,
     "correctness": "correct",
     "answer": "Konto",
     "hint_check": false
   },
   {
-    "id": "voc_2eb3ddccbe6dff34",
+    "id": "voc_4b1dc2cecc2f19ad",
     "day": 5,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_f9c0ac26f6254fbb",
+    "id": "voc_dca48cae414f124b",
     "day": 5,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_833567aef036e29e",
+    "id": "voc_b149f13f7b9e3339",
     "day": 6,
     "correctness": "correct",
     "answer": "schwindlig",
     "hint_check": false
   },
   {
-    "id": "voc_c4bb5d06269e5102",
+    "id": "voc_00bb0eaa9b3a6b5b",
     "day": 6,
     "correctness": "incorrect",
     "answer": "bestatigen",
     "hint_check": true
   },
   {
-    "id": "voc_7eb5e07a79907d4e",
+    "id": "voc_e98175b1588a0c0f",
     "day": 6,
     "correctness": "correct",
     "answer": "ausdrucken",
     "hint_check": false
   },
   {
-    "id": "voc_19d77bcd90ce2e07",
+    "id": "voc_2d11b16fe9f6ced6",
     "day": 6,
     "correctness": "correct",
     "answer": "Unterlagen",
     "hint_check": false
   },
   {
-    "id": "voc_20f97c9cb7d43737",
+    "id": "voc_3630e2fbf8e505ab",
     "day": 6,
     "correctness": "correct",
     "answer": "Praxis",
     "hint_check": false
   },
   {
-    "id": "voc_5b6ca7630e6aba91",
+    "id": "voc_9e7a4240e96e26ba",
     "day": 6,
     "correctness": "correct",
     "answer": "spätestens",
     "hint_check": false
   },
   {
-    "id": "voc_23e1e94fb5d8f73e",
+    "id": "voc_05273110ab1445d5",
     "day": 6,
     "correctness": "correct",
     "answer": "bevorzugen",
     "hint_check": false
   },
   {
-    "id": "voc_dfe3e225c93ea157",
+    "id": "voc_4cebc865ee2c41ad",
     "day": 6,
     "correctness": "correct",
     "answer": "Garantie",
     "hint_check": false
   },
   {
-    "id": "voc_f772bb8e317cbf50",
+    "id": "voc_71bb5e7d76eb3aeb",
     "day": 6,
     "correctness": "correct",
     "answer": "Wald",
     "hint_check": false
   },
   {
-    "id": "voc_876e8a578ec034da",
+    "id": "voc_c107b09ecaa648eb",
     "day": 6,
     "correctness": "correct",
     "answer": "Besprechung",
     "hint_check": false
   },
   {
-    "id": "voc_8e7c4a794fbd8dca",
+    "id": "voc_335c32de53043d05",
     "day": 6,
     "correctness": "correct",
     "answer": "erstatten",
     "hint_check": false
   },
   {
-    "id": "voc_2d794b515ed2dc87",
+    "id": "voc_5613c2c125085c96",
     "day": 6,
     "correctness": "correct",
     "answer": "Veranstaltung",
     "hint_check": false
   },
   {
-    "id": "voc_57415a254e637e61",
+    "id": "voc_764e2876094bde5a",
     "day": 6,
     "correctness": "correct",
     "answer": "Nebenkosten",
     "hint_check": false
   },
   {
-    "id": "voc_985e5fc1fe5a6379",
+    "id": "voc_95a5c8d6184ecc26",
     "day": 6,
     "correctness": "skipped",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "day": 6,
     "correctness": "correct",
     "answer": "Nachbarn",
     "hint_check": false
   },
   {
-    "id": "voc_36474b83220f4b76",
+    "id": "voc_8d2aa7563a306de4",
     "day": 6,
     "correctness": "incorrect",
     "answer": "trennt",
     "hint_check": false
   },
   {
-    "id": "voc_65071453d910252c",
+    "id": "voc_23bdf611995522c7",
     "day": 6,
     "correctness": "correct",
     "answer": "erleben",
     "hint_check": false
   },
   {
-    "id": "voc_9f39b1764fa7377a",
+    "id": "voc_b5f4b7418a0b060c",
     "day": 6,
     "correctness": "correct",
     "answer": "die Quittung",
     "hint_check": false
   },
   {
-    "id": "voc_1c5f6c758f6a9761",
+    "id": "voc_88d794aa4ed994b8",
     "day": 6,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_2eb3ddccbe6dff34",
+    "id": "voc_4b1dc2cecc2f19ad",
     "day": 6,
     "correctness": "unseen",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_985e5fc1fe5a6379",
+    "id": "voc_95a5c8d6184ecc26",
     "day": 7,
     "correctness": "correct",
     "answer": "Husten",
     "hint_check": false
   },
   {
-    "id": "voc_5b6ca7630e6aba91",
+    "id": "voc_9e7a4240e96e26ba",
     "day": 7,
     "correctness": "correct",
     "answer": "spätestens",
     "hint_check": false
   },
   {
-    "id": "voc_b2f4b2d21b082489",
+    "id": "voc_8e01eca83358f16f",
     "day": 7,
     "correctness": "incorrect",
     "answer": "Überweisüng",
     "hint_check": false
   },
   {
-    "id": "voc_dfe3e225c93ea157",
+    "id": "voc_4cebc865ee2c41ad",
     "day": 7,
     "correctness": "correct",
     "answer": "Garantie",
     "hint_check": false
   },
   {
-    "id": "voc_65071453d910252c",
+    "id": "voc_23bdf611995522c7",
     "day": 7,
     "correctness": "correct",
     "answer": "erleben",
     "hint_check": false
   },
   {
-    "id": "voc_0a50393254e57934",
+    "id": "voc_02d28d5c072b525b",
     "day": 7,
     "correctness": "correct",
     "answer": "Aufzug",
     "hint_check": false
   },
   {
-    "id": "voc_36474b83220f4b76",
+    "id": "voc_8d2aa7563a306de4",
     "day": 7,
     "correctness": "correct",
     "answer": "trennen",
     "hint_check": false
   },
   {
-    "id": "voc_e3f5e33105a38ba1",
+    "id": "voc_d2752eb6dea83d84",
     "day": 7,
     "correctness": "correct",
     "answer": "weiterleiten",
     "hint_check": false
   },
   {
-    "id": "voc_4b145a8a35ab8231",
+    "id": "voc_a32b04d2dcbe00ab",
     "day": 7,
     "correctness": "correct",
     "answer": "Verspätung",
     "hint_check": false
   },
   {
-    "id": "voc_40cdd421e9f6a7f6",
+    "id": "voc_dc33d17631b226b1",
     "day": 7,
     "correctness": "correct",
     "answer": "Erdgeschoss",
     "hint_check": false
   },
   {
-    "id": "voc_8e7c4a794fbd8dca",
+    "id": "voc_335c32de53043d05",
     "day": 7,
     "correctness": "correct",
     "answer": "erstatten",
     "hint_check": false
   },
   {
-    "id": "voc_17b48a1c8739410f",
+    "id": "voc_b673e78ff2589aba",
     "day": 7,
     "correctness": "skipped",
     "answer": "",
     "hint_check": false
   },
   {
-    "id": "voc_23e1e94fb5d8f73e",
+    "id": "voc_05273110ab1445d5",
     "day": 7,
     "correctness": "incorrect",
     "answer": "bevorzogen",
     "hint_check": true
   },
   {
-    "id": "voc_2eb3ddccbe6dff34",
+    "id": "voc_4b1dc2cecc2f19ad",
     "day": 7,
     "correctness": "correct",
     "answer": "Abfahrt",
     "hint_check": false
   },
   {
-    "id": "voc_c4bb5d06269e5102",
+    "id": "voc_00bb0eaa9b3a6b5b",
     "day": 7,
     "correctness": "correct",
     "answer": "bestätigen",
     "hint_check": false
   },
   {
-    "id": "voc_1c5f6c758f6a9761",
+    "id": "voc_88d794aa4ed994b8",
     "day": 7,
     "correctness": "correct",
     "answer": "gemeinsam",
     "hint_check": false
   },
   {
-    "id": "voc_fc4030e452d09766",
+    "id": "voc_5e60130b8b29645a",
     "day": 7,
     "correctness": "correct",
     "answer": "Ausweis",
     "hint_check": false
   },
   {
-    "id": "voc_876e8a578ec034da",
+    "id": "voc_c107b09ecaa648eb",
     "day": 7,
     "correctness": "correct",
     "answer": "Besprechung",
     "hint_check": false
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "day": 7,
     "correctness": "correct",
     "answer": "Nachbarn",
     "hint_check": false
   },
   {
-    "id": "voc_7991f609fbc79238",
+    "id": "voc_4d0ae8086a0fc6fd",
     "day": 7,
     "correctness": "correct",
     "answer": "Lieferung",

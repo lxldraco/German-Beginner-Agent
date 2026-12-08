@@ -1,1143 +1,1143 @@
 [
   {
-    "id": "voc_68b1b145d8fc934f",
+    "id": "voc_6fdc99fa7fb833e2",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-social"
     ],
-    "prompt": "Meine ___ wohnt direkt neben mir. (女邻居) 只填空格。",
+    "prompt": "Meine ___ wohnt direkt neben mir. (female neighbor) Fill in the blank.",
     "answers": [
       "Nachbarin"
     ],
-    "hint": "居住得很近的女性。",
-    "explanation": "die Nachbarin 表示“女邻居”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "She lives right next door.",
+    "explanation": "die Nachbarin means ‘female neighbor.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_57c39be468aa6021",
+    "id": "voc_4de229a77e3b438a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-social"
     ],
-    "prompt": "Danke für die ___ zu deiner Feier! (邀请) 只填空格。",
+    "prompt": "Danke für die ___ zu deiner Feier! (invitation) Fill in the blank.",
     "answers": [
       "Einladung"
     ],
-    "hint": "收到后就知道有人请你参加活动。",
-    "explanation": "die Einladung 表示“邀请”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "This lets you know someone would like you to attend an event.",
+    "explanation": "die Einladung means ‘invitation.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_1c9915e986453ba7",
+    "id": "voc_ef693a6545087eee",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-social"
     ],
-    "prompt": "Zum Geburtstag bekommt Leo ein ___. (礼物) 只填空格。",
+    "prompt": "Zum Geburtstag bekommt Leo ein ___. (gift) Fill in the blank.",
     "answers": [
       "Geschenk"
     ],
-    "hint": "通常在生日时送给别人。",
-    "explanation": "das Geschenk 表示“礼物”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "You often give one to someone on their birthday.",
+    "explanation": "das Geschenk means ‘gift.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_9adc350971fb959c",
+    "id": "voc_3bd09f4707f46952",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-social"
     ],
-    "prompt": "Ich möchte dir zum Abschluss ___. (祝贺) 只填空格。",
+    "prompt": "Ich möchte dir zum Abschluss ___. (to congratulate) Fill in the blank.",
     "answers": [
       "gratulieren"
     ],
-    "hint": "适合表达对他人好消息的祝贺，填动词原形。",
-    "explanation": "gratulieren 在这里表示“祝贺”。",
+    "hint": "Use the infinitive of the verb for celebrating someone else's good news.",
+    "explanation": "gratulieren means ‘to congratulate’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_1c5f6c758f6a9761",
+    "id": "voc_88d794aa4ed994b8",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-social"
     ],
-    "prompt": "Wir feiern ___, nicht jeder für sich. (共同地，g 开头) 只填空格。",
+    "prompt": "Wir feiern ___, nicht jeder für sich. (together, starts with g) Fill in the blank.",
     "answers": [
       "gemeinsam"
     ],
-    "hint": "强调大家一起做一件事。",
-    "explanation": "gemeinsam 在这里表示“一起，共同地”。",
+    "hint": "Everyone does the same thing together.",
+    "explanation": "gemeinsam means ‘together’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_b24fed175afbbcca",
+    "id": "voc_00a44c4ab527f93d",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Können wir den Termin auf Freitag ___? (改期) 只填空格。",
+    "prompt": "Können wir den Termin auf Freitag ___? (to reschedule) Fill in the blank.",
     "answers": [
       "verschieben"
     ],
-    "hint": "仍保留预约，但换一天。",
-    "explanation": "verschieben 在这里表示“改期，挪动时间”。",
+    "hint": "The appointment stays in place and moves to another day.",
+    "explanation": "verschieben means ‘to reschedule’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_2d1a7ea6e57cc072",
+    "id": "voc_c0489224b6d389e6",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Die Band ist krank und muss das Konzert ___. Es findet nicht statt. 根据“取消”填空，只写缺失的词。",
+    "prompt": "Die Band ist krank und muss das Konzert ___. Es findet nicht statt. (to cancel) Fill in the blank.",
     "answers": [
       "absagen"
     ],
-    "hint": "填动词原形，表示活动取消。",
-    "explanation": "absagen 在这里表示“取消”。",
+    "hint": "Use the infinitive for calling off an event.",
+    "explanation": "absagen means ‘to cancel’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_69c5c6017749bfdf",
+    "id": "voc_fb1e065e064e8de5",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Sei bitte ___ um neun da. (准时) 只填空格。",
+    "prompt": "Sei bitte ___ um neun da. (on time) Fill in the blank.",
     "answers": [
       "pünktlich"
     ],
-    "hint": "按约定的时间到达。",
-    "explanation": "pünktlich 在这里表示“准时的、准时地”。",
+    "hint": "You arrive at the agreed time.",
+    "explanation": "pünktlich means ‘on time’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_5b6ca7630e6aba91",
+    "id": "voc_9e7a4240e96e26ba",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Schicken Sie uns das Formular ___ bis Donnerstag. (最迟) 只填空格。",
+    "prompt": "Schicken Sie uns das Formular ___ bis Donnerstag. (at the latest) Fill in the blank.",
     "answers": [
       "spätestens"
     ],
-    "hint": "说明截止时间。",
-    "explanation": "spätestens 在这里表示“最迟”。",
+    "hint": "This word marks the deadline.",
+    "explanation": "spätestens means ‘at the latest’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_d4235ad198992835",
+    "id": "voc_0478c5615247cf32",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Die ___ für die Wohnung beträgt 800 Euro im Monat. 根据“租金”填空，只写缺失的词。",
+    "prompt": "Die ___ für die Wohnung beträgt 800 Euro im Monat. (rent) Fill in the blank.",
     "answers": [
       "Miete"
     ],
-    "hint": "租住房屋通常每月支付的费用。",
-    "explanation": "die Miete 表示“租金”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Tenants usually pay this amount every month.",
+    "explanation": "die Miete means ‘rent.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_40cdd421e9f6a7f6",
+    "id": "voc_dc33d17631b226b1",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Die Wohnung liegt im ___, direkt auf Straßenhöhe. 根据“地面层”填空，只写缺失的词。",
+    "prompt": "Die Wohnung liegt im ___, direkt auf Straßenhöhe. (ground floor) Fill in the blank.",
     "answers": [
       "Erdgeschoss"
     ],
-    "hint": "进楼后不用走楼梯就能到的楼层。",
-    "explanation": "das Erdgeschoss 表示“地面层”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "You can reach this floor from the street without taking the stairs.",
+    "explanation": "das Erdgeschoss means ‘ground floor.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_81fe4be8c209ec53",
+    "id": "voc_65905f7c6c656ac8",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Wir möchten die Wohnung vor der Entscheidung ___. (实地看房) 只填空格。",
+    "prompt": "Wir möchten die Wohnung vor der Entscheidung ___. (to view a property) Fill in the blank.",
     "answers": [
       "besichtigen"
     ],
-    "hint": "填正式预约看房时常用的动词原形。",
-    "explanation": "besichtigen 在这里表示“参观、实地看房”。",
+    "hint": "Use the infinitive you would hear when arranging a viewing.",
+    "explanation": "besichtigen means ‘to view a property’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_9a86323b37434faf",
+    "id": "voc_2395edf565170884",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Die ___ neben der Haustür ist kaputt. Bitte klopfen Sie. (门铃) 只填空格。",
+    "prompt": "Die ___ neben der Haustür ist kaputt. Bitte klopfen Sie. (doorbell) Fill in the blank.",
     "answers": [
       "Klingel"
     ],
-    "hint": "按它通常能通知屋里的人。",
-    "explanation": "die Klingel 表示“门铃”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Pressing it normally alerts the people inside.",
+    "explanation": "die Klingel means ‘doorbell.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_9b9beb29b0dbcaad",
+    "id": "voc_d5aee0a981751adb",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Der erste Zug kam zu spät. Ich habe den ___ verpasst. (接驳班次) 只填空格。",
+    "prompt": "Der erste Zug kam zu spät. Ich habe den ___ verpasst. (connection) Fill in the blank.",
     "answers": [
       "Anschluss"
     ],
-    "hint": "换乘时要赶上的下一班车。",
-    "explanation": "der Anschluss 表示“接驳班次”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Think of the next service you need to catch.",
+    "explanation": "der Anschluss means ‘connection.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_4b145a8a35ab8231",
+    "id": "voc_a32b04d2dcbe00ab",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Der Zug hat zehn Minuten ___. (晚点) 只填空格。",
+    "prompt": "Der Zug hat zehn Minuten ___. (delay) Fill in the blank.",
     "answers": [
       "Verspätung"
     ],
-    "hint": "指比时刻表晚了多少。",
-    "explanation": "die Verspätung 表示“晚点”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "It tells you how far behind schedule the train is.",
+    "explanation": "die Verspätung means ‘delay.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_13dc2827805e5996",
+    "id": "voc_5599d960a321e2fb",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Von hier fahren wir bis Köln. Dort müssen wir ___. (换乘) 只填空格。",
+    "prompt": "Von hier fahren wir bis Köln. Dort müssen wir ___. (to change trains) Fill in the blank.",
     "answers": [
       "umsteigen"
     ],
-    "hint": "填从一趟车换到另一趟车的动词原形。",
-    "explanation": "umsteigen 在这里表示“换乘”。",
+    "hint": "Use the infinitive for switching from one service to another.",
+    "explanation": "umsteigen means ‘to change trains’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_bb1a6fa5e9cb27ec",
+    "id": "voc_9a3ed089fb86784e",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Wo kann ich mein ___ bis zur Abfahrt lassen? (行李总称) 只填空格。",
+    "prompt": "Wo kann ich mein ___ bis zur Abfahrt lassen? (luggage) Fill in the blank.",
     "answers": [
       "Gepäck"
     ],
-    "hint": "用一个集合名词指随身带的箱包等物品。",
-    "explanation": "das Gepäck 表示“行李的总称”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Use a collective noun for the bags you take on a trip.",
+    "explanation": "das Gepäck means ‘luggage.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_17b48a1c8739410f",
+    "id": "voc_b673e78ff2589aba",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-meals"
     ],
-    "prompt": "Das Rezept nennt für die Soße nur eine ___: Tomaten. 根据“食材、配料”填空，只写缺失的词。",
+    "prompt": "Das Rezept nennt für die Soße nur eine ___: Tomaten. (ingredient) Fill in the blank.",
     "answers": [
       "Zutat"
     ],
-    "hint": "指做一道菜所用的一种材料。",
-    "explanation": "die Zutat 表示“食材、配料”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "This is one item that goes into a dish.",
+    "explanation": "die Zutat means ‘ingredient.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_05f109f5f48fa254",
+    "id": "voc_46f03a3ff8a307dd",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-meals"
     ],
-    "prompt": "Im ___ steht, wie lange der Kuchen backen muss. (食谱) 只填空格。",
+    "prompt": "Im ___ steht, wie lange der Kuchen backen muss. (recipe) Fill in the blank.",
     "answers": [
       "Rezept"
     ],
-    "hint": "里面通常列出配料和做法。",
-    "explanation": "das Rezept 表示“食谱”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "It usually lists the ingredients and cooking instructions.",
+    "explanation": "das Rezept means ‘recipe.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_04ba8bbdb7800ded",
+    "id": "voc_2c4f142a8722fbbf",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-meals"
     ],
-    "prompt": "Für mich bitte eine kleine ___ Reis. (份量单位) 只填空格。",
+    "prompt": "Für mich bitte eine kleine ___ Reis. (serving) Fill in the blank.",
     "answers": [
       "Portion"
     ],
-    "hint": "餐馆可按这个单位提供食物。",
-    "explanation": "die Portion 表示“一人份”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "A restaurant can serve food in this unit.",
+    "explanation": "die Portion means ‘serving.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_af96decc813eee3d",
+    "id": "voc_4476c0128e70565f",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-meals"
     ],
-    "prompt": "Das Gericht ist ___: Es enthält weder Fleisch noch Fisch. 根据“素食的”填空，只写缺失的词。",
+    "prompt": "Das Gericht ist ___: Es enthält weder Fleisch noch Fisch. (vegetarian) Fill in the blank.",
     "answers": [
       "vegetarisch"
     ],
-    "hint": "填表示不含肉和鱼的饮食形容词。",
-    "explanation": "vegetarisch 在这里表示“素食的”。",
+    "hint": "Use an adjective for food that contains neither meat nor fish.",
+    "explanation": "vegetarisch means ‘vegetarian’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_9f39b1764fa7377a",
+    "id": "voc_b5f4b7418a0b060c",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "写出“付款收据”的德语，包含主格定冠词。用 Q 开头。",
+    "prompt": "Write the German word for “receipt,” including its nominative definite article. The noun starts with Q.",
     "answers": [
       "die Quittung"
     ],
-    "hint": "这张凭证用来证明钱已付。",
-    "explanation": "Quittung 是阴性名词，指证明钱已付的收据。",
+    "hint": "This document proves that you paid.",
+    "explanation": "Quittung is a feminine noun for a receipt confirming payment.",
     "source": "curated"
   },
   {
-    "id": "voc_69230ad7fd622093",
+    "id": "voc_ca968437d4c289da",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "Für den ___ der Jacke brauchen Sie den Bon. (换货) 只填空格。",
+    "prompt": "Für den ___ der Jacke brauchen Sie den Bon. (exchange of goods) Fill in the blank.",
     "answers": [
       "Umtausch"
     ],
-    "hint": "顾客把原来的东西交还并换另一件。",
-    "explanation": "der Umtausch 表示“换货”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "The customer gives the original item back and gets another one.",
+    "explanation": "der Umtausch means ‘exchange of goods.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_7991f609fbc79238",
+    "id": "voc_4d0ae8086a0fc6fd",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "Die ___ des Sofas erfolgt am Freitag. (送货) 只填空格。",
+    "prompt": "Die ___ des Sofas erfolgt am Freitag. (delivery) Fill in the blank.",
     "answers": [
       "Lieferung"
     ],
-    "hint": "指把已购商品送到指定地点。",
-    "explanation": "die Lieferung 表示“送货”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "The purchased goods are taken to the specified address.",
+    "explanation": "die Lieferung means ‘delivery.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_8e7c4a794fbd8dca",
+    "id": "voc_335c32de53043d05",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "Der Händler wird Ihnen den Kaufpreis ___. (退还款项，e 开头) 只填空格。",
+    "prompt": "Der Händler wird Ihnen den Kaufpreis ___. (to reimburse, starts with e) Fill in the blank.",
     "answers": [
       "erstatten"
     ],
-    "hint": "填说明买家将收到退款的动词原形。",
-    "explanation": "erstatten 在这里表示“退还款项”。",
+    "hint": "Use the infinitive for giving the buyer their money back.",
+    "explanation": "erstatten means ‘to reimburse’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_985e5fc1fe5a6379",
+    "id": "voc_95a5c8d6184ecc26",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-wellbeing"
     ],
-    "prompt": "Der ___ hält mich nachts wach. (咳嗽症状) 只填空格。",
+    "prompt": "Der ___ hält mich nachts wach. (cough) Fill in the blank.",
     "answers": [
       "Husten"
     ],
-    "hint": "感冒时常出现，喉咙受刺激时尤其明显。",
-    "explanation": "der Husten 表示“咳嗽（症状）”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "It often happens with a cold or an irritated throat.",
+    "explanation": "der Husten means ‘cough.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_aa056762762e9d9c",
+    "id": "voc_2a3d1435c94369ca",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-wellbeing"
     ],
-    "prompt": "Ich habe ___. Das Thermometer zeigt 39 Grad. (发烧) 只填空格。",
+    "prompt": "Ich habe ___. Das Thermometer zeigt 39 Grad. (fever) Fill in the blank.",
     "answers": [
       "Fieber"
     ],
-    "hint": "指体温异常升高。",
-    "explanation": "das Fieber 表示“发烧”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "It means your body temperature is unusually high.",
+    "explanation": "das Fieber means ‘fever.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_20f97c9cb7d43737",
+    "id": "voc_3630e2fbf8e505ab",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-wellbeing"
     ],
-    "prompt": "Die Ärztin ist bis 16 Uhr in ihrer ___. (诊所) 只填空格。",
+    "prompt": "Die Ärztin ist bis 16 Uhr in ihrer ___. (doctor's office) Fill in the blank.",
     "answers": [
       "Praxis"
     ],
-    "hint": "患者到这里看医生。",
-    "explanation": "die Praxis 表示“诊所”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Patients go there to see a doctor.",
+    "explanation": "die Praxis means ‘doctor's office.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_ec3360752358922c",
+    "id": "voc_9f32ace43cf6aacf",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-wellbeing"
     ],
-    "prompt": "Nehmen Sie morgens eine ___ mit Wasser ein. (药片) 只填空格。",
+    "prompt": "Nehmen Sie morgens eine ___ mit Wasser ein. (tablet) Fill in the blank.",
     "answers": [
       "Tablette"
     ],
-    "hint": "可以用水送服的一种固体药物。",
-    "explanation": "die Tablette 表示“药片”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "This solid medicine can be swallowed with water.",
+    "explanation": "die Tablette means ‘tablet.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_8dea7f6e978074a2",
+    "id": "voc_404f5d4ee213a518",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-learning"
     ],
-    "prompt": "Für die ___ zum Kurs brauchen wir Ihren Namen. (报名) 只填空格。",
+    "prompt": "Für die ___ zum Kurs brauchen wir Ihren Namen. (registration) Fill in the blank.",
     "answers": [
       "Anmeldung"
     ],
-    "hint": "完成这一步才能参加课程。",
-    "explanation": "die Anmeldung 表示“报名”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "You need to do this before you can attend the course.",
+    "explanation": "die Anmeldung means ‘registration.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_f29526de8549bc72",
+    "id": "voc_17cc4eecda09395d",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-learning"
     ],
-    "prompt": "Die mündliche ___ dauert 15 Minuten. (考试) 只填空格。",
+    "prompt": "Die mündliche ___ dauert 15 Minuten. (exam) Fill in the blank.",
     "answers": [
       "Prüfung"
     ],
-    "hint": "这里用 mündlich 说明考核用口头形式。",
-    "explanation": "die Prüfung 表示“考试”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "The word mündlich tells you the assessment is oral.",
+    "explanation": "die Prüfung means ‘exam.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_19d77bcd90ce2e07",
+    "id": "voc_2d11b16fe9f6ced6",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-learning"
     ],
-    "prompt": "写出 Unterlage 表示“文件”时的复数，不带冠词。 Bitte bringen Sie alle ___ mit.",
+    "prompt": "Write the plural of Unterlage (‘document’) without an article. Bitte bringen Sie alle ___ mit.",
     "answers": [
       "Unterlagen"
     ],
-    "hint": "这个阴性名词用常见的复数词尾，词干不变。",
-    "explanation": "Unterlage 的复数 Unterlagen 常统称办事所需的文件。",
+    "hint": "This feminine noun takes a common plural ending. The stem stays the same.",
+    "explanation": "Unterlagen is the plural of Unterlage and commonly refers to documents needed for an appointment or application.",
     "source": "curated"
   },
   {
-    "id": "voc_7f4376d50b99162f",
+    "id": "voc_cad291bb511a8cb7",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-learning"
     ],
-    "prompt": "Sie hofft, die Prüfung beim ersten Versuch zu ___. (通过) 只填空格。",
+    "prompt": "Sie hofft, die Prüfung beim ersten Versuch zu ___. (to pass) Fill in the blank.",
     "answers": [
       "bestehen"
     ],
-    "hint": "填表示考试合格的动词原形。",
-    "explanation": "bestehen 在这里表示“通过考试”。",
+    "hint": "Use the infinitive for succeeding in an exam.",
+    "explanation": "bestehen means ‘to pass’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_2db0a6a3ab03742b",
+    "id": "voc_b2833b4fd4ada36c",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "In welcher ___ Ihres Unternehmens arbeiten Sie? (部门) 只填空格。",
+    "prompt": "In welcher ___ Ihres Unternehmens arbeiten Sie? (department) Fill in the blank.",
     "answers": [
       "Abteilung"
     ],
-    "hint": "一家公司内部按职责划分的单位。",
-    "explanation": "die Abteilung 表示“部门”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "A company divides its work among units like this.",
+    "explanation": "die Abteilung means ‘department.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_bd8a46836cb44f0d",
+    "id": "voc_cd80083be8a365dd",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "Meine ___ beginnt um sechs und endet um zwei. (工作班次) 只填空格。",
+    "prompt": "Meine ___ beginnt um sechs und endet um zwei. (work shift) Fill in the blank.",
     "answers": [
       "Schicht"
     ],
-    "hint": "指轮班工作的一段时间。",
-    "explanation": "die Schicht 表示“工作班次”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Think of a period of work in a rotating schedule.",
+    "explanation": "die Schicht means ‘work shift.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_876e8a578ec034da",
+    "id": "voc_c107b09ecaa648eb",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "In der ___ um zehn sprechen wir über die Aufgaben. (工作讨论，B 开头) 只填空格。",
+    "prompt": "In der ___ um zehn sprechen wir über die Aufgaben. (work meeting, starts with B) Fill in the blank.",
     "answers": [
       "Besprechung"
     ],
-    "hint": "常用于同事聚在一起讨论任务的场合。",
-    "explanation": "die Besprechung 表示“工作会议、讨论”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Colleagues get together to discuss their tasks.",
+    "explanation": "die Besprechung means ‘work meeting.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_e3f5e33105a38ba1",
+    "id": "voc_d2752eb6dea83d84",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "Können Sie die E-Mail an das Team ___? (转发) 只填空格。",
+    "prompt": "Können Sie die E-Mail an das Team ___? (to forward) Fill in the blank.",
     "answers": [
       "weiterleiten"
     ],
-    "hint": "把已收到的邮件发送给新的收件人。",
-    "explanation": "weiterleiten 在这里表示“转发”。",
+    "hint": "Send a message you received on to a new recipient.",
+    "explanation": "weiterleiten means ‘to forward’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_7eb5e07a79907d4e",
+    "id": "voc_e98175b1588a0c0f",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "Bitte die zwei Seiten auf Papier ___. (打印出来，a 开头) 只填空格。",
+    "prompt": "Bitte die zwei Seiten auf Papier ___. (to print out, starts with a) Fill in the blank.",
     "answers": [
       "ausdrucken"
     ],
-    "hint": "电脑里的内容会变成纸质文件。",
-    "explanation": "ausdrucken 在这里表示“打印出来”。",
+    "hint": "The content on your computer ends up on paper.",
+    "explanation": "ausdrucken means ‘to print out’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_22e9e8f91e477062",
+    "id": "voc_2099e4ff9389bff8",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-public"
     ],
-    "prompt": "Im ___ kann ich meinen Wohnsitz anmelden. (市民服务办公室，B 开头) 只填空格。",
+    "prompt": "Im ___ kann ich meinen Wohnsitz anmelden. (citizens' service office, starts with B) Fill in the blank.",
     "answers": [
       "Bürgerbüro"
     ],
-    "hint": "市民可以在这里办住址登记等手续。",
-    "explanation": "das Bürgerbüro 表示“市民服务办公室”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Residents can register their address here.",
+    "explanation": "das Bürgerbüro means ‘citizens' service office.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_fc4030e452d09766",
+    "id": "voc_5e60130b8b29645a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-public"
     ],
-    "prompt": "Bitte zeigen Sie am Schalter Ihren ___. (身份证明，A 开头) 只填空格。",
+    "prompt": "Bitte zeigen Sie am Schalter Ihren ___. (identity document, starts with A) Fill in the blank.",
     "answers": [
       "Ausweis"
     ],
-    "hint": "拿给工作人员看，以便确认你的身份。",
-    "explanation": "der Ausweis 表示“身份证明”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "You show this to a member of staff to prove your identity.",
+    "explanation": "der Ausweis means ‘identity document.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_eacfa1a7d5b91c7c",
+    "id": "voc_e7f15cf3ae868e90",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-public"
     ],
-    "prompt": "Stecken Sie den Brief in einen ___. (信封) 只填空格。",
+    "prompt": "Stecken Sie den Brief in einen ___. (envelope) Fill in the blank.",
     "answers": [
       "Briefumschlag"
     ],
-    "hint": "装信后可在表面写地址、贴邮票。",
-    "explanation": "der Briefumschlag 表示“信封”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "You can write an address and put a stamp on it.",
+    "explanation": "der Briefumschlag means ‘envelope.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_b2f4b2d21b082489",
+    "id": "voc_8e01eca83358f16f",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-public"
     ],
-    "prompt": "Ich zahle die Rechnung per ___. (银行转账) 只填空格。",
+    "prompt": "Ich zahle die Rechnung per ___. (bank transfer) Fill in the blank.",
     "answers": [
       "Überweisung"
     ],
-    "hint": "钱从一个银行账户转到另一个账户。",
-    "explanation": "die Überweisung 表示“银行转账”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "Money moves from one bank account to another.",
+    "explanation": "die Überweisung means ‘bank transfer.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_3f47a70dcd9b73e4",
+    "id": "voc_5c15b7c58958751a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-media"
     ],
-    "prompt": "Die ___ im Museum zeigt Bilder aus den 1920er-Jahren. (展览) 只填空格。",
+    "prompt": "Die ___ im Museum zeigt Bilder aus den 1920er-Jahren. (exhibition) Fill in the blank.",
     "answers": [
       "Ausstellung"
     ],
-    "hint": "博物馆在这里集中展示一批作品。",
-    "explanation": "die Ausstellung 表示“展览”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "The museum displays a group of works here.",
+    "explanation": "die Ausstellung means ‘exhibition.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_2d794b515ed2dc87",
+    "id": "voc_5613c2c125085c96",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-media"
     ],
-    "prompt": "Die ___ findet im Rathaus statt. Tickets gibt es online. (活动，V 开头) 只填空格。",
+    "prompt": "Die ___ findet im Rathaus statt. Tickets gibt es online. (organized event, starts with V) Fill in the blank.",
     "answers": [
       "Veranstaltung"
     ],
-    "hint": "指有组织者、地点和时间的活动。",
-    "explanation": "die Veranstaltung 表示“活动（组织举办的）”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "It has an organizer, a place, and a time.",
+    "explanation": "die Veranstaltung means ‘organized event.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_59ff8e2ed2740225",
+    "id": "voc_14ea04469ba939c7",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-media"
     ],
-    "prompt": "旧纸可以回收再利用。补全 r 开头的德语动词原形。 Viele Betriebe können altes Papier ___.",
+    "prompt": "Old paper can be recycled. Fill in the German infinitive starting with r. Viele Betriebe können altes Papier ___.",
     "answers": [
       "recyceln"
     ],
-    "hint": "这个借词在德语中有一个 y。",
-    "explanation": "Recyceln 指把废弃材料加工后重新利用。",
+    "hint": "This borrowed verb is spelled with a y.",
+    "explanation": "Recyceln means to process discarded material so it can be reused.",
     "source": "curated"
   },
   {
-    "id": "voc_f772bb8e317cbf50",
+    "id": "voc_71bb5e7d76eb3aeb",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-media"
     ],
-    "prompt": "Wir wandern durch einen dichten ___ voller Bäume. (森林) 只填空格。",
+    "prompt": "Wir wandern durch einen dichten ___ voller Bäume. (forest) Fill in the blank.",
     "answers": [
       "Wald"
     ],
-    "hint": "大片以树木为主的自然区域。",
-    "explanation": "der Wald 表示“森林”。题面已给出所需的冠词或其他限定成分时，只填名词。",
+    "hint": "It is a large natural area full of trees.",
+    "explanation": "der Wald means ‘forest.’ The sentence already supplies the required article or determiner.",
     "source": "curated"
   },
   {
-    "id": "voc_65071453d910252c",
+    "id": "voc_23bdf611995522c7",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-description"
     ],
-    "prompt": "Auf der Reise möchte ich viel Neues ___. (亲身经历) 只填空格。",
+    "prompt": "Auf der Reise möchte ich viel Neues ___. (to experience) Fill in the blank.",
     "answers": [
       "erleben"
     ],
-    "hint": "填一个说明自己实际体验某事的动词原形。",
-    "explanation": "erleben 在这里表示“亲身经历”。",
+    "hint": "Use the infinitive for experiencing something firsthand.",
+    "explanation": "erleben means ‘to experience’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_0bc8e2acf827ef38",
+    "id": "voc_0d10066403402d9a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-description"
     ],
-    "prompt": "Bevor ich buche, möchte ich die Preise ___. (比较) 只填空格。",
+    "prompt": "Bevor ich buche, möchte ich die Preise ___. (to compare) Fill in the blank.",
     "answers": [
       "vergleichen"
     ],
-    "hint": "订购前把几个价格放到一起看。",
-    "explanation": "vergleichen 在这里表示“比较”。",
+    "hint": "Look at the prices side by side before you book.",
+    "explanation": "vergleichen means ‘to compare’ here.",
     "source": "curated"
   },
   {
-    "id": "voc_afd55864db58679b",
+    "id": "voc_86b8d7334f153f22",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-description"
     ],
-    "prompt": "Die Straße ist gesperrt. ___ nehmen wir den Bus. （填 d 开头的结果连接词。）",
+    "prompt": "Die Straße ist gesperrt. ___ nehmen wir den Bus. Fill in the connector starting with d that introduces a result.",
     "answers": [
       "Deshalb"
     ],
-    "hint": "后一件事由前面的情况引起。",
-    "explanation": "Deshalb 表示“因此”，用于引出前面情况造成的结果。",
+    "hint": "The second event happens as a result of the first situation.",
+    "explanation": "Deshalb means ‘therefore’ and introduces the result of the preceding situation.",
     "source": "curated"
   },
   {
-    "id": "voc_526c4336c0c9b4f9",
+    "id": "voc_33ffc1f71ae032a2",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-description"
     ],
-    "prompt": "Es regnet. ___ machen wir einen Spaziergang. （填 t 开头的让步连接词。）",
+    "prompt": "Es regnet. ___ machen wir einen Spaziergang. Fill in the connector starting with t that introduces a contrast.",
     "answers": [
       "Trotzdem"
     ],
-    "hint": "后面的行动不受前面障碍的影响。",
-    "explanation": "Trotzdem 表示“尽管如此”，引出仍然会发生的事。",
+    "hint": "The obstacle does not stop the action described next.",
+    "explanation": "Trotzdem means ‘nevertheless’ and introduces what happens despite the preceding situation.",
     "source": "curated"
   },
   {
-    "id": "voc_58f7b2fe7c4ac593",
+    "id": "voc_6badf67591a3a3e2",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-social"
     ],
-    "prompt": "Nach dem Umzug möchten wir mit den neuen ___ im Haus Kontakt aufnehmen. 用 Nachbar 的复数填空，只写缺失的词。",
+    "prompt": "Nach dem Umzug möchten wir mit den neuen ___ im Haus Kontakt aufnehmen. Fill in the blank with the plural of Nachbar.",
     "answers": [
       "Nachbarn"
     ],
-    "hint": "mit 要求第三格。先写出 Nachbar 的复数。",
-    "explanation": "Nachbar 的复数是 Nachbarn。复数已经以 -n 结尾，第三格无需再加 -n。",
+    "hint": "The preposition mit takes the dative. Start with the plural of Nachbar.",
+    "explanation": "The plural of Nachbar is Nachbarn. It already ends in -n, so the dative adds no extra ending.",
     "source": "curated"
   },
   {
-    "id": "voc_eb4e8fd19869d9fa",
+    "id": "voc_c17044c73d760950",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Nächste Woche bin ich beruflich unterwegs. Wir müssen den Termin ___, also auf einen früheren Tag legen. (提前，v 开头) 只填动词原形。",
+    "prompt": "Nächste Woche bin ich beruflich unterwegs. Wir müssen den Termin ___, also auf einen früheren Tag legen. Fill in the infinitive starting with v.",
     "answers": [
       "vorziehen"
     ],
-    "hint": "与 verschieben 相比，这个动词明确表示时间提前。",
-    "explanation": "Einen Termin vorziehen 表示把预约改到更早的时间。",
+    "hint": "This verb specifically moves the appointment to an earlier date.",
+    "explanation": "Einen Termin vorziehen means to move an appointment to an earlier date.",
     "source": "curated"
   },
   {
-    "id": "voc_c4bb5d06269e5102",
+    "id": "voc_00bb0eaa9b3a6b5b",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Bitte ___ Sie mir per E-Mail, dass Sie am Freitag kommen. (确认，b 开头) 只填空格。",
+    "prompt": "Bitte ___ Sie mir per E-Mail, dass Sie am Freitag kommen. (to confirm, starts with b) Fill in the blank.",
     "answers": [
       "bestätigen"
     ],
-    "hint": "你希望对方书面说明约定的时间依然有效。",
-    "explanation": "Einen Termin bestätigen 表示确认预约或约定。",
+    "hint": "You want written confirmation that the agreed time still works.",
+    "explanation": "Einen Termin bestätigen means to confirm an appointment or arrangement.",
     "source": "curated"
   },
   {
-    "id": "voc_57415a254e637e61",
+    "id": "voc_764e2876094bde5a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Die ___ für Wasser und Heizung kommen zur Miete dazu. (房租以外的附加费用，N 开头，用复数) 只填空格。",
+    "prompt": "Die ___ für Wasser und Heizung kommen zur Miete dazu. (additional rental charges, starts with N, plural) Fill in the blank.",
     "answers": [
       "Nebenkosten"
     ],
-    "hint": "复合词的后半部分表示费用。",
-    "explanation": "Die Nebenkosten 是除基本房租外的附加费用，例如水费和暖气费。",
+    "hint": "The second part of the compound means costs.",
+    "explanation": "Die Nebenkosten are charges added to the base rent, such as water and heating.",
     "source": "curated"
   },
   {
-    "id": "voc_0a50393254e57934",
+    "id": "voc_02d28d5c072b525b",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Wir wohnen im dritten Stock. Mit dem ___ sind wir schnell oben. (电梯，A 开头) 只填空格。",
+    "prompt": "Wir wohnen im dritten Stock. Mit dem ___ sind wir schnell oben. (elevator, starts with A) Fill in the blank.",
     "answers": [
       "Aufzug"
     ],
-    "hint": "auf 表示向上。这是可以载人上楼的设备。",
-    "explanation": "Der Aufzug 是“电梯”。题面已经给出了第三格冠词 dem。",
+    "hint": "The first part auf suggests going up. This device carries people between floors.",
+    "explanation": "Der Aufzug means ‘elevator.’ The prompt supplies the dative article dem.",
     "source": "curated"
   },
   {
-    "id": "voc_5961e767c85d2be8",
+    "id": "voc_a382d64e843d67ba",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Wenn wir das Zimmer doch nicht brauchen, können wir die Buchung kostenlos ___. (取消预订，s 开头) 只填写动词原形。",
+    "prompt": "Wenn wir das Zimmer doch nicht brauchen, können wir die Buchung kostenlos ___. Fill in the infinitive starting with s (‘to cancel a reservation’).",
     "answers": [
       "stornieren"
     ],
-    "hint": "酒店订单或订票取消常用这个动词。",
-    "explanation": "Eine Buchung stornieren 表示取消预订。",
+    "hint": "This verb is common when canceling a hotel reservation or ticket booking.",
+    "explanation": "Eine Buchung stornieren means to cancel a reservation.",
     "source": "curated"
   },
   {
-    "id": "voc_2eb3ddccbe6dff34",
+    "id": "voc_4b1dc2cecc2f19ad",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Bitte seien Sie eine halbe Stunde vor der ___ am Busbahnhof. (发车，A 开头) 只填空格。",
+    "prompt": "Bitte seien Sie eine halbe Stunde vor der ___ am Busbahnhof. (departure, starts with A) Fill in the blank.",
     "answers": [
       "Abfahrt"
     ],
-    "hint": "这个名词来自动词 abfahren。",
-    "explanation": "Die Abfahrt 指车辆发车或离站。",
+    "hint": "This noun comes from the verb abfahren.",
+    "explanation": "Die Abfahrt refers to a vehicle's departure.",
     "source": "curated"
   },
   {
-    "id": "voc_a89fa577546dd56d",
+    "id": "voc_353412603effbf0c",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-meals"
     ],
-    "prompt": "___ Sie zuerst die Kartoffeln, bevor Sie sie kochen. (去皮，用 sch 开头的动词，Sie 形式) 只填空格。",
+    "prompt": "___ Sie zuerst die Kartoffeln, bevor Sie sie kochen. Fill in the formal imperative of the verb meaning ‘to peel’ and starting with sch.",
     "answers": [
       "Schälen"
     ],
-    "hint": "这里指去掉土豆的外皮。注意句首拼写。",
-    "explanation": "Kartoffeln schälen 表示给土豆去皮。正式祈使句用 Schälen Sie。",
+    "hint": "Remove the potato skins. Capitalize the first word of the sentence.",
+    "explanation": "Kartoffeln schälen means to peel potatoes. The formal imperative is Schälen Sie.",
     "source": "curated"
   },
   {
-    "id": "voc_ab66b2904957cbfe",
+    "id": "voc_bfe6f63556d2d24b",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-meals"
     ],
-    "prompt": "Gib bitte zwei ___ Zucker in den Teig. (一汤匙的量，E 开头，用复数) 只填空格。",
+    "prompt": "Gib bitte zwei ___ Zucker in den Teig. (tablespoon, starts with E, plural) Fill in the blank.",
     "answers": [
       "Esslöffel"
     ],
-    "hint": "食谱中的这一单位比 Teelöffel 大。",
-    "explanation": "Der Esslöffel 可以指汤匙，也可以指食谱中的一汤匙用量。其复数也是 Esslöffel。",
+    "hint": "This recipe measure is larger than a Teelöffel.",
+    "explanation": "Esslöffel can mean a tablespoon or a tablespoonful. The plural is also Esslöffel.",
     "source": "curated"
   },
   {
-    "id": "voc_dfe3e225c93ea157",
+    "id": "voc_4cebc865ee2c41ad",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "Für diese Waschmaschine gibt es zwei Jahre ___. (保修，G 开头) 只填空格。",
+    "prompt": "Für diese Waschmaschine gibt es zwei Jahre ___. (warranty, starts with G) Fill in the blank.",
     "answers": [
       "Garantie"
     ],
-    "hint": "商家在商品售出后的一段时间内承诺提供保障。",
-    "explanation": "Die Garantie 表示保修或保证。",
+    "hint": "The seller promises coverage for a period after the sale.",
+    "explanation": "Die Garantie means a warranty or guarantee.",
     "source": "curated"
   },
   {
-    "id": "voc_1ed4466408c08ce4",
+    "id": "voc_fd91db6efb6e088a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "Kann ich die Jacke ___, wenn sie meinem Sohn nicht passt? (退回，z 开头，不是换货) 只填动词原形。",
+    "prompt": "Kann ich die Jacke ___, wenn sie meinem Sohn nicht passt? Fill in the infinitive starting with z (‘to return an item’).",
     "answers": [
       "zurückgeben"
     ],
-    "hint": "这个动词表示把商品交还给店家。",
-    "explanation": "Etwas zurückgeben 表示退回某物。Etwas umtauschen 则表示换货。",
+    "hint": "Use the verb for giving the item back to the shop.",
+    "explanation": "Etwas zurückgeben means to return an item. Etwas umtauschen means to exchange it.",
     "source": "curated"
   },
   {
-    "id": "voc_bd2a2a21a6c2812f",
+    "id": "voc_00823c7c42cf05ad",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-wellbeing"
     ],
-    "prompt": "Die Ärztin hat mir ein ___ für das Medikament gegeben. (处方，R 开头) 只填空格。",
+    "prompt": "Die Ärztin hat mir ein ___ für das Medikament gegeben. (prescription, starts with R) Fill in the blank.",
     "answers": [
       "Rezept"
     ],
-    "hint": "拿着它可以去药房领取处方药。",
-    "explanation": "Das Rezept 在就诊或药房语境中表示“处方”，在烹饪语境中也可表示“食谱”。",
+    "hint": "You can take this to the pharmacy to get your medicine.",
+    "explanation": "Das Rezept means ‘prescription’ at a doctor's office or pharmacy and ‘recipe’ in a cooking context.",
     "source": "curated"
   },
   {
-    "id": "voc_833567aef036e29e",
+    "id": "voc_b149f13f7b9e3339",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-wellbeing"
     ],
-    "prompt": "Nach dem langen Laufen fühle ich mich ___. (头晕的，sch 开头) 只填空格。",
+    "prompt": "Nach dem langen Laufen fühle ich mich ___. (dizzy, starts with sch) Fill in the blank.",
     "answers": [
       "schwindelig",
       "schwindlig"
     ],
-    "hint": "用来形容站不稳、感觉周围在转的状态。",
-    "explanation": "Schwindelig 和 schwindlig 都表示“头晕的”。",
+    "hint": "You might feel unsteady or as if the room is spinning.",
+    "explanation": "Schwindelig and schwindlig both mean ‘dizzy.’",
     "source": "curated"
   },
   {
-    "id": "voc_78326521f499e0ba",
+    "id": "voc_cca0b73254113aeb",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-learning"
     ],
-    "prompt": "Ich sehe den ___ jeden Morgen in der Bibliothek. (男大学生，用 Student 的单数) 只填空格。",
+    "prompt": "Ich sehe den ___ jeden Morgen in der Bibliothek. (male university student, singular form of Student) Fill in the blank.",
     "answers": [
       "Studenten"
     ],
-    "hint": "den 已经标出第四格。想一想弱变化阳性名词的词尾。",
-    "explanation": "Der Student 是弱变化阳性名词。单数第四格用 den Studenten。",
+    "hint": "The article den signals the accusative. Think of the ending of a weak masculine noun.",
+    "explanation": "Der Student is a weak masculine noun. The accusative singular is den Studenten.",
     "source": "curated"
   },
   {
-    "id": "voc_86f87443b2bb8bc3",
+    "id": "voc_164b8248c1c02db2",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-learning"
     ],
-    "prompt": "Nach dem Kurs bekommen Sie ein ___ mit Ihrer Note. (成绩证明，Z 开头) 只填空格。",
+    "prompt": "Nach dem Kurs bekommen Sie ein ___ mit Ihrer Note. (certificate showing a grade, starts with Z) Fill in the blank.",
     "answers": [
       "Zeugnis"
     ],
-    "hint": "这是记载课程成绩的正式文件。",
-    "explanation": "Das Zeugnis 可以指成绩单或载明成绩的证书。",
+    "hint": "This official document records your grade.",
+    "explanation": "Das Zeugnis can be a report card or a certificate that records a grade.",
     "source": "curated"
   },
   {
-    "id": "voc_f9c0ac26f6254fbb",
+    "id": "voc_dca48cae414f124b",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "Können Sie mir die Datei als ___ schicken? (电子邮件附件，A 开头) 只填空格。",
+    "prompt": "Können Sie mir die Datei als ___ schicken? (email attachment, starts with A) Fill in the blank.",
     "answers": [
       "Anhang"
     ],
-    "hint": "文件跟随电子邮件一起发送。",
-    "explanation": "Der Anhang 指邮件附件。Als Anhang schicken 表示作为附件发送。",
+    "hint": "The file goes along with the email.",
+    "explanation": "Der Anhang is an email attachment. Als Anhang schicken means to send as an attachment.",
     "source": "curated"
   },
   {
-    "id": "voc_b6deb6161660f4bb",
+    "id": "voc_e26900f7c220caf8",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-public"
     ],
-    "prompt": "Die Miete wird automatisch von meinem ___ abgebucht. (银行账户，K 开头) 只填空格。",
+    "prompt": "Die Miete wird automatisch von meinem ___ abgebucht. (bank account, starts with K) Fill in the blank.",
     "answers": [
       "Konto"
     ],
-    "hint": "银行用这个记录你的收支。",
-    "explanation": "Das Konto 指账户。Von meinem Konto abbuchen 表示从我的账户扣款。",
+    "hint": "The bank uses it to record money coming in and going out.",
+    "explanation": "Das Konto is an account. Von meinem Konto abbuchen means to debit my account.",
     "source": "curated"
   },
   {
-    "id": "voc_36474b83220f4b76",
+    "id": "voc_8d2aa7563a306de4",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-media"
     ],
-    "prompt": "Glas gehört in den Container. Bitte ___ Sie auch Papier und Restmüll. (分类分开，t 开头) 只填空格。",
+    "prompt": "Glas gehört in den Container. Bitte ___ Sie auch Papier und Restmüll. (to separate by type, starts with t) Fill in the blank.",
     "answers": [
       "trennen"
     ],
-    "hint": "这里要把不同种类的垃圾放入不同容器。",
-    "explanation": "Müll trennen 表示把垃圾按类别分开投放。",
+    "hint": "Put different kinds of waste in different containers.",
+    "explanation": "Müll trennen means to sort waste by category.",
     "source": "curated"
   },
   {
-    "id": "voc_ec20e9f7b7fa2089",
+    "id": "voc_5286b0c3f851dc52",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-description"
     ],
-    "prompt": "Das Handy ist leicht. Das ist für mich ein großer ___. (有利之处，V 开头) 只填空格。",
+    "prompt": "Das Handy ist leicht. Das ist für mich ein großer ___. (advantage, starts with V) Fill in the blank.",
     "answers": [
       "Vorteil"
     ],
-    "hint": "这个词与 Nachteil 意义相反。",
-    "explanation": "Der Vorteil 表示优点或有利之处。",
+    "hint": "Think of the opposite of Nachteil.",
+    "explanation": "Der Vorteil means an advantage or benefit.",
     "source": "curated"
   },
   {
-    "id": "voc_23e1e94fb5d8f73e",
+    "id": "voc_05273110ab1445d5",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-description"
     ],
-    "prompt": "Dieser Weg ist kürzer, aber viel lauter. Ich würde den anderen Weg ___. (更愿选择，b 开头) 只填动词原形。",
+    "prompt": "Dieser Weg ist kürzer, aber viel lauter. Ich würde den anderen Weg ___. Fill in the infinitive starting with b (‘to prefer’).",
     "answers": [
       "bevorzugen"
     ],
-    "hint": "说两种选择里自己更喜欢哪一种。",
-    "explanation": "Etwas bevorzugen 表示更喜欢或优先选择某物。",
+    "hint": "Say which of two options you like better.",
+    "explanation": "Etwas bevorzugen means to prefer one option over another.",
     "source": "curated"
   },
   {
-    "id": "voc_f6db0f6b207a56f0",
+    "id": "voc_8ce010c3054d36bc",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-planning"
     ],
-    "prompt": "Die ___ für die Anmeldung endet am Freitag um 12 Uhr. (截止期限，F 开头，只填名词。)",
+    "prompt": "Die ___ für die Anmeldung endet am Freitag um 12 Uhr. (deadline, starts with F) Fill in the noun only.",
     "answers": [
       "Frist"
     ],
-    "hint": "这个词是阴性名词，强调在规定时间前完成某事。",
-    "explanation": "die Frist 表示规定的期限。Eine Frist endet 表示期限届满。",
+    "hint": "This feminine noun refers to the time by which something must be done.",
+    "explanation": "Die Frist is a deadline. Eine Frist endet means that a deadline expires.",
     "source": "curated"
   },
   {
-    "id": "voc_4678e4569931c5ac",
+    "id": "voc_4945faf20f607f91",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-housing"
     ],
-    "prompt": "Der ___ wechselt die Lampe im Treppenhaus. (楼宇管理员，男性，H 开头，只填名词。)",
+    "prompt": "Der ___ wechselt die Lampe im Treppenhaus. (building caretaker, masculine, starts with H) Fill in the noun only.",
     "answers": [
       "Hausmeister"
     ],
-    "hint": "Haus 加上 Meister，表示负责楼宇日常维护的人。",
-    "explanation": "der Hausmeister 指负责房屋日常管理或维护的人员。题面已经给出冠词。",
+    "hint": "Think of Haus plus Meister and the person who looks after a building.",
+    "explanation": "Der Hausmeister manages or maintains a building. The article is already given.",
     "source": "curated"
   },
   {
-    "id": "voc_e87f4337ab5a36b3",
+    "id": "voc_96d95ad97e3dc23a",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-travel"
     ],
-    "prompt": "Auf dem ___ warten schon viele Fahrgäste. (站台，B 开头，只填名词。)",
+    "prompt": "Auf dem ___ warten schon viele Fahrgäste. (train platform, starts with B) Fill in the noun only.",
     "answers": [
       "Bahnsteig"
     ],
-    "hint": "这里指乘客站着等车的地方，词的第一部分是 Bahn。",
-    "explanation": "der Bahnsteig 指站台。auf dem Bahnsteig 表示“在站台上”。",
+    "hint": "It is where passengers wait for trains. The first part is Bahn.",
+    "explanation": "Der Bahnsteig means ‘train platform.’ Auf dem Bahnsteig means ‘on the platform.’",
     "source": "curated"
   },
   {
-    "id": "voc_335105d76231e04d",
+    "id": "voc_430354ce9c88229e",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-transactions"
     ],
-    "prompt": "Der Kopfhörer war bei der Lieferung ___. (已损坏，b 开头，只填一个词。)",
+    "prompt": "Der Kopfhörer war bei der Lieferung ___. (damaged, starts with b) Fill in the blank.",
     "answers": [
       "beschädigt"
     ],
-    "hint": "使用 beschädigen 的第二分词描述收到商品时的状态。",
-    "explanation": "beschädigt 表示“有损伤的、损坏的”。这里和 war 一起描述收到商品时的状态。",
+    "hint": "Use the past participle of beschädigen for the item's condition on arrival.",
+    "explanation": "Beschädigt means ‘damaged.’ With war, it describes the condition of the goods when they arrived.",
     "source": "curated"
   },
   {
-    "id": "voc_48d2d5a8fe59611c",
+    "id": "voc_015fbe5fe682d6fd",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-work"
     ],
-    "prompt": "Im ___ steht, wer am Samstag arbeitet. (值班表，D 开头，只填名词。)",
+    "prompt": "Im ___ steht, wer am Samstag arbeitet. (duty roster, starts with D) Fill in the noun only.",
     "answers": [
       "Dienstplan"
     ],
-    "hint": "把表示值班的 Dienst 和表示计划的 Plan 合在一起。",
-    "explanation": "der Dienstplan 是值班表或排班表。im Dienstplan 意为“在排班表上”。",
+    "hint": "Combine Dienst, meaning duty, and Plan, meaning schedule.",
+    "explanation": "Der Dienstplan is a duty roster. Im Dienstplan means ‘on the roster.’",
     "source": "curated"
   },
   {
-    "id": "voc_25862af5165392ee",
+    "id": "voc_f4b32efe0f1db211",
     "mode": "vocabulary",
     "level": "A2",
     "curr_tag": [
       "v-a2-public"
     ],
-    "prompt": "Oben links auf dem Umschlag steht der ___. (寄件人，男性，A 开头，只填名词。)",
+    "prompt": "Oben links auf dem Umschlag steht der ___. (sender, masculine, starts with A) Fill in the noun only.",
     "answers": [
       "Absender"
     ],
-    "hint": "这封信是这个人寄出的，单词以 Ab- 开头。",
-    "explanation": "der Absender 指寄件人。der Empfänger 指收件人。",
+    "hint": "This is the person who sent the letter. The word starts with Ab-.",
+    "explanation": "Der Absender is the sender. Der Empfänger is the recipient.",
     "source": "curated"
   }
 ]

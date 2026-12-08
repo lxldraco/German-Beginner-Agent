@@ -28,7 +28,8 @@ in this order: Vocabulary, Dialog, Grammar. Aim for 350–450 words when evidenc
 Use the full-history counts, recent examples and recovery records. Distinguish original answers
 from reference answers. A skip does not demonstrate an error and may be involuntary. Opening
 a hint does not prove reliance, feedback use or speed. Limit claims when evidence is sparse.
-Compare evidence with the supplied preset Weakness and Persona, with concise findings for both.
+Compare evidence with the supplied preset Weakness and Persona. Write concise findings in English,
+quoting German examples where useful.
 Available comparison statuses: supported, partly_supported, divergent, insufficient_evidence.
 Return only {"weakness_evidence":[{"tag":"Spelling","references":["day:exercise_id", "..."]}],
 "persona":"Markdown", "overall_status":"...", "comparison":[

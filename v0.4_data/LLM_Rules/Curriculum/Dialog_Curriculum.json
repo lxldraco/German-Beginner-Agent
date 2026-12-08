@@ -14,10 +14,9 @@
     ],
     "target_language": "de-DE",
     "annotation_languages": [
-      "zh-Hans",
       "en"
     ],
-    "scope_zh": "按 A1/A2 规定日常生活中的对话情景、交际目标和语体。",
+    "scope_en": "Defines everyday dialogue situations, communicative goals, and registers for A1 and A2.",
     "coverage": {
       "scenarios": 26,
       "scenarios_by_level": {
@@ -35,14 +34,14 @@
           "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
         ],
         "role": "primary",
-        "actual_use": "参考人际交往、校园、出行、健康和住房等日常情境",
+        "actual_use": "Reference for socializing, campus life, travel, health, and housing.",
         "license_id": "CC-BY-4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "rights_evidence_urls": [
           "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf#page=4",
           "https://coerll.utexas.edu/coerll/oer/deutsch-im-blick/"
         ],
-        "source_permission_scope_zh": "2017 年教材 PDF 标明 CC BY 4.0，许可范围内允许共享和改编，包括商业用途，须保留署名、许可证并标注修改。网站附带的音视频、图片及第三方资源须逐项查验。当前仅参考情境和交际功能。",
+        "source_permission_scope_en": "The 2017 textbook PDF states CC BY 4.0, which permits sharing and adaptation, including commercial use, with attribution, the license, and an indication of changes. Check website audio, video, images, and third-party material individually. The project uses only the situations and communicative functions as a reference.",
         "third_party_material_imported": false
       },
       {
@@ -53,13 +52,13 @@
           "https://pressbooks.openeducationalberta.ca/willkommen-deutsch/"
         ],
         "role": "supporting",
-        "actual_use": "参考以明确交际任务为目标的场景设计",
+        "actual_use": "Reference for designing scenarios around specific communicative tasks.",
         "license_id": "CC-BY-NC-SA-4.0",
         "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
         "rights_evidence_urls": [
           "https://pressbooks.openeducationalberta.ca/willkommen-deutsch/front-matter/acknowledgements/"
         ],
-        "source_permission_scope_zh": "教材默认适用 CC BY-NC-SA 4.0，另行标注的材料除外。共享须署名、限非商业用途，分发改编版须按相同许可并注明修改。当前未导入教材文本、对话、练习或媒体。",
+        "source_permission_scope_en": "The textbook defaults to CC BY-NC-SA 4.0 except where noted. Sharing requires attribution and noncommercial use. Distributed adaptations require the same license and an indication of changes. The project has not imported textbook text, dialogues, exercises, or media.",
         "third_party_material_imported": false
       },
       {
@@ -70,38 +69,38 @@
           "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
         ],
         "role": "level_framework",
-        "actual_use": "参考 A1/A2 的交际能力范围",
+        "actual_use": "Reference for the scope of A1/A2 communicative abilities.",
         "license_id": null,
         "license_url": null,
         "rights_evidence_urls": [],
-        "source_permission_scope_zh": "当前仅将 CEFR 作为能力分级框架，未导入描述符文本。各条目等级由项目拟定。",
+        "source_permission_scope_en": "The project uses the CEFR as a proficiency framework and assigns its own levels. It does not import descriptor text.",
         "third_party_material_imported": false
       }
     ],
     "rights": {
       "third_party_use": "reference_only",
-      "content_provenance_zh": "根据公开资料参照范围。主题配额、场景设定、教学顺序和示例由本项目编写，未导入教材选编词表、原文练习、对话、媒体或数据库。",
+      "content_provenance_en": "The project uses public sources as references for scope. Its topic quotas, scenarios, teaching sequence, and examples are original. No selected textbook word lists, source exercises, dialogues, media, or databases were imported.",
       "curriculum_license": null,
-      "publication_scope_zh": "当前保存范围为用户的 Drive 项目。对外发布时可由项目所有者决定项目稿的许可证。来源许可证只对应各来源适用的素材。"
+      "publication_scope_en": "The source draft is stored in the project's Drive. The project owner can choose a license for publication. Source licenses apply only to the material covered by each source."
     },
     "project_spec_url": "https://drive.google.com/file/d/1xyDMpgg7LykQmzCvdnHY7uoO7MGSNV01/view",
-    "integration_zh": "课程条目提供选题范围、顺序和标签。条目 ID 用于跨模块引用，题库另用 v0.3 的练习数据结构。",
-    "leveling_zh": "A1/A2 为项目教学分级。主题可在两级递进，A2 默认可复用 A1 已引入的词汇和结构。"
+    "integration_en": "Curriculum entries define exercise scope, order, and tags. Entry IDs support cross-module references. The exercise bank uses the separate v0.3 exercise data structure.",
+    "leveling_en": "A1 and A2 are the project's teaching levels. Topics can progress across both levels. A2 can reuse vocabulary and structures introduced at A1."
   },
   "selection_rules": {
-    "progression_zh": "A1 用简短问答完成一个直接目标。A2 引入变化、原因、对方追问和必要的确认。",
-    "example_use_zh": "示范交流展示情景中的常见轮次。当前题卡可从情景中取一个应答轮次，另建练习的标准答案与评分规则。",
+    "progression_en": "A1 uses short questions and answers to accomplish one direct goal. A2 adds changes, reasons, follow-up questions, and confirmation when needed.",
+    "example_use_en": "Model exchanges show typical turns in each scenario. An exercise can use a scenario to practice one response turn, with its own accepted answers and scoring rules.",
     "reference_files": {
       "vocabulary_topic_ids": "Vocabulary_Curriculum.json",
       "grammar_point_ids": "Grammar_Curriculum.json"
     },
     "speaker_roles": {
-      "learner": "学习者扮演的一方",
-      "partner": "交谈对象"
+      "learner": "The role played by the learner.",
+      "partner": "The person the learner is speaking with."
     },
     "registers": {
-      "formal": "用 Sie 等正式表达",
-      "informal": "用 du 等非正式表达"
+      "formal": "Use formal forms such as Sie.",
+      "informal": "Use informal forms such as du."
     }
   },
   "scenarios": [
@@ -109,9 +108,8 @@
       "id": "d-a1-greet",
       "level": "A1",
       "title_en": "Meeting someone",
-      "title_zh": "认识新同学",
       "register": "informal",
-      "communicative_goal_zh": "打招呼、介绍名字并回应。",
+      "communicative_goal_en": "Greet someone, introduce yourself by name, and respond.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a1-identity",
@@ -140,9 +138,8 @@
       "id": "d-a1-formal_details",
       "level": "A1",
       "title_en": "Giving contact details",
-      "title_zh": "在前台登记",
       "register": "formal",
-      "communicative_goal_zh": "在正式场合说出姓氏和住址。",
+      "communicative_goal_en": "Give your surname and address in a formal setting.",
       "practice_tag": "Formal vs. Informal",
       "vocabulary_topic_ids": [
         "v-a1-identity",
@@ -179,9 +176,8 @@
       "id": "d-a1-repeat",
       "level": "A1",
       "title_en": "Asking for repetition",
-      "title_zh": "请求重说",
       "register": "formal",
-      "communicative_goal_zh": "说明没有听清，请对方说慢一点或重复。",
+      "communicative_goal_en": "Say you did not catch what was said and ask someone to slow down or repeat it.",
       "practice_tag": "Response Appropriateness",
       "vocabulary_topic_ids": [
         "v-a1-identity",
@@ -210,9 +206,8 @@
       "id": "d-a1-classroom",
       "level": "A1",
       "title_en": "Asking about classroom objects",
-      "title_zh": "在教室借物",
       "register": "informal",
-      "communicative_goal_zh": "询问对方有没有某样东西并回答。",
+      "communicative_goal_en": "Ask if someone has an item and answer the same question.",
       "practice_tag": "Question Formation",
       "vocabulary_topic_ids": [
         "v-a1-study_work",
@@ -241,9 +236,8 @@
       "id": "d-a1-family",
       "level": "A1",
       "title_en": "Talking about family",
-      "title_zh": "介绍家人",
       "register": "informal",
-      "communicative_goal_zh": "询问并回答家人的基本信息。",
+      "communicative_goal_en": "Ask and answer basic questions about family members.",
       "practice_tag": "Context Comprehension",
       "vocabulary_topic_ids": [
         "v-a1-people",
@@ -272,9 +266,8 @@
       "id": "d-a1-coffee",
       "level": "A1",
       "title_en": "Ordering at a café",
-      "title_zh": "在咖啡馆点单",
       "register": "formal",
-      "communicative_goal_zh": "用礼貌表达点饮品并回答店员的追问。",
+      "communicative_goal_en": "Order a drink politely and answer a follow-up question.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a1-food"
@@ -310,9 +303,8 @@
       "id": "d-a1-grocery",
       "level": "A1",
       "title_en": "Buying groceries",
-      "title_zh": "在市场问价",
       "register": "formal",
-      "communicative_goal_zh": "报出数量并询问总价。",
+      "communicative_goal_en": "Give the quantity and ask for the total price.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a1-food",
@@ -342,9 +334,8 @@
       "id": "d-a1-clothes",
       "level": "A1",
       "title_en": "Asking for a different size",
-      "title_zh": "在店里询问尺码",
       "register": "formal",
-      "communicative_goal_zh": "指出想要的商品，询问是否有另一个尺码。",
+      "communicative_goal_en": "Identify an item and ask whether it comes in another size.",
       "practice_tag": "Question Formation",
       "vocabulary_topic_ids": [
         "v-a1-shopping"
@@ -372,9 +363,8 @@
       "id": "d-a1-directions",
       "level": "A1",
       "title_en": "Asking for directions",
-      "title_zh": "问路去车站",
       "register": "formal",
-      "communicative_goal_zh": "询问熟悉地点的位置并理解简短路线。",
+      "communicative_goal_en": "Ask where a familiar place is and understand simple directions.",
       "practice_tag": "Context Comprehension",
       "vocabulary_topic_ids": [
         "v-a1-mobility",
@@ -403,9 +393,8 @@
       "id": "d-a1-ticket",
       "level": "A1",
       "title_en": "Buying a local ticket",
-      "title_zh": "买车票",
       "register": "formal",
-      "communicative_goal_zh": "说明目的地、票数并购买车票。",
+      "communicative_goal_en": "State the destination and number of tickets, then buy the tickets.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a1-mobility",
@@ -439,9 +428,8 @@
       "id": "d-a1-routine",
       "level": "A1",
       "title_en": "Describing a routine",
-      "title_zh": "聊日常作息",
       "register": "informal",
-      "communicative_goal_zh": "询问平常几点起床或上班并答复。",
+      "communicative_goal_en": "Ask and answer when someone usually gets up or starts work.",
       "practice_tag": "Question Formation",
       "vocabulary_topic_ids": [
         "v-a1-routine",
@@ -470,9 +458,8 @@
       "id": "d-a1-meetup",
       "level": "A1",
       "title_en": "Making a simple plan",
-      "title_zh": "约一个见面时间",
       "register": "informal",
-      "communicative_goal_zh": "提出时间，接受或简单拒绝。",
+      "communicative_goal_en": "Suggest a time and accept it or decline it briefly.",
       "practice_tag": "Response Appropriateness",
       "vocabulary_topic_ids": [
         "v-a1-free_time",
@@ -501,9 +488,8 @@
       "id": "d-a1-symptom",
       "level": "A1",
       "title_en": "Saying what hurts",
-      "title_zh": "简单说明身体不适",
       "register": "formal",
-      "communicative_goal_zh": "在诊所直接说出哪里不舒服。",
+      "communicative_goal_en": "Say what hurts at the clinic.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a1-body_health"
@@ -531,9 +517,8 @@
       "id": "d-a2-reschedule",
       "level": "A2",
       "title_en": "Rescheduling an appointment",
-      "title_zh": "改约时间",
       "register": "formal",
-      "communicative_goal_zh": "说明时间冲突，提出另一个时间并确认。",
+      "communicative_goal_en": "Explain a scheduling conflict, suggest a new time, and confirm it.",
       "practice_tag": "Response Appropriateness",
       "vocabulary_topic_ids": [
         "v-a2-planning"
@@ -565,9 +550,8 @@
       "id": "d-a2-hotel",
       "level": "A2",
       "title_en": "Checking in at a hotel",
-      "title_zh": "酒店入住",
       "register": "formal",
-      "communicative_goal_zh": "说明已预订，询问早餐或入住安排。",
+      "communicative_goal_en": "Explain that you booked a room and ask about breakfast or checking in.",
       "practice_tag": "Question Formation",
       "vocabulary_topic_ids": [
         "v-a2-travel",
@@ -596,9 +580,8 @@
       "id": "d-a2-connection",
       "level": "A2",
       "title_en": "Handling a missed connection",
-      "title_zh": "错过换乘",
       "register": "formal",
-      "communicative_goal_zh": "说明原因并询问下一班车。",
+      "communicative_goal_en": "Explain why you missed the connection and ask about the next service.",
       "practice_tag": "Context Comprehension",
       "vocabulary_topic_ids": [
         "v-a2-travel"
@@ -627,9 +610,8 @@
       "id": "d-a2-return",
       "level": "A2",
       "title_en": "Returning a purchase",
-      "title_zh": "退换有问题的商品",
       "register": "formal",
-      "communicative_goal_zh": "说明购买时间和问题，提出退换请求。",
+      "communicative_goal_en": "Say when you bought an item, explain the problem, and ask about a return or exchange.",
       "practice_tag": "Response Appropriateness",
       "vocabulary_topic_ids": [
         "v-a2-transactions"
@@ -657,9 +639,8 @@
       "id": "d-a2-meal_needs",
       "level": "A2",
       "title_en": "Checking dietary suitability",
-      "title_zh": "询问餐点成分",
       "register": "formal",
-      "communicative_goal_zh": "说明饮食需求，并问菜里是否含某种成分。",
+      "communicative_goal_en": "State a dietary need and ask if a dish contains a particular ingredient.",
       "practice_tag": "Question Formation",
       "vocabulary_topic_ids": [
         "v-a2-meals"
@@ -687,9 +668,8 @@
       "id": "d-a2-viewing",
       "level": "A2",
       "title_en": "Arranging a flat viewing",
-      "title_zh": "预约看房",
       "register": "formal",
-      "communicative_goal_zh": "询问房屋条件并约看房时间。",
+      "communicative_goal_en": "Ask about the apartment and arrange a viewing.",
       "practice_tag": "Formal vs. Informal",
       "vocabulary_topic_ids": [
         "v-a2-housing",
@@ -718,9 +698,8 @@
       "id": "d-a2-repair",
       "level": "A2",
       "title_en": "Reporting a problem at home",
-      "title_zh": "报告家中故障",
       "register": "formal",
-      "communicative_goal_zh": "说明故障持续多久并询问维修时间。",
+      "communicative_goal_en": "Say how long a problem has lasted and ask when it can be fixed.",
       "practice_tag": "Context Comprehension",
       "vocabulary_topic_ids": [
         "v-a2-housing",
@@ -749,9 +728,8 @@
       "id": "d-a2-doctor",
       "level": "A2",
       "title_en": "Making a doctor's appointment",
-      "title_zh": "预约就诊",
       "register": "formal",
-      "communicative_goal_zh": "交代症状和持续时间，确认能否当天就诊。",
+      "communicative_goal_en": "Describe the symptom and its duration and check for a same-day appointment.",
       "practice_tag": "Response Appropriateness",
       "vocabulary_topic_ids": [
         "v-a2-wellbeing",
@@ -780,9 +758,8 @@
       "id": "d-a2-postal",
       "level": "A2",
       "title_en": "Mailing a parcel",
-      "title_zh": "邮寄包裹",
       "register": "formal",
-      "communicative_goal_zh": "说明寄件目的地，询问费用或预计时间。",
+      "communicative_goal_en": "State a parcel's destination and ask about postage or expected delivery time.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a2-public",
@@ -811,9 +788,8 @@
       "id": "d-a2-course",
       "level": "A2",
       "title_en": "Enrolling in a course",
-      "title_zh": "咨询课程报名",
       "register": "formal",
-      "communicative_goal_zh": "询问报名方式、开课时间和所需材料。",
+      "communicative_goal_en": "Ask how to register, when the course starts, and which documents to bring.",
       "practice_tag": "Question Formation",
       "vocabulary_topic_ids": [
         "v-a2-learning",
@@ -842,9 +818,8 @@
       "id": "d-a2-colleague",
       "level": "A2",
       "title_en": "Coordinating with a colleague",
-      "title_zh": "跟同事交接任务",
       "register": "informal",
-      "communicative_goal_zh": "请同事帮忙，说明理由并约定完成时间。",
+      "communicative_goal_en": "Ask a colleague for help, give a reason, and agree on a deadline.",
       "practice_tag": "Response Appropriateness",
       "vocabulary_topic_ids": [
         "v-a2-work",
@@ -874,9 +849,8 @@
       "id": "d-a2-weekend",
       "level": "A2",
       "title_en": "Talking about the weekend",
-      "title_zh": "讲述周末经历",
       "register": "informal",
-      "communicative_goal_zh": "提问并用简短过去时叙述自己的经历。",
+      "communicative_goal_en": "Ask about a weekend and briefly describe your own experiences in the past.",
       "practice_tag": "Everyday Expressions",
       "vocabulary_topic_ids": [
         "v-a2-social",
@@ -907,9 +881,8 @@
       "id": "d-a2-alternatives",
       "level": "A2",
       "title_en": "Choosing a plan together",
-      "title_zh": "讨论活动备选方案",
       "register": "informal",
-      "communicative_goal_zh": "比较两个选项，给出理由和备选方案。",
+      "communicative_goal_en": "Compare two options and give a reason and a fallback plan.",
       "practice_tag": "Context Comprehension",
       "vocabulary_topic_ids": [
         "v-a2-media",

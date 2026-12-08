@@ -106,6 +106,9 @@ class ModelWorkflowTest(unittest.TestCase):
                 {**valid, "prompt": "Foreign curriculum ID", "curr_tag": ["unknown"]},
                 {**valid, "prompt": "Reserved answer", "answers": ["next!"]},
                 {**valid, "prompt": "Wrong level", "level": "A2"},
+                {**valid, "prompt": "Invalid directions: " + chr(0x586B)},
+                {**valid, "prompt": "Invalid hint", "hint": chr(0x63D0)},
+                {**valid, "prompt": "Invalid explanation", "explanation": chr(0x89E3)},
             ]}
 
         session = PracticeSession(model=StubModel(respond))

@@ -14,10 +14,9 @@
     ],
     "target_language": "de-DE",
     "annotation_languages": [
-      "zh-Hans",
       "en"
     ],
-    "scope_zh": "规定可单独练习的 A1/A2 语法点、先修关系、建议顺序和原创示例。",
+    "scope_en": "Defines A1/A2 grammar points for individual practice, their prerequisites, recommended sequence, and original examples.",
     "coverage": {
       "grammar_points": 50,
       "grammar_points_by_level": {
@@ -34,14 +33,14 @@
           "https://coerll.utexas.edu/gg/"
         ],
         "role": "primary",
-        "actual_use": "查阅语法主题范围，包括动词、格、限定词、代词、形容词和连词",
+        "actual_use": "Survey grammar topics including verbs, case, determiners, pronouns, adjectives, and conjunctions.",
         "license_id": "CC-BY (version unspecified on resource record)",
         "license_url": null,
         "rights_evidence_urls": [
           "https://coerll.utexas.edu/coerll/oer/grimm-grammar/",
           "https://coerll.utexas.edu/coerll/materials/format/interactive/"
         ],
-        "source_permission_scope_zh": "COERLL 的资源详情页标注 CC BY，互动练习目录的对应条目标为 CC BY-NC-SA。若将来复用具体内容，须先核对对应页面或资产的许可及版本。当前仅参照语法点。",
+        "source_permission_scope_en": "The COERLL resource page lists CC BY. The interactive exercise catalog lists the corresponding entry as CC BY-NC-SA. Verify the license and version on the specific page or asset before using any material. The project uses these resources only as a reference for grammar topics.",
         "third_party_material_imported": false
       },
       {
@@ -52,13 +51,13 @@
           "https://static.dw.com/downloads/52718691/grammar-overview-nicos-weg-a1.pdf"
         ],
         "role": "supporting",
-        "actual_use": "辅助核对 A1 的入门顺序与分级",
+        "actual_use": "Cross-check introductory order and A1 placement.",
         "license_id": null,
         "license_url": null,
         "rights_evidence_urls": [
           "https://static.dw.com/downloads/52718691/grammar-overview-nicos-weg-a1.pdf"
         ],
-        "source_permission_scope_zh": "PDF 标有 © Deutsche Welle。未核实开放再发布许可。当前仅交叉核对分级，未导入讲解、例句、练习或课程序列。",
+        "source_permission_scope_en": "The PDF carries a Deutsche Welle copyright notice. An open redistribution license has yet to be verified. The project cross-checks levels without importing explanations, examples, exercises, or course sequencing.",
         "third_party_material_imported": false
       },
       {
@@ -69,13 +68,13 @@
           "https://static.dw.com/downloads/52723390/grammar-overview-nicos-weg-a2.pdf"
         ],
         "role": "supporting",
-        "actual_use": "辅助核对 A2 的格、时态、从句和常用结构",
+        "actual_use": "Cross-check A2 case, tenses, clauses, and common constructions.",
         "license_id": null,
         "license_url": null,
         "rights_evidence_urls": [
           "https://static.dw.com/downloads/52723390/grammar-overview-nicos-weg-a2.pdf"
         ],
-        "source_permission_scope_zh": "PDF 标有 © Deutsche Welle。未核实开放再发布许可。当前仅交叉核对分级，未导入讲解、例句、练习或课程序列。",
+        "source_permission_scope_en": "The PDF carries a Deutsche Welle copyright notice. An open redistribution license has yet to be verified. The project cross-checks levels without importing explanations, examples, exercises, or course sequencing.",
         "third_party_material_imported": false
       },
       {
@@ -86,28 +85,28 @@
           "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
         ],
         "role": "level_framework",
-        "actual_use": "参考 A1/A2 的交际能力范围",
+        "actual_use": "Reference for the scope of A1/A2 communicative abilities.",
         "license_id": null,
         "license_url": null,
         "rights_evidence_urls": [],
-        "source_permission_scope_zh": "当前仅将 CEFR 作为能力分级框架，未导入描述符文本。各条目等级由项目拟定。",
+        "source_permission_scope_en": "The project uses the CEFR as a proficiency framework and assigns its own levels. It does not import descriptor text.",
         "third_party_material_imported": false
       }
     ],
     "rights": {
       "third_party_use": "reference_only",
-      "content_provenance_zh": "根据公开资料参照范围。主题配额、场景设定、教学顺序和示例由本项目编写，未导入教材选编词表、原文练习、对话、媒体或数据库。",
+      "content_provenance_en": "The project uses public sources as references for scope. Its topic quotas, scenarios, teaching sequence, and examples are original. No selected textbook word lists, source exercises, dialogues, media, or databases were imported.",
       "curriculum_license": null,
-      "publication_scope_zh": "当前保存范围为用户的 Drive 项目。对外发布时可由项目所有者决定项目稿的许可证。来源许可证只对应各来源适用的素材。"
+      "publication_scope_en": "The source draft is stored in the project's Drive. The project owner can choose a license for publication. Source licenses apply only to the material covered by each source."
     },
     "project_spec_url": "https://drive.google.com/file/d/1xyDMpgg7LykQmzCvdnHY7uoO7MGSNV01/view",
-    "integration_zh": "课程条目提供选题范围、顺序和标签。条目 ID 用于跨模块引用，题库另用 v0.3 的练习数据结构。",
-    "leveling_zh": "A1/A2 为项目教学分级。主题可在两级递进，A2 默认可复用 A1 已引入的词汇和结构。"
+    "integration_en": "Curriculum entries define exercise scope, order, and tags. Entry IDs support cross-module references. The exercise bank uses the separate v0.3 exercise data structure.",
+    "leveling_en": "A1 and A2 are the project's teaching levels. Topics can progress across both levels. A2 can reuse vocabulary and structures introduced at A1."
   },
   "selection_rules": {
-    "sequence_zh": "先练句子骨架和基础词形，再练动词句框和常用搭配。A2 扩展过去时、格与介词、形容词变化和从句。",
-    "prerequisites_zh": "先修 ID 引用本文件较早出现的语法条目。A2 可引用 A1 基础。",
-    "difficulty_zh": "同一语法现象按任务复杂度递进。A1 以常用形式和固定表达为主，A2 加入组合判断和语境迁移。"
+    "sequence_en": "Start with sentence structure and basic forms, then practice verb patterns and common combinations. A2 expands to the past, case and prepositions, adjective inflection, and subordinate clauses.",
+    "prerequisites_en": "Prerequisite IDs reference grammar points listed earlier in this file. A2 points may require A1 material.",
+    "difficulty_en": "Build on the same grammar point by increasing task complexity. A1 focuses on common forms and fixed expressions. A2 requires learners to combine forms and apply them in new contexts."
   },
   "grammar_points": [
     {
@@ -115,9 +114,8 @@
       "level": "A1",
       "sequence_in_level": 1,
       "title_en": "Subject personal pronouns",
-      "title_zh": "主格人称代词",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "用 ich、du、er、sie、es、wir、ihr、sie、Sie 指明动作发出者。",
+      "objective_en": "Identify who performs an action using ich, du, er, sie, es, wir, ihr, sie, and Sie.",
       "example_de": "Mia und Tom kommen aus Bonn. Sie wohnen jetzt hier.",
       "prerequisite_ids": [],
       "source_refs": [
@@ -130,9 +128,8 @@
       "level": "A1",
       "sequence_in_level": 2,
       "title_en": "Regular present-tense endings",
-      "title_zh": "规则动词现在时",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "根据主语选择常用规则动词的现在时词尾。",
+      "objective_en": "Choose present-tense endings for common regular verbs based on the subject.",
       "example_de": "Ich wohne in Ulm. Ihr wohnt in Bonn.",
       "prerequisite_ids": [
         "g-a1-01"
@@ -147,9 +144,8 @@
       "level": "A1",
       "sequence_in_level": 3,
       "title_en": "Present tense of sein",
-      "title_zh": "sein 的现在时",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "用 sein 说明身份、来源或状态。",
+      "objective_en": "Use sein to describe identity, origin, or condition.",
       "example_de": "Wir sind heute zu Hause.",
       "prerequisite_ids": [
         "g-a1-01"
@@ -164,9 +160,8 @@
       "level": "A1",
       "sequence_in_level": 4,
       "title_en": "Present tense of haben",
-      "title_zh": "haben 的现在时",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "使用 haben 的常见变位说明所有或状态。",
+      "objective_en": "Use common forms of haben to describe possession or a state.",
       "example_de": "Du hast heute frei.",
       "prerequisite_ids": [
         "g-a1-01"
@@ -181,9 +176,8 @@
       "level": "A1",
       "sequence_in_level": 5,
       "title_en": "Verb-second main clauses",
-      "title_zh": "主句动词第二位",
       "practice_tag": "Word Order",
-      "objective_zh": "把可变位动词放在陈述主句第二个句法成分的位置。",
+      "objective_en": "Put the finite verb in the second constituent position in a declarative main clause.",
       "example_de": "Heute arbeitet Nina zu Hause.",
       "prerequisite_ids": [
         "g-a1-02"
@@ -198,9 +192,8 @@
       "level": "A1",
       "sequence_in_level": 6,
       "title_en": "Yes/no questions",
-      "title_zh": "一般疑问句",
       "practice_tag": "Question Formation",
-      "objective_zh": "用可变位动词开头询问是或否。",
+      "objective_en": "Start a yes-or-no question with the finite verb.",
       "example_de": "Hast du morgen Zeit?",
       "prerequisite_ids": [
         "g-a1-04",
@@ -216,9 +209,8 @@
       "level": "A1",
       "sequence_in_level": 7,
       "title_en": "W-questions",
-      "title_zh": "特殊疑问句",
       "practice_tag": "Question Formation",
-      "objective_zh": "用 wer、was、wo、woher、wie、wann 等引出问题。",
+      "objective_en": "Introduce questions using wer, was, wo, woher, wie, wann, and similar words.",
       "example_de": "Woher kommen Sie?",
       "prerequisite_ids": [
         "g-a1-05"
@@ -233,9 +225,8 @@
       "level": "A1",
       "sequence_in_level": 8,
       "title_en": "Noun gender and definite articles",
-      "title_zh": "名词性与定冠词",
       "practice_tag": "Noun Gender",
-      "objective_zh": "用 der、die、das 记常见名词的性，识别复数定冠词 die。",
+      "objective_en": "Learn common noun genders with der, die, or das, and recognize the plural definite article die.",
       "example_de": "Der Stift ist blau. Die Tasche ist rot. Das Buch ist neu.",
       "prerequisite_ids": [
         "g-a1-03"
@@ -250,9 +241,8 @@
       "level": "A1",
       "sequence_in_level": 9,
       "title_en": "Basic noun plurals",
-      "title_zh": "常见名词复数",
       "practice_tag": "Plural Forms",
-      "objective_zh": "按词记住复数并识别常见词尾和元音变化。",
+      "objective_en": "Learn plurals with individual nouns and recognize common endings and vowel changes.",
       "example_de": "ein Apfel, zwei Äpfel",
       "prerequisite_ids": [
         "g-a1-08"
@@ -267,9 +257,8 @@
       "level": "A1",
       "sequence_in_level": 10,
       "title_en": "Indefinite articles in the nominative",
-      "title_zh": "主格不定冠词",
       "practice_tag": "Articles",
-      "objective_zh": "用 ein 或 eine 介绍一个人或物。",
+      "objective_en": "Introduce a person or thing with ein or eine.",
       "example_de": "Das ist eine Lampe.",
       "prerequisite_ids": [
         "g-a1-03",
@@ -285,9 +274,8 @@
       "level": "A1",
       "sequence_in_level": 11,
       "title_en": "Direct objects in the accusative",
-      "title_zh": "直接宾语的宾格",
       "practice_tag": "Accusative Case",
-      "objective_zh": "用 den 和 einen 表示常见阳性名词的宾格，识别阴性、中性和复数冠词表面形式。",
+      "objective_en": "Use den and einen for common masculine accusative nouns and recognize feminine, neuter, and plural article forms.",
       "example_de": "Ich kaufe einen Stuhl.",
       "prerequisite_ids": [
         "g-a1-08",
@@ -303,9 +291,8 @@
       "level": "A1",
       "sequence_in_level": 12,
       "title_en": "Possessive determiners",
-      "title_zh": "基本物主限定词",
       "practice_tag": "Articles",
-      "objective_zh": "用 mein、dein、sein、ihr、unser、euer、Ihr 等表示所属。",
+      "objective_en": "Express possession using mein, dein, sein, ihr, unser, euer, Ihr, and related forms.",
       "example_de": "Ist das deine Tasche?",
       "prerequisite_ids": [
         "g-a1-08",
@@ -321,9 +308,8 @@
       "level": "A1",
       "sequence_in_level": 13,
       "title_en": "Negation with kein",
-      "title_zh": "kein 否定名词",
       "practice_tag": "Negation",
-      "objective_zh": "根据词性和格用 kein 否定常与不定冠词搭配的名词短语。",
+      "objective_en": "Negate a noun phrase that typically takes an indefinite article with kein, choosing the ending for gender and case.",
       "example_de": "Wir haben keinen Drucker.",
       "prerequisite_ids": [
         "g-a1-04",
@@ -339,9 +325,8 @@
       "level": "A1",
       "sequence_in_level": 14,
       "title_en": "Negation with nicht",
-      "title_zh": "基本 nicht 否定",
       "practice_tag": "Negation",
-      "objective_zh": "用 nicht 否定整句谓语或单个成分，用简单语境判断位置。",
+      "objective_en": "Use nicht to negate a predicate or one constituent and choose its position in context.",
       "example_de": "Ich arbeite heute nicht.",
       "prerequisite_ids": [
         "g-a1-05"
@@ -356,9 +341,8 @@
       "level": "A1",
       "sequence_in_level": 15,
       "title_en": "Present-tense stem changes",
-      "title_zh": "现在时常见词干变化",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "识别 du 和 er、sie、es 形式中常见的元音变化。",
+      "objective_en": "Recognize common stem vowel changes in the du and er, sie, es forms.",
       "example_de": "Du fährst mit dem Bus, und ich fahre mit dem Rad.",
       "prerequisite_ids": [
         "g-a1-02"
@@ -373,9 +357,8 @@
       "level": "A1",
       "sequence_in_level": 16,
       "title_en": "Separable verbs in main clauses",
-      "title_zh": "可分动词与句框",
       "practice_tag": "Word Order",
-      "objective_zh": "在简单陈述句和问句中将可分前缀放到句末。",
+      "objective_en": "Move a separable prefix to the end of a simple statement or question.",
       "example_de": "Am Samstag stehe ich spät auf.",
       "prerequisite_ids": [
         "g-a1-05"
@@ -390,9 +373,8 @@
       "level": "A1",
       "sequence_in_level": 17,
       "title_en": "Modal verbs in the present",
-      "title_zh": "基础情态动词与句框",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "用 können、müssen、wollen 表达能力、必要性和意愿，识别句末不定式。",
+      "objective_en": "Use können, müssen, and wollen to express ability, necessity, and intention. Recognize the final infinitive.",
       "example_de": "Ich muss morgen früh arbeiten.",
       "prerequisite_ids": [
         "g-a1-05",
@@ -408,9 +390,8 @@
       "level": "A1",
       "sequence_in_level": 18,
       "title_en": "Basic imperative",
-      "title_zh": "常用祈使句",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "辨别给熟人及正式对象的基础指令。",
+      "objective_en": "Distinguish basic commands addressed to someone familiar and to someone formally.",
       "example_de": "Warte bitte hier. Warten Sie bitte hier.",
       "prerequisite_ids": [
         "g-a1-01",
@@ -426,9 +407,8 @@
       "level": "A1",
       "sequence_in_level": 19,
       "title_en": "Basic coordinating conjunctions",
-      "title_zh": "并列连词",
       "practice_tag": "Word Order",
-      "objective_zh": "用 und、oder、aber 连接并列成分或主句。",
+      "objective_en": "Use und, oder, and aber to join coordinated elements or main clauses.",
       "example_de": "Ich lerne Deutsch, aber mein Bruder lernt Spanisch.",
       "prerequisite_ids": [
         "g-a1-05"
@@ -443,9 +423,8 @@
       "level": "A1",
       "sequence_in_level": 20,
       "title_en": "Basic time prepositions",
-      "title_zh": "时间介词 um、am、im",
       "practice_tag": "Prepositions",
-      "objective_zh": "用常见固定搭配说出几点、哪天及哪个月。",
+      "objective_en": "Use common combinations for clock times, days, and months.",
       "example_de": "Am Montag beginnt der Kurs um acht Uhr.",
       "prerequisite_ids": [
         "g-a1-05"
@@ -460,9 +439,8 @@
       "level": "A1",
       "sequence_in_level": 21,
       "title_en": "Basic place and direction phrases",
-      "title_zh": "地点、来源和去向",
       "practice_tag": "Prepositions",
-      "objective_zh": "在常见地点表达中区分 in、aus、nach、zu 等。",
+      "objective_en": "Distinguish in, aus, nach, and zu in common location and direction expressions.",
       "example_de": "Lina kommt aus Ulm und fährt nach Bonn.",
       "prerequisite_ids": [
         "g-a1-05"
@@ -477,9 +455,8 @@
       "level": "A1",
       "sequence_in_level": 22,
       "title_en": "Accusative personal pronouns",
-      "title_zh": "宾格人称代词",
       "practice_tag": "Accusative Case",
-      "objective_zh": "用 mich、dich、ihn、sie、es、uns、euch 等替代直接宾语。",
+      "objective_en": "Replace direct objects with mich, dich, ihn, sie, es, uns, euch, and related forms.",
       "example_de": "Wo ist Leo? Ich sehe ihn.",
       "prerequisite_ids": [
         "g-a1-01",
@@ -495,9 +472,8 @@
       "level": "A1",
       "sequence_in_level": 23,
       "title_en": "Transport and company with mit",
-      "title_zh": "mit 加与格入门",
       "practice_tag": "Dative Case",
-      "objective_zh": "在少量交通或同行表达中认识 dem、der、einem 等与格形式。",
+      "objective_en": "Recognize dative forms such as dem, der, and einem in common expressions with mit for transport or company.",
       "example_de": "Wir fahren mit der U-Bahn.",
       "prerequisite_ids": [
         "g-a1-08"
@@ -512,9 +488,8 @@
       "level": "A1",
       "sequence_in_level": 24,
       "title_en": "Polite requests with möchte",
-      "title_zh": "用 möchte 礼貌表达愿望",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "点餐或提出需求时使用 möchte 加名词或不定式。",
+      "objective_en": "Use möchte with a noun or infinitive to order politely or express a need.",
       "example_de": "Ich möchte ein Stück Kuchen.",
       "prerequisite_ids": [
         "g-a1-11",
@@ -530,9 +505,8 @@
       "level": "A1",
       "sequence_in_level": 25,
       "title_en": "First patterns of the Perfekt",
-      "title_zh": "完成时初步",
       "practice_tag": "Verb Tenses",
-      "objective_zh": "识别 haben 加规则过去分词的基本句框，用它表达已完成的熟悉事件。",
+      "objective_en": "Recognize haben with a regular past participle and use it to describe a familiar completed event.",
       "example_de": "Ich habe gestern lange gelernt.",
       "prerequisite_ids": [
         "g-a1-04",
@@ -549,9 +523,8 @@
       "level": "A2",
       "sequence_in_level": 1,
       "title_en": "Perfekt of strong and mixed verbs",
-      "title_zh": "强变化和混合动词的完成时",
       "practice_tag": "Verb Tenses",
-      "objective_zh": "识别常见不规则过去分词及元音变化。",
+      "objective_en": "Recognize common irregular past participles and the associated vowel changes.",
       "example_de": "Mara hat den Brief geschrieben.",
       "prerequisite_ids": [
         "g-a1-25"
@@ -566,9 +539,8 @@
       "level": "A2",
       "sequence_in_level": 2,
       "title_en": "Past participles with separable and inseparable prefixes",
-      "title_zh": "前缀动词和 -ieren 动词的分词",
       "practice_tag": "Verb Tenses",
-      "objective_zh": "区分 ge- 的位置和省略情况。",
+      "objective_en": "Determine where ge- goes and when to omit it.",
       "example_de": "Ich habe eingekauft und danach telefoniert.",
       "prerequisite_ids": [
         "g-a1-16",
@@ -584,9 +556,8 @@
       "level": "A2",
       "sequence_in_level": 3,
       "title_en": "Auxiliary sein in the Perfekt",
-      "title_zh": "完成时助动词 sein",
       "practice_tag": "Verb Tenses",
-      "objective_zh": "对常见位移、状态变化以及 bleiben 等动词选用 sein。",
+      "objective_en": "Use sein with common verbs of motion and change of state and verbs such as bleiben.",
       "example_de": "Wir sind spät angekommen.",
       "prerequisite_ids": [
         "g-a1-03",
@@ -602,9 +573,8 @@
       "level": "A2",
       "sequence_in_level": 4,
       "title_en": "Simple past of sein and haben",
-      "title_zh": "sein 和 haben 的过去时",
       "practice_tag": "Verb Tenses",
-      "objective_zh": "用 war 和 hatte 的常见形式说明过去状态和所有。",
+      "objective_en": "Use common forms of war and hatte to describe past states and possession.",
       "example_de": "Gestern war das Büro zu. Ich hatte einen Termin.",
       "prerequisite_ids": [
         "g-a1-03",
@@ -620,9 +590,8 @@
       "level": "A2",
       "sequence_in_level": 5,
       "title_en": "Simple past of modal verbs",
-      "title_zh": "常见情态动词的过去时",
       "practice_tag": "Verb Tenses",
-      "objective_zh": "用 konnte、musste、wollte 等叙述过去的能力、义务或意愿。",
+      "objective_en": "Use forms such as konnte, musste, and wollte to describe past ability, obligation, or intention.",
       "example_de": "Ich musste gestern lange arbeiten.",
       "prerequisite_ids": [
         "g-a1-17",
@@ -638,9 +607,8 @@
       "level": "A2",
       "sequence_in_level": 6,
       "title_en": "Dative articles and plural nouns",
-      "title_zh": "与格冠词与复数词尾",
       "practice_tag": "Dative Case",
-      "objective_zh": "识别 dem、der、den 以及适用时的复数词尾 -n。",
+      "objective_en": "Recognize dem, der, and den and add plural -n where appropriate.",
       "example_de": "Sie spricht mit den Kindern.",
       "prerequisite_ids": [
         "g-a1-09",
@@ -656,9 +624,8 @@
       "level": "A2",
       "sequence_in_level": 7,
       "title_en": "Dative pronouns",
-      "title_zh": "与格人称代词",
       "practice_tag": "Dative Case",
-      "objective_zh": "根据人称选用 mir、dir、ihm、ihr、uns、euch、ihnen、Ihnen。",
+      "objective_en": "Choose among mir, dir, ihm, ihr, uns, euch, ihnen, and Ihnen based on the person.",
       "example_de": "Kannst du mir helfen?",
       "prerequisite_ids": [
         "g-a1-22",
@@ -674,9 +641,8 @@
       "level": "A2",
       "sequence_in_level": 8,
       "title_en": "Verbs taking a dative object",
-      "title_zh": "要求与格宾语的常见动词",
       "practice_tag": "Dative Case",
-      "objective_zh": "用 helfen、danken、gefallen、gehören 等表达常见语义，并识别与格宾语。",
+      "objective_en": "Use helfen, danken, gefallen, and gehören to express familiar meanings and identify their dative objects.",
       "example_de": "Der Mantel gehört meiner Schwester.",
       "prerequisite_ids": [
         "g-a2-06",
@@ -692,9 +658,8 @@
       "level": "A2",
       "sequence_in_level": 9,
       "title_en": "Accusative and dative in one sentence",
-      "title_zh": "同句宾格与与格",
       "practice_tag": "Dative Case",
-      "objective_zh": "在 geben、zeigen、schicken 等句式中区分接收者和事物。",
+      "objective_en": "Distinguish recipients from the items given, shown, or sent in sentences with geben, zeigen, or schicken.",
       "example_de": "Ich schicke meiner Mutter eine Karte.",
       "prerequisite_ids": [
         "g-a1-11",
@@ -710,9 +675,8 @@
       "level": "A2",
       "sequence_in_level": 10,
       "title_en": "Prepositions requiring the dative",
-      "title_zh": "常用与格介词",
       "practice_tag": "Prepositions",
-      "objective_zh": "在日常句子中用 aus、bei、mit、nach、von、zu 等并选择正确格。",
+      "objective_en": "Use everyday prepositions such as aus, bei, mit, nach, von, and zu with the dative.",
       "example_de": "Nach dem Kurs gehe ich zu meiner Freundin.",
       "prerequisite_ids": [
         "g-a1-23",
@@ -728,9 +692,8 @@
       "level": "A2",
       "sequence_in_level": 11,
       "title_en": "Prepositions requiring the accusative",
-      "title_zh": "常用宾格介词",
       "practice_tag": "Prepositions",
-      "objective_zh": "识别 für、ohne、durch、gegen、um 及其宾格形式。",
+      "objective_en": "Recognize für, ohne, durch, gegen, and um and the accusative forms they take.",
       "example_de": "Das Geschenk ist für meinen Bruder.",
       "prerequisite_ids": [
         "g-a1-11"
@@ -745,9 +708,8 @@
       "level": "A2",
       "sequence_in_level": 12,
       "title_en": "Two-way prepositions with location",
-      "title_zh": "双向介词表达位置",
       "practice_tag": "Prepositions",
-      "objective_zh": "在 wo 语境下用双向介词与与格描述静态位置。",
+      "objective_en": "Use two-way prepositions with the dative to describe a fixed location in answers to wo.",
       "example_de": "Die Tasche liegt auf dem Stuhl.",
       "prerequisite_ids": [
         "g-a1-07",
@@ -764,9 +726,8 @@
       "level": "A2",
       "sequence_in_level": 13,
       "title_en": "Two-way prepositions with direction",
-      "title_zh": "双向介词表达去向",
       "practice_tag": "Prepositions",
-      "objective_zh": "在 wohin 语境下用双向介词与宾格表达位置变化的目标。",
+      "objective_en": "Use two-way prepositions with the accusative to describe a destination in answers to wohin.",
       "example_de": "Ich lege die Tasche auf den Stuhl.",
       "prerequisite_ids": [
         "g-a1-11",
@@ -782,9 +743,8 @@
       "level": "A2",
       "sequence_in_level": 14,
       "title_en": "Time expressions with seit, vor, bis and ab",
-      "title_zh": "起点、截止和时间距离",
       "practice_tag": "Prepositions",
-      "objective_zh": "区分 seit 表示持续至今、vor 表示过去的时间距离，及 bis、ab 的常用搭配。",
+      "objective_en": "Distinguish seit for an ongoing duration, vor for time elapsed since a past event, and common uses of bis and ab.",
       "example_de": "Ich wohne seit zwei Monaten hier.",
       "prerequisite_ids": [
         "g-a1-20",
@@ -800,9 +760,8 @@
       "level": "A2",
       "sequence_in_level": 15,
       "title_en": "Basic reflexive verbs",
-      "title_zh": "常见反身动词",
       "practice_tag": "Verb Conjugation",
-      "objective_zh": "用 sich freuen、sich treffen、sich anmelden 等的常见反身形式。",
+      "objective_en": "Use common reflexive forms of verbs such as sich freuen, sich treffen, and sich anmelden.",
       "example_de": "Ich melde mich für den Kurs an.",
       "prerequisite_ids": [
         "g-a1-16",
@@ -818,9 +777,8 @@
       "level": "A2",
       "sequence_in_level": 16,
       "title_en": "Weak masculine nouns",
-      "title_zh": "弱变化阳性名词入门",
       "practice_tag": "Accusative Case",
-      "objective_zh": "在常见阳性名词的非主格形式中识别 -n 或 -en。",
+      "objective_en": "Recognize -n or -en in non-nominative forms of common weak masculine nouns.",
       "example_de": "Ich frage den Studenten nach dem Raum.",
       "prerequisite_ids": [
         "g-a1-11",
@@ -836,9 +794,8 @@
       "level": "A2",
       "sequence_in_level": 17,
       "title_en": "Comparatives and superlatives",
-      "title_zh": "比较级和最高级",
       "practice_tag": "Word Choice",
-      "objective_zh": "用 als、so … wie 和 am …-sten 比较选择，识别常见不规则词形。",
+      "objective_en": "Compare options using als, so … wie, and am …-sten, and recognize common irregular forms.",
       "example_de": "Der Bus ist günstiger als das Taxi.",
       "prerequisite_ids": [
         "g-a1-03"
@@ -853,9 +810,8 @@
       "level": "A2",
       "sequence_in_level": 18,
       "title_en": "Adjective endings after a definite article",
-      "title_zh": "定冠词后的形容词词尾",
       "practice_tag": "Articles",
-      "objective_zh": "在常见主格、宾格和与格短语中选择常用的 -e 或 -en。",
+      "objective_en": "Choose -e or -en in common nominative, accusative, and dative phrases after a definite article.",
       "example_de": "Ich nehme den roten Schal.",
       "prerequisite_ids": [
         "g-a1-08",
@@ -872,9 +828,8 @@
       "level": "A2",
       "sequence_in_level": 19,
       "title_en": "Adjective endings after an indefinite article",
-      "title_zh": "不定冠词后的形容词词尾",
       "practice_tag": "Articles",
-      "objective_zh": "在简单主格和宾格短语中选择常用形容词词尾。",
+      "objective_en": "Choose common adjective endings after an indefinite article in simple nominative and accusative phrases.",
       "example_de": "Wir suchen eine ruhige Wohnung.",
       "prerequisite_ids": [
         "g-a1-10",
@@ -891,9 +846,8 @@
       "level": "A2",
       "sequence_in_level": 20,
       "title_en": "Causal subordinate clauses with weil",
-      "title_zh": "weil 原因从句",
       "practice_tag": "Word Order",
-      "objective_zh": "用 weil 提供理由，将可变位动词放在从句末尾。",
+      "objective_en": "Give a reason with weil and place the finite verb at the end of its clause.",
       "example_de": "Ich fahre mit dem Bus, weil mein Rad kaputt ist.",
       "prerequisite_ids": [
         "g-a1-05",
@@ -909,9 +863,8 @@
       "level": "A2",
       "sequence_in_level": 21,
       "title_en": "Complement clauses with dass",
-      "title_zh": "dass 补语从句",
       "practice_tag": "Word Order",
-      "objective_zh": "在说、想、相信等常见动词后构造基本 dass 从句。",
+      "objective_en": "Build basic dass clauses after common verbs for speaking, thinking, or believing.",
       "example_de": "Ich glaube, dass der Laden noch offen ist.",
       "prerequisite_ids": [
         "g-a2-20"
@@ -926,9 +879,8 @@
       "level": "A2",
       "sequence_in_level": 22,
       "title_en": "Conditional clauses with wenn",
-      "title_zh": "wenn 条件从句",
       "practice_tag": "Word Order",
-      "objective_zh": "用 wenn 给出简单条件，识别从句放在前面时主句的动词位置。",
+      "objective_en": "Give a simple condition with wenn and identify the position of the main-clause verb when the condition comes first.",
       "example_de": "Wenn es regnet, bleiben wir zu Hause.",
       "prerequisite_ids": [
         "g-a2-20"
@@ -943,9 +895,8 @@
       "level": "A2",
       "sequence_in_level": 23,
       "title_en": "Connecting main clauses with deshalb and trotzdem",
-      "title_zh": "deshalb、trotzdem 与动词第二位",
       "practice_tag": "Word Order",
-      "objective_zh": "用连接副词表示因果或让步，副词占第一位时保持主句动词第二位。",
+      "objective_en": "Use connecting adverbs for results and contrasts, keeping the finite verb second when the adverb comes first.",
       "example_de": "Es regnet. Trotzdem gehen wir raus.",
       "prerequisite_ids": [
         "g-a1-05",
@@ -961,9 +912,8 @@
       "level": "A2",
       "sequence_in_level": 24,
       "title_en": "Indirect questions with ob and question words",
-      "title_zh": "ob 和疑问词引导的间接疑问句",
       "practice_tag": "Question Formation",
-      "objective_zh": "把直接问句改为礼貌的间接问句，保持从句动词末位。",
+      "objective_en": "Turn direct questions into polite indirect questions, placing the finite verb last in the subordinate clause.",
       "example_de": "Wissen Sie, ob der Bus heute fährt?",
       "prerequisite_ids": [
         "g-a1-06",
@@ -980,9 +930,8 @@
       "level": "A2",
       "sequence_in_level": 25,
       "title_en": "Genitive with names",
-      "title_zh": "人名属格入门",
       "practice_tag": "Genitive Case",
-      "objective_zh": "用人名的 -s 表示所属，识别以 s 音结尾时的撇号写法。",
+      "objective_en": "Show possession with -s after a name and recognize the apostrophe used after a name that ends in an s sound.",
       "example_de": "Mias Tasche liegt hier. Das ist Max’ Buch.",
       "prerequisite_ids": [
         "g-a1-12"

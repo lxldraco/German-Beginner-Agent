@@ -2,6 +2,7 @@
 
 import asyncio
 from dataclasses import dataclass
+import unicodedata
 
 from .agent_core import COMMANDS, MODES, Exercise, normalize_practice_answer
 from .day_planner import InsufficientExercises, plan_next_day, practice_evidence, review_quota, unseen_live
@@ -21,9 +22,11 @@ curriculum targets, choosing distinct primary targets where possible, then use c
 curriculum order. Use the supplied objectives and examples as guidance and give fresh, distinct
 prompts. A1 uses familiar situations, explicit cues and short answers. A2 can add a predictable
 detail, follow-up, or linked response. Use a concise prompt, a helpful hint without the answer,
-and a short explanation. Give 1–8 distinct standard German answers, natural first, at most
-180 characters each. Use German or concise Chinese directions as needed. For Vocabulary return
-exactly one curr_tag. For Dialog and Grammar return one to three. Every tag must come from targets.
+and a short explanation. Write directions, scenarios, meaning cues, hints, and explanations in
+English. Use standard German for practice sentences, words being studied, and accepted answers.
+Keep German examples in hints and explanations embedded in English prose. Give 1–8 distinct
+answers, most natural first, at most 180 characters each. For Vocabulary return exactly one
+curr_tag. For Dialog and Grammar return one to three. Every tag must come from targets.
 Return {"exercises":[{"mode":"<requested mode>","level":"<requested level>","source":"live",
 "curr_tag":["..."],"prompt":"...","answers":["..."],"hint":"...","explanation":"..."}]}.
 Leave exercise IDs to the caller.
@@ -36,7 +39,8 @@ and check the resulting sentence. For a transformation, check the required const
 supplied words. Check standard German sentence openings, noun capitalization and formal Sie,
 Ihnen and Ihr. Allow equivalent whitespace, terminal . ! ?, umlaut keyboard spellings and ß/ss
 while preserving case. Reject clear grammar, capitalization and task errors. Return uncertain
-if the prompt or provided evidence prevents a decision. Return only
+if the prompt or provided evidence prevents a decision. Write the reason in English and quote
+German where useful. Return only
 {"verdict":"accepted|rejected|uncertain","reason":"a short specific reason"}.
 """
 
@@ -61,6 +65,10 @@ def load_curricula(root):
 def clean_text(value, limit):
     if not isinstance(value, str) or not value.strip() or len(value) > limit:
         raise ValueError("Invalid text field")
+    if any(unicodedata.name(character, "").startswith(
+            ("CJK UNIFIED IDEOGRAPH-", "CJK COMPATIBILITY IDEOGRAPH-"))
+            for character in value):
+        raise ValueError("Text must use English or German")
     return value.strip()
 
 

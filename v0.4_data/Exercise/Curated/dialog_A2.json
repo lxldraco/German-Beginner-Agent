@@ -1,1128 +1,1128 @@
 [
   {
-    "id": "dia_c921a0b246ca03f8",
+    "id": "dia_b075e2ba65a4daa6",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-reschedule"
     ],
-    "prompt": "（Sie）你原约周三上午，工作有冲突。给诊所打电话，想改到周五。 Ich muss am Mittwoch arbeiten. Könnten wir den Termin ___? (用 auf Freitag / verschieben，按顺序补全) 只填空格。",
+    "prompt": "Formal (Sie). Your appointment is on Wednesday morning, but you have to work. Call the clinic to move it to Friday. Ich muss am Mittwoch arbeiten. Könnten wir den Termin ___? Use auf Freitag / verschieben in that order. Fill in the blank.",
     "answers": [
       "auf Freitag verschieben"
     ],
-    "hint": "预约保留，只换日期。",
-    "explanation": "Einen Termin auf Freitag verschieben 明确把原预约改到周五。",
+    "hint": "Keep the appointment and change the date.",
+    "explanation": "Einen Termin auf Freitag verschieben means to move an existing appointment to Friday.",
     "source": "curated"
   },
   {
-    "id": "dia_45cdc5cb7e2f95c1",
+    "id": "dia_82047fd4fbe54089",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-reschedule"
     ],
-    "prompt": "（Sie）前台提出周四十点，但你十点有课。你想问十二点是否也行。 Um zehn habe ich Unterricht. Wäre zwölf Uhr auch ___? (填“可行的”，m 开头) 只填空格。",
+    "prompt": "Formal (Sie). Reception offers Thursday at ten, but you have class at ten. Ask whether noon would work. Um zehn habe ich Unterricht. Wäre zwölf Uhr auch ___? Use a word meaning ‘possible’ that starts with m. Fill in the blank.",
     "answers": [
       "möglich"
     ],
-    "hint": "先说明冲突，再用正式句式提出时间。",
-    "explanation": "Wäre … auch möglich? 适合礼貌询问可选时间。",
+    "hint": "Explain the conflict, then politely suggest another time.",
+    "explanation": "Wäre … auch möglich? is a polite way to ask about another time.",
     "source": "curated"
   },
   {
-    "id": "dia_26e7d1289d8a35db",
+    "id": "dia_397ed085475267a4",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-reschedule"
     ],
-    "prompt": "（Sie）修车店提出改到周一下午。你向前台确认新时间合适。 Montag um 15 Uhr ___ mir gut. (用 passen) 只填空格。",
+    "prompt": "Formal (Sie). The garage offers a new appointment on Monday afternoon. Confirm the time suits you. Montag um 15 Uhr ___ mir gut. Use passen. Fill in the blank.",
     "answers": [
       "passt"
     ],
-    "hint": "对方已经给出时间，你要明确接受。",
-    "explanation": "Ein Termin passt mir gut 表示这个安排适合自己。",
+    "hint": "The receptionist already gave you a time. Make clear you accept it.",
+    "explanation": "Ein Termin passt mir gut means an appointment works for you.",
     "source": "curated"
   },
   {
-    "id": "dia_2cf7dbf155b6922d",
+    "id": "dia_416b384f269b8a68",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-reschedule"
     ],
-    "prompt": "（Sie）机构问你为何不能到场。你要礼貌解释，你那天得照顾孩子。 Ich kann leider nicht kommen, ___ ich auf mein Kind aufpassen muss. (填原因连词) 只填空格。",
+    "prompt": "Formal (Sie). An organization asks why you cannot attend. Explain politely that you have to look after your child. Ich kann leider nicht kommen, ___ ich auf mein Kind aufpassen muss. Use a conjunction that gives a reason. Fill in the blank.",
     "answers": [
       "weil"
     ],
-    "hint": "后半句解释前半句的原因。",
-    "explanation": "Weil 引出不能到场的原因，放在从句前。",
+    "hint": "The second clause explains why you cannot attend.",
+    "explanation": "Weil introduces the subordinate clause giving your reason.",
     "source": "curated"
   },
   {
-    "id": "dia_31a3448f1976253b",
+    "id": "dia_e3cc62593f923df6",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）你在酒店前台报姓氏，说明订了双人房。 Guten Abend. Ich habe auf den Namen Weber ___. (用 ein Doppelzimmer / reservieren，补全完成时) 只填空格。",
+    "prompt": "Formal (Sie). At hotel reception, give your surname and explain you booked a double room. Guten Abend. Ich habe auf den Namen Weber ___. Use ein Doppelzimmer / reservieren in the present perfect. Fill in the blank.",
     "answers": [
       "ein Doppelzimmer reserviert"
     ],
-    "hint": "用完成时说明预订已经做过。",
-    "explanation": "Auf den Namen Weber reserviert 说明订房用的姓氏。",
+    "hint": "Use the present perfect for the reservation you already made.",
+    "explanation": "Auf den Namen Weber reserviert tells the receptionist which surname the booking is under.",
     "source": "curated"
   },
   {
-    "id": "dia_b5a66159b7e0d19d",
+    "id": "dia_5c83c4f0c1e51fa1",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）你比预计早到了，想正式问能否现在入住。 Ich bin etwas früher da. Kann ich schon ___? (填英语借词的德语动词“办理入住”) 只填空格。",
+    "prompt": "Formal (Sie). You arrived early and want to know if you can check in now. Ich bin etwas früher da. Kann ich schon ___? Use the German verb for ‘to check in’ that borrows from English. Fill in the blank.",
     "answers": [
       "einchecken"
     ],
-    "hint": "问的是能否提前完成入住手续。",
-    "explanation": "Kann ich schon einchecken? 可以在到得较早时问前台。",
+    "hint": "Ask whether you can complete check-in early.",
+    "explanation": "Kann ich schon einchecken? is a suitable question for reception when arriving early.",
     "source": "curated"
   },
   {
-    "id": "dia_1279a88a82c8d65e",
+    "id": "dia_825b89e8c755c8d6",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）你次日一早要出门，想问酒店早餐最早几点开始。 Ab wann gibt es bei Ihnen ___? (填“早餐”) 只填空格。",
+    "prompt": "Formal (Sie). You have to leave early tomorrow. Ask what time breakfast service starts. Ab wann gibt es bei Ihnen ___? Use the word for ‘breakfast.’ Fill in the blank.",
     "answers": [
       "Frühstück"
     ],
-    "hint": "用 Ab wann 询问开始提供的时间。",
-    "explanation": "Ab wann gibt es bei Ihnen Frühstück? 询问早餐从何时开始供应。",
+    "hint": "Ab wann asks from what time something is available.",
+    "explanation": "Ab wann gibt es bei Ihnen Frühstück? asks when breakfast service begins.",
     "source": "curated"
   },
   {
-    "id": "dia_ddccea0ce72ef974",
+    "id": "dia_b277453412e020a6",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）房间还没准备好。你想问前台能不能先存行李。 Kann ich mein Gepäck bis dahin hier ___? (用 lassen) 只填空格。",
+    "prompt": "Formal (Sie). Your room is not ready. Ask reception if you can leave your luggage there in the meantime. Kann ich mein Gepäck bis dahin hier ___? Use lassen. Fill in the blank.",
     "answers": [
       "lassen"
     ],
-    "hint": "你想暂时把东西留在酒店。",
-    "explanation": "Gepäck hierlassen 可以解决房间暂时还不能入住的问题。",
+    "hint": "You want the hotel to keep your bags temporarily.",
+    "explanation": "Gepäck hierlassen means to leave your luggage there until the room is ready.",
     "source": "curated"
   },
   {
-    "id": "dia_2a0e343655e2fb45",
+    "id": "dia_f3f8f53940764b42",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-connection"
     ],
-    "prompt": "（Sie）你的车晚点，向工作人员说明没赶上接驳列车。 Mein Zug hatte Verspätung. Ich habe den Anschluss ___. (用 verpassen) 只填空格。",
+    "prompt": "Formal (Sie). Your train was late. Explain to a member of staff that you missed the connection. Mein Zug hatte Verspätung. Ich habe den Anschluss ___. Use verpassen. Fill in the blank.",
     "answers": [
       "verpasst"
     ],
-    "hint": "第二句说明晚点造成的结果。",
-    "explanation": "Den Anschluss verpassen 表示没赶上下一段交通工具。",
+    "hint": "The second sentence tells them what happened because of the delay.",
+    "explanation": "Den Anschluss verpassen means to miss the next leg of your trip.",
     "source": "curated"
   },
   {
-    "id": "dia_e7558532fbe4b820",
+    "id": "dia_77e0afd0d9f0c1d2",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-connection"
     ],
-    "prompt": "（Sie）你错过了去 Ulm 的车，想问下一班什么时候发车。 Wissen Sie, wann ___? (用 der nächste Zug nach Ulm / abfahren 补全间接问句) 只填空格。",
+    "prompt": "Formal (Sie). You missed the train to Ulm. Ask when the next one leaves. Wissen Sie, wann ___? Use der nächste Zug nach Ulm / abfahren to complete the indirect question. Fill in the blank.",
     "answers": [
       "der nächste Zug nach Ulm abfährt"
     ],
-    "hint": "间接问句的变位动词在从句末尾。",
-    "explanation": "Wissen Sie, wann … abfährt? 是正式询问下一班发车时间的说法。",
+    "hint": "Put the finite verb at the end of the indirect question.",
+    "explanation": "Wissen Sie, wann … abfährt? is a polite way to ask when the next train departs.",
     "source": "curated"
   },
   {
-    "id": "dia_9fadd7f82a6225eb",
+    "id": "dia_57445050fed5db8b",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-connection"
     ],
-    "prompt": "（Sie）工作人员说下一班车在五号站台。你想再确认站台号。 Fährt der nächste Zug also von ___ fünf ab? (填 g 开头的站台轨道标识) 只填空格。",
+    "prompt": "Formal (Sie). A member of staff says the next train leaves from track five. Confirm the number. Fährt der nächste Zug also von ___ fünf ab? Use the word starting with G that identifies the track. Fill in the blank.",
     "answers": [
       "Gleis"
     ],
-    "hint": "站台显示屏上用这个名词加数字。",
-    "explanation": "Von Gleis fünf abfahren 表示从五号轨道发车。",
+    "hint": "The station display pairs this noun with a number.",
+    "explanation": "Von Gleis fünf abfahren means to depart from track five.",
     "source": "curated"
   },
   {
-    "id": "dia_0bd565461d829505",
+    "id": "dia_8e52f2ee3302b89e",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-connection"
     ],
-    "prompt": "（Sie）工作人员提供一条新路线。你想确认是否还要在 Köln 换乘。 Muss ich in Köln noch einmal ___? (填“换乘”) 只填空格。",
+    "prompt": "Formal (Sie). A member of staff suggests a new route. Ask whether you still need to change trains in Cologne. Muss ich in Köln noch einmal ___? Use the verb for changing trains. Fill in the blank.",
     "answers": [
       "umsteigen"
     ],
-    "hint": "问的是要不要再换一趟车。",
-    "explanation": "Umsteigen 指离开一趟车，换乘另一趟车。",
+    "hint": "Ask whether you have to switch services again.",
+    "explanation": "Umsteigen means to get off one service and switch to another.",
     "source": "curated"
   },
   {
-    "id": "dia_72e3336df3af77b3",
+    "id": "dia_2a580c8186192f37",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-return"
     ],
-    "prompt": "（Sie）你昨天买的水壶漏水，想请店员给你换一个。 Die Kanne ist undicht. ___? (把 kann / ich / sie / umtauschen 按疑问句语序写出) 只填空格。",
+    "prompt": "Formal (Sie). The jug you bought yesterday leaks. Ask the shop assistant for an exchange. Die Kanne ist undicht. ___? Put kann / ich / sie / umtauschen in question order. Fill in the blank.",
     "answers": [
       "Kann ich sie umtauschen?"
     ],
-    "hint": "目标是换一件商品。",
-    "explanation": "Kann ich sie umtauschen? 是说明商品有问题后提出换货的问法。",
+    "hint": "You want a replacement item.",
+    "explanation": "Kann ich sie umtauschen? asks for an exchange after describing the problem.",
     "source": "curated"
   },
   {
-    "id": "dia_9546b177bad3ed62",
+    "id": "dia_ad8def15c20dea7b",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-return"
     ],
-    "prompt": "（Sie）你在柜台说明夹克的问题是拉链坏了。 Bei dieser Jacke ist der ___ kaputt. (填“拉链”) 只填空格。",
+    "prompt": "Formal (Sie). At the counter, explain that the zipper on your jacket is broken. Bei dieser Jacke ist der ___ kaputt. Use the word for ‘zipper.’ Fill in the blank.",
     "answers": [
       "Reißverschluss"
     ],
-    "hint": "指出具体坏掉的部件。",
-    "explanation": "说明损坏的部件可以帮助店员判断如何处理。",
+    "hint": "Name the part that is broken.",
+    "explanation": "Naming the damaged part helps the shop assistant decide what to do.",
     "source": "curated"
   },
   {
-    "id": "dia_4eac4c7d2dfa2865",
+    "id": "dia_81ec84fb52d1e653",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-return"
     ],
-    "prompt": "（Sie）店员问你是否带了购物凭证。你把小票递过去。 Ja, hier ist der ___. (填“购物小票”，可用全称或简称) 只填空格。",
+    "prompt": "Formal (Sie). The shop assistant asks if you have proof of purchase. Hand over the receipt. Ja, hier ist der ___. Use the full or shortened word for a till receipt. Fill in the blank.",
     "answers": [
       "Kassenbon",
       "Bon"
     ],
-    "hint": "表示在收银台拿到的那张纸。",
-    "explanation": "Kassenbon 和 Bon 在这里都指店员可核对的购物小票。",
+    "hint": "Think of the slip you received at the checkout.",
+    "explanation": "Kassenbon and Bon both refer to the receipt the shop assistant can check.",
     "source": "curated"
   },
   {
-    "id": "dia_b4eddd5eb1bb71f4",
+    "id": "dia_bab9f54d91e3e3d6",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-return"
     ],
-    "prompt": "（Sie）你退回了有问题的商品，想请店员把钱退回原卡。 Können Sie mir den Betrag auf meine Karte ___? (e 开头，填“退还款项”) 只填空格。",
+    "prompt": "Formal (Sie). You returned a faulty item. Ask the shop assistant to refund the amount to your card. Können Sie mir den Betrag auf meine Karte ___? Use a verb starting with e that means ‘to refund.’ Fill in the blank.",
     "answers": [
       "erstatten"
     ],
-    "hint": "请对方把款项退回指定的支付渠道。",
-    "explanation": "Den Betrag auf die Karte erstatten 说明了退款方式。",
+    "hint": "Ask for the money to go back to the payment method you specified.",
+    "explanation": "Den Betrag auf die Karte erstatten specifies that the refund goes to the card.",
     "source": "curated"
   },
   {
-    "id": "dia_d18b1b8e977fd0ac",
+    "id": "dia_bdbda977865e55c9",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-meal_needs"
     ],
-    "prompt": "（Sie）你对花生过敏，正式问服务员汤里有没有花生。 Sind in der Suppe ___? (填“花生”，用复数) 只填空格。",
+    "prompt": "Formal (Sie). You are allergic to peanuts. Ask the server whether the soup contains peanuts. Sind in der Suppe ___? Use the plural noun for ‘peanuts.’ Fill in the blank.",
     "answers": [
       "Erdnüsse"
     ],
-    "hint": "需要询问一种具体过敏原。",
-    "explanation": "Sind in der Suppe …? 能直接询问一道菜的成分。",
+    "hint": "Ask about the specific allergen.",
+    "explanation": "Sind in der Suppe …? asks directly about an ingredient in the soup.",
     "source": "curated"
   },
   {
-    "id": "dia_c80b779f5c1ee1a7",
+    "id": "dia_57df400a3e181b2c",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-meal_needs"
     ],
-    "prompt": "（Sie）你不吃肉，想问服务员有没有素食菜。 Haben Sie auch ein ___ Gericht? (用 vegetarisch) 只填空格。",
+    "prompt": "Formal (Sie). You do not eat meat. Ask the server whether there is a vegetarian dish. Haben Sie auch ein ___ Gericht? Use vegetarisch. Fill in the blank.",
     "answers": [
       "vegetarisches"
     ],
-    "hint": "点菜时用形容词说明饮食需求。",
-    "explanation": "Ein vegetarisches Gericht 是询问素食选项的常用表达。",
+    "hint": "Use an adjective to describe your dietary requirement.",
+    "explanation": "Ein vegetarisches Gericht is a common expression for a vegetarian option.",
     "source": "curated"
   },
   {
-    "id": "dia_5206289523845566",
+    "id": "dia_780a0746449442b7",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-meal_needs"
     ],
-    "prompt": "（Sie）店员说奶油酱含牛奶。你想问这道菜可否不加酱。 Kann ich das Gericht auch ___ Soße bekommen? (填“不加”的介词) 只填空格。",
+    "prompt": "Formal (Sie). The server tells you the cream sauce contains milk. Ask whether you can have the dish without the sauce. Kann ich das Gericht auch ___ Soße bekommen? Use the preposition meaning ‘without.’ Fill in the blank.",
     "answers": [
       "ohne"
     ],
-    "hint": "问能否去掉一道配料。",
-    "explanation": "Ohne Soße bekommen 表示希望上菜时不加酱。",
+    "hint": "Ask for one ingredient to be left out.",
+    "explanation": "Ohne Soße bekommen means to get the dish without sauce.",
     "source": "curated"
   },
   {
-    "id": "dia_70d0a1933666885b",
+    "id": "dia_ab4fdff3c5cb9432",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-meal_needs"
     ],
-    "prompt": "（Sie）你不能吃鸡蛋，想确认蛋糕里是否有鸡蛋。 Können Sie mir sagen, ob ___? (以 im Kuchen 开头，用 Eier 和 sein 补全) 只填空格。",
+    "prompt": "Formal (Sie). You cannot eat eggs. Ask whether the cake contains any. Können Sie mir sagen, ob ___? Start with im Kuchen and use Eier and sein. Fill in the blank.",
     "answers": [
       "im Kuchen Eier sind"
     ],
-    "hint": "用 ob 询问有没有这种成分。",
-    "explanation": "Können Sie mir sagen, ob …? 是向服务员确认成分的正式问法，动词在从句末尾。",
+    "hint": "Use ob to ask whether the ingredient is present.",
+    "explanation": "Können Sie mir sagen, ob …? checks an ingredient politely. The finite verb goes last.",
     "source": "curated"
   },
   {
-    "id": "dia_198c203ef56493bf",
+    "id": "dia_0f7473f032296099",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-viewing"
     ],
-    "prompt": "（Sie）你看到租房广告，想确认标出的租金是否包含暖气费。 Sind die Heizkosten in der Miete ___? (用 enthalten) 只填空格。",
+    "prompt": "Formal (Sie). You read an apartment listing and want to know whether the advertised rent includes heating. Sind die Heizkosten in der Miete ___? Use enthalten. Fill in the blank.",
     "answers": [
       "enthalten"
     ],
-    "hint": "问的是需不需要另付一笔费用。",
-    "explanation": "In der Miete enthalten 表示该项费用已包含在租金中。",
+    "hint": "Ask whether heating costs extra.",
+    "explanation": "In der Miete enthalten means the charge is included in the rent.",
     "source": "curated"
   },
   {
-    "id": "dia_30f468a77bef6a53",
+    "id": "dia_b0a13e016d49230c",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-viewing"
     ],
-    "prompt": "（Sie）你对公寓感兴趣，正式问房东能否周五看房。 Wäre am Freitag ___ möglich? (填“看房”及其不定冠词，名词 B 开头) 只填空格。",
+    "prompt": "Formal (Sie). You are interested in an apartment. Ask the landlord whether you can view it on Friday. Wäre am Freitag ___ möglich? Use a noun for ‘viewing’ starting with B and its indefinite article. Fill in the blank.",
     "answers": [
       "eine Besichtigung"
     ],
-    "hint": "需要问的是参观房子的时段。",
-    "explanation": "Eine Besichtigung vereinbaren 表示预约现场看房。",
+    "hint": "Ask about a time for seeing the apartment in person.",
+    "explanation": "Eine Besichtigung vereinbaren means to arrange an in-person viewing.",
     "source": "curated"
   },
   {
-    "id": "dia_aae5fea8d5661aeb",
+    "id": "dia_a9c9a2376adbdd33",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-viewing"
     ],
-    "prompt": "（Sie）房东给了两个时段，你只能周四下班后去。 Könnte ich am Donnerstag nach der Arbeit ___? (用 kommen) 只填空格。",
+    "prompt": "Formal (Sie). Your landlord offers two times, but you can only make it after work on Thursday. Könnte ich am Donnerstag nach der Arbeit ___? Use kommen. Fill in the blank.",
     "answers": [
       "kommen"
     ],
-    "hint": "让房东确认那个时段能否到场。",
-    "explanation": "Könnte ich … kommen? 适合礼貌提出适合自己的看房时间。",
+    "hint": "Ask whether you can come at that time.",
+    "explanation": "Könnte ich … kommen? politely proposes a time that works for you.",
     "source": "curated"
   },
   {
-    "id": "dia_778124cd9ba56fc9",
+    "id": "dia_c03aba07ec7542a9",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-viewing"
     ],
-    "prompt": "（Sie）你要确认公寓位于哪一层。 In welchem ___ liegt die Wohnung? (填“楼层”，S 开头) 只填空格。",
+    "prompt": "Formal (Sie). Ask which floor the apartment is on. In welchem ___ liegt die Wohnung? Use a word for ‘floor’ starting with S. Fill in the blank.",
     "answers": [
       "Stock",
       "Stockwerk"
     ],
-    "hint": "说的是楼内的高度。",
-    "explanation": "Stock 和 Stockwerk 都可用于询问楼层。",
+    "hint": "Ask how high up the apartment is in the building.",
+    "explanation": "Both Stock and Stockwerk can be used to ask which floor something is on.",
     "source": "curated"
   },
   {
-    "id": "dia_71fde8fcd9f534db",
+    "id": "dia_4be55c3ed7c8bb67",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-repair"
     ],
-    "prompt": "（Sie）你联系房东，说明暖气从昨天起不工作。 Die Heizung funktioniert ___ gestern nicht mehr. (填“从……以来”) 只填空格。",
+    "prompt": "Formal (Sie). Tell your landlord the heating has not worked since yesterday. Die Heizung funktioniert ___ gestern nicht mehr. Use the preposition meaning ‘since.’ Fill in the blank.",
     "answers": [
       "seit"
     ],
-    "hint": "故障从昨天开始，一直持续到现在。",
-    "explanation": "Seit gestern 标记一个延续到现在的问题。",
+    "hint": "The problem began yesterday and is still ongoing.",
+    "explanation": "Seit gestern marks a problem that started yesterday and continues now.",
     "source": "curated"
   },
   {
-    "id": "dia_aac7c53f04670751",
+    "id": "dia_85afe41c5cba2ae3",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-repair"
     ],
-    "prompt": "（Sie）厨房水龙头坏了，你想问什么时候能有人来修。 Wissen Sie, wann jemand ___? (用 vorbeikommen / können 补全) 只填空格。",
+    "prompt": "Formal (Sie). The kitchen tap is broken. Ask when someone can come by to repair it. Wissen Sie, wann jemand ___? Use vorbeikommen / können. Fill in the blank.",
     "answers": [
       "vorbeikommen kann"
     ],
-    "hint": "你希望有人到住处看看。",
-    "explanation": "Wann jemand vorbeikommen kann 询问上门时间。",
+    "hint": "You want someone to come to your home to take a look.",
+    "explanation": "Wann jemand vorbeikommen kann asks when someone can come by.",
     "source": "curated"
   },
   {
-    "id": "dia_f8e40296231a4447",
+    "id": "dia_64088c4010ea9449",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-repair"
     ],
-    "prompt": "（Sie）房东想知道哪里漏水。你说水槽下面在滴水。 Unter der Spüle ___ es. (用 tropfen) 只填空格。",
+    "prompt": "Formal (Sie). Your landlord wants to know where the leak is. Say water is dripping under the sink. Unter der Spüle ___ es. Use tropfen. Fill in the blank.",
     "answers": [
       "tropft"
     ],
-    "hint": "描述水一滴一滴掉落。",
-    "explanation": "Es tropft 是报告滴漏的常用说法。",
+    "hint": "Describe the water falling one drop at a time.",
+    "explanation": "Es tropft is a common way to report a drip.",
     "source": "curated"
   },
   {
-    "id": "dia_176619cabdbf0017",
+    "id": "dia_2f3c87fcf9a5ceed",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-repair"
     ],
-    "prompt": "（Sie）维修人员说明早想上门。你只在十点以前有空。 Ich bin morgen nur ___ zehn Uhr zu Hause. (填“直到……为止”) 只填空格。",
+    "prompt": "Formal (Sie). The repair person wants to come tomorrow morning. You are only home until ten. Ich bin morgen nur ___ zehn Uhr zu Hause. Use the preposition meaning ‘until.’ Fill in the blank.",
     "answers": [
       "bis"
     ],
-    "hint": "说明对方最晚什么时候可以到。",
-    "explanation": "Bis zehn Uhr 表示时间范围到十点结束。",
+    "hint": "Say the latest time they can arrive.",
+    "explanation": "Bis zehn Uhr means a period ends at ten.",
     "source": "curated"
   },
   {
-    "id": "dia_eb5046edc407d851",
+    "id": "dia_d435d3fa949526bb",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-doctor"
     ],
-    "prompt": "（Sie）你有咳嗽，打电话问诊所当日有没有空位。 Haben Sie heute noch einen ___ frei? (填“预约时段”) 只填空格。",
+    "prompt": "Formal (Sie). You have a cough. Call the clinic to ask if there is an appointment available today. Haben Sie heute noch einen ___ frei? Use the word for an appointment. Fill in the blank.",
     "answers": [
       "Termin"
     ],
-    "hint": "问诊所是否还能安排看诊。",
-    "explanation": "Einen Termin frei haben 表示还有一个可预约的时段。",
+    "hint": "Ask if the clinic can still fit you in.",
+    "explanation": "Einen Termin frei haben means to have an appointment slot available.",
     "source": "curated"
   },
   {
-    "id": "dia_a0146d1bd4bdfdae",
+    "id": "dia_193852a4abf010c8",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-doctor"
     ],
-    "prompt": "（Sie）诊所问你咳嗽多久了。你说从星期一到现在。 Ich habe ___ Husten. (用 seit 和星期几补全时间短语) 只填空格。",
+    "prompt": "Formal (Sie). The clinic asks how long you have been coughing. You have had the cough since Monday. Ich habe ___ Husten. Use seit and the day of the week. Fill in the blank.",
     "answers": [
       "seit Montag"
     ],
-    "hint": "症状还在持续。",
-    "explanation": "Seit Montag 给出症状开始的时间并表明它仍在持续。",
+    "hint": "The symptom has continued to the present.",
+    "explanation": "Seit Montag gives the start of a symptom that is still present.",
     "source": "curated"
   },
   {
-    "id": "dia_73a75b9abed5f67f",
+    "id": "dia_806f599dabac3736",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-doctor"
     ],
-    "prompt": "（Sie）你约到了九点，但还要确认要不要带医保卡。 Soll ich meine ___ mitbringen? (填“医保卡”，V 开头) 只填空格。",
+    "prompt": "Formal (Sie). You have an appointment at nine. Ask whether to bring your health insurance card. Soll ich meine ___ mitbringen? Use the noun starting with V. Fill in the blank.",
     "answers": [
       "Versicherungskarte"
     ],
-    "hint": "这是用于证明自己有医疗保险的卡。",
-    "explanation": "Soll ich … mitbringen? 可以确认就诊要带的东西。",
+    "hint": "This card shows that you have health insurance.",
+    "explanation": "Soll ich … mitbringen? asks whether you need to bring something to the appointment.",
     "source": "curated"
   },
   {
-    "id": "dia_e31f30b25d862eae",
+    "id": "dia_f67faf42e43b5468",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-doctor"
     ],
-    "prompt": "（Sie）诊所只能下午安排，你想正式问能否改成明天上午。 Ginge es auch morgen ___? (填“上午”，v 开头) 只填空格。",
+    "prompt": "Formal (Sie). The clinic offers you an afternoon appointment. Ask whether tomorrow morning is possible. Ginge es auch morgen ___? Use the noun for the part of the day before noon starting with V. Fill in the blank.",
     "answers": [
       "Vormittag"
     ],
-    "hint": "你需要的是午饭之前的时段。",
-    "explanation": "Ginge es auch morgen Vormittag? 是礼貌提出备选时间的问法。",
+    "hint": "You need a time before lunch.",
+    "explanation": "Ginge es auch morgen Vormittag? is a polite way to suggest a morning appointment.",
     "source": "curated"
   },
   {
-    "id": "dia_dc9911932f255e03",
+    "id": "dia_93bfa83ac6a91627",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-postal"
     ],
-    "prompt": "（Sie）你在邮局拿着包裹，想说明寄往奥地利。 Ich möchte dieses Paket ___ Österreich schicken. (填目的地介词) 只填空格。",
+    "prompt": "Formal (Sie). At the post office, say that you want to send your parcel to Austria. Ich möchte dieses Paket ___ Österreich schicken. Use the preposition for the destination. Fill in the blank.",
     "answers": [
       "nach"
     ],
-    "hint": "Österreich 在这里不用冠词。",
-    "explanation": "Nach Österreich 表示包裹寄送的目的地。",
+    "hint": "Österreich takes no article here.",
+    "explanation": "Nach Österreich identifies the parcel's destination.",
     "source": "curated"
   },
   {
-    "id": "dia_5d53e328cc1e5006",
+    "id": "dia_bf94bbaf84452330",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-postal"
     ],
-    "prompt": "（Sie）你寄包裹到国外，问邮局一般要几天。 Wie lange ___ normalerweise? (用 der Versand / dauern 补全问句) 只填空格。",
+    "prompt": "Formal (Sie). You are sending a parcel abroad. Ask how long delivery usually takes. Wie lange ___ normalerweise? Use der Versand / dauern. Fill in the blank.",
     "answers": [
       "dauert der Versand"
     ],
-    "hint": "你问的是寄送过程需要多长时间。",
-    "explanation": "Wie lange dauert der Versand? 用于询问预计运输时间。",
+    "hint": "Ask how much time shipping takes.",
+    "explanation": "Wie lange dauert der Versand? asks about the expected shipping time.",
     "source": "curated"
   },
   {
-    "id": "dia_79116cf0704a6ae2",
+    "id": "dia_da79619fdf9b5e8f",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-postal"
     ],
-    "prompt": "（Sie）工作人员提供带追踪和不带追踪两种方式。你问哪种更便宜。 Welche Variante ist ___? (用 günstig 的比较级) 只填空格。",
+    "prompt": "Formal (Sie). A postal clerk offers tracked and untracked shipping. Ask which option is cheaper. Welche Variante ist ___? Use the comparative of günstig. Fill in the blank.",
     "answers": [
       "günstiger"
     ],
-    "hint": "比较两种寄件服务的价格。",
-    "explanation": "Welche Variante ist günstiger? 可用来比较柜台提供的两个方案。",
+    "hint": "Compare the prices of the two shipping services.",
+    "explanation": "Welche Variante ist günstiger? compares two options at the counter.",
     "source": "curated"
   },
   {
-    "id": "dia_d39ef605d18437ff",
+    "id": "dia_9d9ad7cdb9836770",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-postal"
     ],
-    "prompt": "（Sie）你想确认价格是否已包括包裹保险。 Ist die Versicherung im Preis ___? (用 enthalten) 只填空格。",
+    "prompt": "Formal (Sie). Ask whether the quoted price includes parcel insurance. Ist die Versicherung im Preis ___? Use enthalten. Fill in the blank.",
     "answers": [
       "enthalten"
     ],
-    "hint": "问的是是否需要另外付保险费用。",
-    "explanation": "Im Preis enthalten 表示费用已经计算在报价里。",
+    "hint": "Find out if there is a separate charge for insurance.",
+    "explanation": "Im Preis enthalten means the charge is already part of the quoted price.",
     "source": "curated"
   },
   {
-    "id": "dia_21b435e1c3616b7d",
+    "id": "dia_057732c9749a7e46",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-course"
     ],
-    "prompt": "（Sie）你想参加晚上的德语课程，打电话问报名方式。 Wie kann ich ___? (用 mich / für den Abendkurs / anmelden，按顺序补全) 只填空格。",
+    "prompt": "Formal (Sie). You want to take an evening German class. Call to ask how to register. Wie kann ich ___? Use mich / für den Abendkurs / anmelden in that order. Fill in the blank.",
     "answers": [
       "mich für den Abendkurs anmelden"
     ],
-    "hint": "问的是课程如何注册。",
-    "explanation": "Sich für einen Kurs anmelden 表示报名上课。",
+    "hint": "Ask how to sign up for the course.",
+    "explanation": "Sich für einen Kurs anmelden means to register for a course.",
     "source": "curated"
   },
   {
-    "id": "dia_578646704a63f354",
+    "id": "dia_6bf9c13cfec042a6",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-course"
     ],
-    "prompt": "（Sie）你知道课程周一开课，想问前台周一几点开始。 Wissen Sie, um wie viel Uhr der Kurs am Montag ___? (用 beginnen) 只填空格。",
+    "prompt": "Formal (Sie). You know the course starts on Monday. Ask reception what time it begins. Wissen Sie, um wie viel Uhr der Kurs am Montag ___? Use beginnen. Fill in the blank.",
     "answers": [
       "beginnt"
     ],
-    "hint": "把变位动词放在间接问句最后。",
-    "explanation": "Wissen Sie, um wie viel Uhr …? 可以正式询问开课时间。",
+    "hint": "Put the finite verb at the end of the indirect question.",
+    "explanation": "Wissen Sie, um wie viel Uhr …? is a polite way to ask when a course begins.",
     "source": "curated"
   },
   {
-    "id": "dia_5b3b286a0d924e3f",
+    "id": "dia_af0a022d1c1b95b4",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-course"
     ],
-    "prompt": "（Sie）你已经报名，想问上课第一天要带哪些文件。 Welche ___ soll ich am ersten Kurstag mitbringen? (填“所需文件”，U 开头) 只填空格。",
+    "prompt": "Formal (Sie). You have registered. Ask which documents to bring on the first day of class. Welche ___ soll ich am ersten Kurstag mitbringen? Use the word for required documents starting with U. Fill in the blank.",
     "answers": [
       "Unterlagen"
     ],
-    "hint": "教室用品和办事材料里，你要问的是后者。",
-    "explanation": "Welche Unterlagen …? 用来询问具体要带哪些材料。",
+    "hint": "Think of paperwork you need to bring.",
+    "explanation": "Welche Unterlagen …? asks exactly which documents are required.",
     "source": "curated"
   },
   {
-    "id": "dia_e716c8f173ce01eb",
+    "id": "dia_963188a0882f1855",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-course"
     ],
-    "prompt": "（Sie）你想报名，但担心满员。正式问课程是否还有空位。 Sind für den Kurs noch ___ frei? (用 Platz 的复数) 只填空格。",
+    "prompt": "Formal (Sie). You want to sign up, but you are worried the course is full. Sind für den Kurs noch ___ frei? Use the plural of Platz. Fill in the blank.",
     "answers": [
       "Plätze"
     ],
-    "hint": "问能否再收学员。",
-    "explanation": "Sind noch Plätze frei? 可用于询问名额是否用完。",
+    "hint": "Ask whether they can still take more students.",
+    "explanation": "Sind noch Plätze frei? asks whether places are still available.",
     "source": "curated"
   },
   {
-    "id": "dia_a53b5231d1926668",
+    "id": "dia_672f6f6bf70d7fda",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）下午四点要开会，你请熟悉的同事在三点前发报告。 Kannst du mir den Bericht ___? (填“最迟三点”的时间介词短语和 s 开头的“发送”动词) 只填空格。",
+    "prompt": "Informal (du). You have a meeting at four. Ask a colleague you know well to send the report by three. Kannst du mir den Bericht ___? Give the time phrase for ‘by three’ and a verb for ‘send’ starting with s. Fill in the blank.",
     "answers": [
       "bis drei Uhr schicken",
       "bis drei Uhr senden",
       "bis 3 Uhr schicken",
       "bis 3 Uhr senden"
     ],
-    "hint": "语气是请同事在截止时间前做一件事。",
-    "explanation": "Kannst du mir … bis drei Uhr schicken? 说明了事项和截止时间。",
+    "hint": "Ask the colleague to do something by a deadline.",
+    "explanation": "Kannst du mir … bis drei Uhr schicken? says what you need and when.",
     "source": "curated"
   },
   {
-    "id": "dia_61bfa7c0276a978b",
+    "id": "dia_05bbccb63858a2bc",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）同事请你发文件。你手头只有纸质版，先帮他扫描。 Ich habe nur die Papierfassung. Ich ___ sie dir gleich. (用 scannen) 只填空格。",
+    "prompt": "Informal (du). A colleague asks you to send a document. You only have a paper copy, so you offer to scan it. Ich habe nur die Papierfassung. Ich ___ sie dir gleich. Use scannen. Fill in the blank.",
     "answers": [
       "scanne"
     ],
-    "hint": "先把纸质版转换成电子文件。",
-    "explanation": "Ich scanne sie dir gleich 说明会马上处理，sie 指 Papierfassung。",
+    "hint": "Turn the paper copy into a digital file first.",
+    "explanation": "Ich scanne sie dir gleich says you will do it right away. Sie refers to Papierfassung.",
     "source": "curated"
   },
   {
-    "id": "dia_51b95acc01f71477",
+    "id": "dia_5a0346e24bb6150a",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）你要把客户邮件转给同事，告诉对方马上转发。 Ich leite dir die E-Mail gleich ___. (填可分前缀) 只填空格。",
+    "prompt": "Informal (du). Tell a colleague you will forward the customer's email right away. Ich leite dir die E-Mail gleich ___. Supply the separable prefix. Fill in the blank.",
     "answers": [
       "weiter"
     ],
-    "hint": "邮件已经收到，需要转给对方。",
-    "explanation": "Eine E-Mail weiterleiten 表示转发已收到的邮件。",
+    "hint": "You received the email and want to pass it on.",
+    "explanation": "Eine E-Mail weiterleiten means to forward an email you received.",
     "source": "curated"
   },
   {
-    "id": "dia_b2dde71c65ce935e",
+    "id": "dia_eea5a4ebfbfb452a",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）原定周二一起校对报告，但同事要开会。你问他周三是否方便。 Geht es bei dir auch am ___? (填周三) 只填空格。",
+    "prompt": "Informal (du). You were going to proofread a report together on Tuesday, but your colleague has a meeting. Ask whether Wednesday works. Geht es bei dir auch am ___? Write ‘Wednesday’ in German. Fill in the blank.",
     "answers": [
       "Mittwoch"
     ],
-    "hint": "星期二之后的那一天。",
-    "explanation": "Geht es bei dir auch am …? 用于非正式商量新的工作安排。",
+    "hint": "Think of the day after Tuesday.",
+    "explanation": "Geht es bei dir auch am …? informally proposes a new day.",
     "source": "curated"
   },
   {
-    "id": "dia_a34e5ce94d8d42a7",
+    "id": "dia_66af539d4d070d39",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）朋友问周末做了什么。你去了 Freiburg 看望朋友。 Ich bin nach Freiburg gefahren und habe eine Freundin ___. (用 besuchen) 只填空格。",
+    "prompt": "Informal (du). A friend asks about your weekend. You went to Freiburg to visit a friend. Ich bin nach Freiburg gefahren und habe eine Freundin ___. Use besuchen. Fill in the blank.",
     "answers": [
       "besucht"
     ],
-    "hint": "第二段说你去那里做了什么。",
-    "explanation": "Besucht 是 besuchen 的过去分词，接在 habe 后面。",
+    "hint": "Say what you went there to do.",
+    "explanation": "Besucht is the past participle of besuchen and goes with habe here.",
     "source": "curated"
   },
   {
-    "id": "dia_e10deb13c7c4c495",
+    "id": "dia_2b0b7c45bc826493",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）朋友问：„Warum bist du am Samstag zu Hause geblieben?“ 你因为下雨没出门。 Ich bin zu Hause geblieben, ___. (用 weil / es / regnen，补全完成时从句) 只填空格。",
+    "prompt": "Informal (du). A friend asks, “Warum bist du am Samstag zu Hause geblieben?” You stayed home because it rained. Ich bin zu Hause geblieben, ___. Use weil / es / regnen to form a present-perfect clause. Fill in the blank.",
     "answers": [
       "weil es geregnet hat"
     ],
-    "hint": "补充留在家的原因。",
-    "explanation": "Weil es geregnet hat 用过去时表达天气导致的结果。",
+    "hint": "Give your reason for staying home.",
+    "explanation": "Weil es geregnet hat gives a reason for staying home and describes past weather.",
     "source": "curated"
   },
   {
-    "id": "dia_bdf26ce9340ab704",
+    "id": "dia_24b4b586ed71483b",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）你周日去了新展览，问朋友是否也去过。 Hast du die neue Ausstellung auch ___? (用 sehen) 只填空格。",
+    "prompt": "Informal (du). You saw the new exhibition on Sunday. Ask whether a friend saw it too. Hast du die neue Ausstellung auch ___? Use sehen. Fill in the blank.",
     "answers": [
       "gesehen"
     ],
-    "hint": "用完成时问对方是否有过同样的经历。",
-    "explanation": "Hast du … auch gesehen? 可以引出双方共享的经历。",
+    "hint": "Use the present perfect to ask about a shared experience.",
+    "explanation": "Hast du … auch gesehen? asks whether the other person saw it too.",
     "source": "curated"
   },
   {
-    "id": "dia_5da2af042b13cb66",
+    "id": "dia_93b57734e051b4ee",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）周末去徒步，你想告诉朋友你们直到晚上才回来。 Wir sind erst am Abend ___. (用 zurückkommen) 只填空格。",
+    "prompt": "Informal (du). You went hiking over the weekend. Tell a friend you only got back in the evening. Wir sind erst am Abend ___. Use zurückkommen. Fill in the blank.",
     "answers": [
       "zurückgekommen"
     ],
-    "hint": "用分词说明已返回。",
-    "explanation": "Erst am Abend 强调到晚上才回来。",
+    "hint": "Use the participle of the verb for coming back.",
+    "explanation": "Erst am Abend emphasizes that you did not return until the evening.",
     "source": "curated"
   },
   {
-    "id": "dia_156b2f7027f54bc5",
+    "id": "dia_8d4c1b6a1c7d3c0f",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-alternatives"
     ],
-    "prompt": "（du）你和朋友商量出行。火车比大巴贵，你提议改坐大巴。 Der Zug ist teurer. Wollen wir lieber ___? (用 mit dem Bus / fahren 补全) 只填空格。",
+    "prompt": "Informal (du). You and a friend are planning a trip. The train costs more, so suggest taking the bus. Der Zug ist teurer. Wollen wir lieber ___? Use mit dem Bus / fahren. Fill in the blank.",
     "answers": [
       "mit dem Bus fahren"
     ],
-    "hint": "提出更便宜的交通方式。",
-    "explanation": "Wollen wir lieber …? 建议选择另一种方案。",
+    "hint": "Propose the cheaper way to travel.",
+    "explanation": "Wollen wir lieber …? suggests choosing a different option.",
     "source": "curated"
   },
   {
-    "id": "dia_b436f99382927c26",
+    "id": "dia_0fb8a05d4f212110",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-alternatives"
     ],
-    "prompt": "（du）你和朋友打算周日去野餐。朋友担心下雨，你提议下雨就去博物馆。 ___ es regnet, gehen wir ins Museum. (在 wenn / weil 中选) 只填空格。",
+    "prompt": "Informal (du). You are planning a Sunday picnic with a friend. Suggest going to the museum if it rains. ___ es regnet, gehen wir ins Museum. Choose wenn or weil. Fill in the blank.",
     "answers": [
       "Wenn"
     ],
-    "hint": "是否去博物馆取决于天气。",
-    "explanation": "Wenn 引出采用备选方案的条件。",
+    "hint": "The museum plan depends on the weather.",
+    "explanation": "Wenn introduces the condition for using the alternative plan.",
     "source": "curated"
   },
   {
-    "id": "dia_5964417aff53f099",
+    "id": "dia_bb62fda0d07b561d",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-reschedule"
     ],
-    "prompt": "（Sie）你原定周二下午去市政厅，但那天你要上班。请用德语正式提议把预约改到周四。",
+    "prompt": "Formal (Sie). Your town hall appointment is on Tuesday afternoon, but you have to work. Politely suggest moving the appointment to Thursday. Write one German question.",
     "answers": [
       "Könnten wir den Termin auf Donnerstag verschieben?",
       "Könnten Sie den Termin auf Donnerstag verschieben?"
     ],
-    "hint": "用 Könnten wir 或 Könnten Sie 提出新日期。",
-    "explanation": "Einen Termin auf Donnerstag verschieben 表示预约保留、日期改到周四。",
+    "hint": "Use Könnten wir or Könnten Sie to propose the new date.",
+    "explanation": "Einen Termin auf Donnerstag verschieben keeps the appointment and moves it to Thursday.",
     "source": "curated"
   },
   {
-    "id": "dia_968138611d4a11aa",
+    "id": "dia_b17303952087b63e",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）酒店退房时间是十点，你的火车下午才开。请用一个德语问句询问能否把行李寄存到下午两点。",
+    "prompt": "Formal (Sie). Hotel checkout is at ten and your train leaves in the afternoon. Write one German question asking whether you can leave your luggage there until two in the afternoon.",
     "answers": [
       "Kann ich mein Gepäck bis 14 Uhr hier lassen?",
       "Könnte ich mein Gepäck bis zwei Uhr nachmittags hier lassen?"
     ],
-    "hint": "用 bis 加时间，说明行李要留到几点。",
-    "explanation": "Das Gepäck bis 14 Uhr hier lassen 表示把行李留在这里直到下午两点。",
+    "hint": "Use bis and a clock time to show how long the luggage will stay there.",
+    "explanation": "Das Gepäck bis 14 Uhr hier lassen means to leave the luggage there until two in the afternoon.",
     "source": "curated"
   },
   {
-    "id": "dia_75b07373e85ccea4",
+    "id": "dia_1c31149780058061",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-connection"
     ],
-    "prompt": "（Sie）你错过了去 Bonn 的接驳车，问工作人员下一班是否直达。 Wissen Sie, ob ___? (用 der nächste Zug / direkt nach Bonn / fährt，排序补全) 只填空格。",
+    "prompt": "Formal (Sie). You missed your connection to Bonn. Ask a member of staff whether the next train goes directly there. Wissen Sie, ob ___? Put der nächste Zug / direkt nach Bonn / fährt in order. Fill in the blank.",
     "answers": [
       "der nächste Zug direkt nach Bonn fährt"
     ],
-    "hint": "间接问句中的可变位动词放到最后。",
-    "explanation": "Ob 引导间接一般疑问句。这里把 fährt 放在从句末尾。",
+    "hint": "Put the finite verb at the end of the indirect question.",
+    "explanation": "Ob introduces an indirect yes-or-no question. Fährt goes at the end of the clause.",
     "source": "curated"
   },
   {
-    "id": "dia_c1e632bd9d6721b9",
+    "id": "dia_36aa2c26317b0a41",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-return"
     ],
-    "prompt": "（Sie）你昨天买的台灯打不开。请用一句德语正式问店员，能否换一盏。",
+    "prompt": "Formal (Sie). The desk lamp you bought yesterday will not turn on. Write one German question politely asking the shop assistant if you can exchange it.",
     "answers": [
       "Kann ich die Lampe umtauschen?",
       "Könnte ich die Lampe umtauschen?",
       "Könnten Sie die Lampe umtauschen?"
     ],
-    "hint": "用 umtauschen 表示换货。",
-    "explanation": "Eine Lampe umtauschen 表示把这盏灯退还并换一盏。",
+    "hint": "Use umtauschen to ask for a replacement.",
+    "explanation": "Eine Lampe umtauschen means to return the lamp and get another one in exchange.",
     "source": "curated"
   },
   {
-    "id": "dia_0ebb987f924ea495",
+    "id": "dia_03e95c9fccaf6732",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-meal_needs"
     ],
-    "prompt": "（Sie）你对鸡蛋过敏。请用一句德语正式问服务员，这份酱汁里是否有鸡蛋。",
+    "prompt": "Formal (Sie). You are allergic to eggs. Write one German question politely asking the server whether the sauce contains eggs.",
     "answers": [
       "Sind in der Soße Eier?",
       "Enthält die Soße Eier?",
       "Können Sie mir sagen, ob in der Soße Eier sind?"
     ],
-    "hint": "可以从 Sind in der Soße …? 开始。",
-    "explanation": "用 Eier 询问酱汁里有没有鸡蛋。问题可以直接提出，也可以用 Können Sie mir sagen, ob …?。",
+    "hint": "You can start with Sind in der Soße …?",
+    "explanation": "Use Eier to ask about eggs in the sauce. A direct question or Können Sie mir sagen, ob …? both work.",
     "source": "curated"
   },
   {
-    "id": "dia_9f1236ddd00a931b",
+    "id": "dia_7c21b5819be93910",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-viewing"
     ],
-    "prompt": "（Sie）看到一套公寓的照片后，你想问房东周六十点能否看房。请用一个德语问句提出这个时间。",
+    "prompt": "Formal (Sie). After seeing photos of an apartment, ask the landlord if you can view it on Saturday at ten. Write one German question.",
     "answers": [
       "Könnte ich die Wohnung am Samstag um zehn Uhr besichtigen?",
       "Wäre eine Besichtigung am Samstag um zehn Uhr möglich?"
     ],
-    "hint": "用 am 说明星期几，用 um 说明几点。",
-    "explanation": "Die Wohnung besichtigen 是看房。星期与钟点前分别用 am 和 um。",
+    "hint": "Use am for the day and um for the time.",
+    "explanation": "Die Wohnung besichtigen means to view the apartment. Use am before the day and um before the clock time.",
     "source": "curated"
   },
   {
-    "id": "dia_565591e70f12b54e",
+    "id": "dia_775adb8c63227e8b",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-repair"
     ],
-    "prompt": "（Sie）你给房东打电话说家里的热水坏了。请正式问对方，明天能不能安排人来修。",
+    "prompt": "Formal (Sie). You call your landlord about a problem with the hot water. Politely ask in German if they can send someone to fix it tomorrow.",
     "answers": [
       "Könnten Sie morgen jemanden zur Reparatur schicken?",
       "Könnten Sie morgen jemanden schicken, der das Problem behebt?"
     ],
-    "hint": "用 jemanden schicken 表达“派个人来”。",
-    "explanation": "Könnten Sie …? 是正式的请求。Morgen 明确了希望上门的日期。",
+    "hint": "Use jemanden schicken to say ‘send someone.’",
+    "explanation": "Könnten Sie …? makes a formal request. Morgen specifies the day you want someone to come.",
     "source": "curated"
   },
   {
-    "id": "dia_0d03d85e9b4d2e1a",
+    "id": "dia_9b6c941e325646fa",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-doctor"
     ],
-    "prompt": "（Sie）你打电话给诊所，说你从昨天起一直头疼。 Seit gestern ___ ich Kopfschmerzen. (只填 haben 的正确形式。)",
+    "prompt": "Formal (Sie). You call the clinic to say you have had a headache since yesterday. Seit gestern ___ ich Kopfschmerzen. Use the correct form of haben. Fill in the blank.",
     "answers": [
       "habe"
     ],
-    "hint": "主语是 ich。",
-    "explanation": "Kopfschmerzen haben 表示头疼。Seit gestern 表示从昨天持续到现在。",
+    "hint": "The subject is ich.",
+    "explanation": "Kopfschmerzen haben means to have a headache. Seit gestern means it started yesterday and continues today.",
     "source": "curated"
   },
   {
-    "id": "dia_5cac1f6261996d30",
+    "id": "dia_ed57f92bc96d0f1e",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-postal"
     ],
-    "prompt": "（Sie）你要把包裹寄到法国，而且希望能查物流。请正式问店员，带追踪的寄送方式要多少钱。",
+    "prompt": "Formal (Sie). You are sending a parcel to France and want to track it. Ask the clerk politely in German how much tracked shipping costs.",
     "answers": [
       "Was kostet der Versand mit Sendungsverfolgung?",
       "Können Sie mir sagen, was der Versand mit Sendungsverfolgung kostet?"
     ],
-    "hint": "用 Sendungsverfolgung 表示物流追踪。",
-    "explanation": "Mit Sendungsverfolgung 表示可以查询包裹的运输状态。Was kostet …? 用来问费用。",
+    "hint": "Use Sendungsverfolgung for parcel tracking.",
+    "explanation": "Mit Sendungsverfolgung means ‘with tracking.’ Was kostet …? asks what the service costs.",
     "source": "curated"
   },
   {
-    "id": "dia_3f276dadac62729a",
+    "id": "dia_6818bc95fe09d3d5",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-course"
     ],
-    "prompt": "（Sie）你想报名德语课，请正式问课程办公室最迟哪一天能报名。 Wissen Sie, bis wann ___? (用 man / sich / anmelden / kann，按顺序补全) 只填空格。",
+    "prompt": "Formal (Sie). You want to enroll in a German course. Ask the course office for the registration deadline. Wissen Sie, bis wann ___? Use man / sich / anmelden / kann in that order. Fill in the blank.",
     "answers": [
       "man sich anmelden kann"
     ],
-    "hint": "这里询问报名截止时间，注意间接问句语序。",
-    "explanation": "在 bis wann 引导的间接问句中，可变位动词 kann 位于句末。",
+    "hint": "You are asking for a deadline. Watch the word order in the indirect question.",
+    "explanation": "Kann goes at the end of the indirect question introduced by bis wann.",
     "source": "curated"
   },
   {
-    "id": "dia_25dd9d8df07076ed",
+    "id": "dia_becda00de9698d7a",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）你下班前要核对文件。请直接称呼同事，用一个问句请对方在下午四点前给你发最新版。",
+    "prompt": "Informal (du). You need to check a document before leaving work. Write one informal German question asking your colleague to send you the latest version before four in the afternoon.",
     "answers": [
       "Kannst du mir die aktuelle Version vor 16 Uhr schicken?",
       "Kannst du mir die neueste Version vor vier Uhr nachmittags schicken?"
     ],
-    "hint": "用 Kannst du mir …? 加 vor 和钟点。",
-    "explanation": "Kannst du …? 用于熟悉的同事。Vor 16 Uhr 表示四点之前。",
+    "hint": "Use Kannst du mir …? with vor and the clock time.",
+    "explanation": "Kannst du …? works with a colleague you know well. Vor 16 Uhr means before four in the afternoon.",
     "source": "curated"
   },
   {
-    "id": "dia_c9f1ded2b4424104",
+    "id": "dia_67a6004ba502a1f9",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）朋友问你周日做了什么。你在家读了一本书。 Am Sonntag habe ich zu Hause ein Buch ___. (用 lesen 补全完成时) 只填空格。",
+    "prompt": "Informal (du). A friend asks what you did on Sunday. You read a book at home. Am Sonntag habe ich zu Hause ein Buch ___. Use lesen in the present perfect. Fill in the blank.",
     "answers": [
       "gelesen"
     ],
-    "hint": "这个过去分词属于强变化，以 -en 结尾。",
-    "explanation": "Lesen 的过去分词是 gelesen。这里用 haben 构成完成时。",
+    "hint": "This strong past participle ends in -en.",
+    "explanation": "The past participle of lesen is gelesen. Use haben to form the present perfect.",
     "source": "curated"
   },
   {
-    "id": "dia_50026ee645154e21",
+    "id": "dia_d026745fc4bef24e",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）朋友问周六过得如何。你和朋友一起吃了披萨。 Am Samstag habe ich mit Freunden Pizza ___. (用 essen 补全完成时) 只填空格。",
+    "prompt": "Informal (du). A friend asks how Saturday was. You ate pizza with friends. Am Samstag habe ich mit Freunden Pizza ___. Use essen in the present perfect. Fill in the blank.",
     "answers": [
       "gegessen"
     ],
-    "hint": "这是强变化分词。留意词尾，别套用规则分词的 -t。",
-    "explanation": "Essen 的过去分词是 gegessen。Ich habe Pizza gegessen 表示“我吃了披萨”。",
+    "hint": "This strong participle has a different ending from regular participles in -t.",
+    "explanation": "The past participle of essen is gegessen. Ich habe Pizza gegessen means ‘I ate pizza.’",
     "source": "curated"
   },
   {
-    "id": "dia_86f28c1a48bad15e",
+    "id": "dia_332e23d3b61028f0",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-alternatives"
     ],
-    "prompt": "（du）露天电影院比室内的便宜，但可能下雨。请先提议去露天电影院，再说如果下雨就待在家里。用一至两句德语回答。",
+    "prompt": "Informal (du). The outdoor cinema is cheaper, but it might rain. Suggest going to the outdoor cinema, then say you will stay home if it rains. Write one or two German sentences.",
     "answers": [
       "Wollen wir ins Freiluftkino gehen? Wenn es regnet, bleiben wir zu Hause.",
       "Lass uns ins Freiluftkino gehen. Wenn es regnet, bleiben wir zu Hause."
     ],
-    "hint": "用 Wollen wir …? 提议，用 Wenn … 表达替代方案。",
-    "explanation": "Wenn es regnet 表示“如果下雨”。从句在前时，主句以 bleiben wir 开始。",
+    "hint": "Use Wollen wir …? for the suggestion and Wenn … for the alternative.",
+    "explanation": "Wenn es regnet means ‘if it rains.’ When this clause comes first, the main clause starts with bleiben wir.",
     "source": "curated"
   },
   {
-    "id": "dia_21cdf38d7f9d9adb",
+    "id": "dia_4290206db751e87e",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-alternatives"
     ],
-    "prompt": "（du）朋友想开车进城，但找停车位太难。请用一个问句提议改骑自行车。",
+    "prompt": "Informal (du). A friend wants to drive into town, but parking is difficult. Write one German question suggesting that you cycle instead.",
     "answers": [
       "Wollen wir lieber mit dem Fahrrad fahren?",
       "Können wir stattdessen mit dem Fahrrad fahren?"
     ],
-    "hint": "用 lieber 或 stattdessen 引出另一种出行方式。",
-    "explanation": "Mit dem Fahrrad fahren 表示骑自行车。Lieber 可以用来提出更倾向的选择。",
+    "hint": "Use lieber or stattdessen to suggest a different way to travel.",
+    "explanation": "Mit dem Fahrrad fahren means to cycle. Lieber signals the option you would prefer.",
     "source": "curated"
   },
   {
-    "id": "dia_0417302e7dd22df7",
+    "id": "dia_149c0db667ca32e3",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-alternatives"
     ],
-    "prompt": "（du）朋友提议去贵一些的咖啡馆。你觉得公园更安静，提议去公园。 Im Park ist es ___. Wollen wir lieber dorthin gehen? (只填 ruhig 的比较级。)",
+    "prompt": "Informal (du). Your friend suggests a more expensive café. You think the park is quieter. Im Park ist es ___. Wollen wir lieber dorthin gehen? Use the comparative of ruhig. Fill in the blank.",
     "answers": [
       "ruhiger"
     ],
-    "hint": "比较两个地方的安静程度。",
-    "explanation": "Ruhiger 是 ruhig 的比较级。Lieber dorthin gehen 表达更愿意去那里。",
+    "hint": "Compare how quiet the two places are.",
+    "explanation": "Ruhiger is the comparative of ruhig. Lieber dorthin gehen expresses a preference for going there.",
     "source": "curated"
   },
   {
-    "id": "dia_61f084e45e086ecd",
+    "id": "dia_be2b783724593669",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-reschedule"
     ],
-    "prompt": "（Sie）给牙医办公室回电。工作人员提出改到下周一九点，你能去。请用一句德语确认星期几和几点。",
+    "prompt": "Formal (Sie). Call back the dentist's office. They suggest next Monday at nine, and you can make it. Confirm the day and time in one German sentence.",
     "answers": [
       "Montag um neun Uhr passt mir gut.",
       "Der Termin am Montag um neun Uhr passt mir."
     ],
-    "hint": "可以用 … passt mir gut 确认。",
-    "explanation": "确认改约时重复 Montag 和 neun Uhr，可以让对方知道你同意哪个时间。",
+    "hint": "You can use … passt mir gut to confirm the new time.",
+    "explanation": "Repeating Montag and neun Uhr lets the office know exactly which time you accepted.",
     "source": "curated"
   },
   {
-    "id": "dia_37dd39a27b80115d",
+    "id": "dia_3c34b0bc3c107882",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）你预订的是单人间，但前台把订单读成了双人间。请用一句德语礼貌说明你订的是单人间。",
+    "prompt": "Formal (Sie). You booked a single room, but reception reads out a double room. Politely explain in one German sentence that you booked a single room.",
     "answers": [
       "Entschuldigung, ich habe ein Einzelzimmer gebucht.",
       "Ich habe ein Einzelzimmer reserviert."
     ],
-    "hint": "用 Einzelzimmer 说明房型，并用完成时说明已预订。",
-    "explanation": "Ein Einzelzimmer buchen 或 reservieren 都表示预订一间单人房。",
+    "hint": "Use Einzelzimmer for the room type and the present perfect for the booking.",
+    "explanation": "Ein Einzelzimmer buchen and ein Einzelzimmer reservieren both mean to book a single room.",
     "source": "curated"
   },
   {
-    "id": "dia_37ca34498afc6ed6",
+    "id": "dia_0c0a8e9f1446c34d",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）昨天你答应发合同，但忘了。你对同事说： Entschuldige, ich habe es gestern ___. (用 vergessen 补全完成时) 只填空格。",
+    "prompt": "Informal (du). You promised to send a contract yesterday but forgot. Tell your colleague. Entschuldige, ich habe es gestern ___. Use vergessen in the present perfect. Fill in the blank.",
     "answers": [
       "vergessen"
     ],
-    "hint": "ver- 不可分，过去分词不另加 ge-。",
-    "explanation": "Vergessen 的不定式和过去分词拼写相同。Ich habe es vergessen 表示“我忘了”。",
+    "hint": "Ver- is inseparable, so the participle does not add ge-.",
+    "explanation": "Vergessen is spelled the same in the infinitive and the past participle. Ich habe es vergessen means ‘I forgot it.’",
     "source": "curated"
   },
   {
-    "id": "dia_d11b02d069bfb132",
+    "id": "dia_9379c7e751881a01",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）朋友问你周日去了哪里。你骑车去了湖边。 Am Sonntag ___ ich mit dem Fahrrad zum See gefahren. (用 sein 或 haben 补全完成时) 只填空格。",
+    "prompt": "Informal (du). A friend asks where you went on Sunday. You cycled to the lake. Am Sonntag ___ ich mit dem Fahrrad zum See gefahren. Choose sein or haben for the present perfect. Fill in the blank.",
     "answers": [
       "bin"
     ],
-    "hint": "句子说的是从一处移动到另一处。",
-    "explanation": "用 zum See gefahren 描述到达另一处的移动时，以 sein 作完成时助动词。",
+    "hint": "The sentence describes movement from one place to another.",
+    "explanation": "Use sein with zum See gefahren when describing movement to a destination.",
     "source": "curated"
   },
   {
-    "id": "dia_a07f3849edcbe9c3",
+    "id": "dia_149acd4d173b1691",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-hotel"
     ],
-    "prompt": "（Sie）你明早得在早餐开始前离开酒店。向前台问可否把早餐带走。Kann ich ___?（用 das Frühstück / mitnehmen 补全。）",
+    "prompt": "Formal (Sie). You have to leave the hotel before breakfast starts tomorrow. Ask reception if you can take breakfast with you. Kann ich ___? Use das Frühstück / mitnehmen. Fill in the blank.",
     "answers": [
       "das Frühstück mitnehmen"
     ],
-    "hint": "mitnehmen 表示把东西带走。Kann ich …? 的末尾用不定式。",
-    "explanation": "Kann ich das Frühstück mitnehmen? 是向酒店前台询问能否把早餐带走的表达。",
+    "hint": "Mitnehmen means to take something with you. Use the infinitive at the end of Kann ich …?",
+    "explanation": "Kann ich das Frühstück mitnehmen? asks whether you can take breakfast with you.",
     "source": "curated"
   },
   {
-    "id": "dia_4cf672330c5077cd",
+    "id": "dia_1118aead980f53e1",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-doctor"
     ],
-    "prompt": "（Sie）打电话给诊所：„Seit drei Tagen habe ich Husten.“ 接着问今天下午还能否来就诊。Können Sie mir sagen, ob ___?（用 ich / heute Nachmittag / noch / vorbeikommen / können 补全。）",
+    "prompt": "Formal (Sie). Call the clinic. Say, “Seit drei Tagen habe ich Husten.” Then ask if you can come in this afternoon. Können Sie mir sagen, ob ___? Use ich / heute Nachmittag / noch / vorbeikommen / können. Fill in the blank.",
     "answers": [
       "ich heute Nachmittag noch vorbeikommen kann",
       "ich noch heute Nachmittag vorbeikommen kann"
     ],
-    "hint": "用 vorbeikommen 表示过来一趟，把 kann 放在 ob 从句末尾。",
-    "explanation": "Können Sie mir sagen, ob ich heute Nachmittag noch vorbeikommen kann? 用间接问句确认当天下午是否还能就诊。",
+    "hint": "Use vorbeikommen for coming in and put kann at the end of the ob clause.",
+    "explanation": "The indirect question Können Sie mir sagen, ob ich heute Nachmittag noch vorbeikommen kann? asks whether you can still come in that afternoon.",
     "source": "curated"
   },
   {
-    "id": "dia_2a9b2e130e69e98c",
+    "id": "dia_554d38682e1bcab2",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-repair"
     ],
-    "prompt": "（Sie）你告诉物业：„Seit gestern funktioniert die Heizung nicht mehr.“ 现在你想问今天是否能派人来。Könnten Sie mir sagen, ob ___?（用 Sie / heute / jemanden / schicken / können 补全。）",
+    "prompt": "Formal (Sie). Tell the building manager, “Seit gestern funktioniert die Heizung nicht mehr.” Ask if they can send someone today. Könnten Sie mir sagen, ob ___? Use Sie / heute / jemanden / schicken / können. Fill in the blank.",
     "answers": [
       "Sie heute jemanden schicken können",
       "Sie jemanden heute schicken können"
     ],
-    "hint": "给对方的正式称谓写 Sie。ob 从句最后放能够与 Sie 搭配的动词形式。",
-    "explanation": "Könnten Sie mir sagen, ob Sie heute jemanden schicken können? 礼貌地确认物业今天能否派人。",
+    "hint": "Capitalize formal Sie and end the ob clause with the corresponding form of the modal.",
+    "explanation": "Könnten Sie mir sagen, ob Sie heute jemanden schicken können? politely checks whether someone can be sent today.",
     "source": "curated"
   },
   {
-    "id": "dia_0848250fb6e39cb1",
+    "id": "dia_7d876617c5878cca",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-colleague"
     ],
-    "prompt": "（du）你明天上午九点有医生预约。请同事明天九点替你一下。用 vertreten 写一句礼貌的德语问句。",
+    "prompt": "Informal (du). You have a doctor's appointment at nine tomorrow morning. Ask a colleague to cover for you then. Write one polite German question using vertreten.",
     "answers": [
       "Kannst du mich morgen um neun Uhr vertreten?",
       "Könntest du mich morgen um neun Uhr vertreten?",
@@ -1131,18 +1131,18 @@
       "Könntest du mich morgen um neun Uhr bitte vertreten?",
       "Kannst du mich morgen um neun Uhr bitte vertreten?"
     ],
-    "hint": "替我一下用 mich vertreten。可以用 Kannst du …? 或 Könntest du …? 提问。",
-    "explanation": "Könntest du mich morgen um neun Uhr vertreten? 向以 du 相称的同事提出礼貌请求。",
+    "hint": "Use mich vertreten for ‘cover for me.’ Start with Kannst du …? or Könntest du …?",
+    "explanation": "Könntest du mich morgen um neun Uhr vertreten? is a polite request for a colleague you address as du.",
     "source": "curated"
   },
   {
-    "id": "dia_57869596df2f8bb2",
+    "id": "dia_6f80dc3f6a46953e",
     "mode": "dialog",
     "level": "A2",
     "curr_tag": [
       "d-a2-weekend"
     ],
-    "prompt": "（du）朋友问：„Was hast du am Samstag gemacht?“ 用完成时回答：周六上午你写了一封邮件。用 schreiben 和 E-Mail，写一句完整的德语陈述句。",
+    "prompt": "Informal (du). A friend asks, “Was hast du am Samstag gemacht?” Say you wrote an email on Saturday morning. Write one complete German sentence in the present perfect using schreiben and E-Mail.",
     "answers": [
       "Am Samstagvormittag habe ich eine E-Mail geschrieben.",
       "Ich habe am Samstagvormittag eine E-Mail geschrieben.",
@@ -1151,8 +1151,8 @@
       "Am Samstag habe ich vormittags eine E-Mail geschrieben.",
       "Ich habe am Samstag vormittags eine E-Mail geschrieben."
     ],
-    "hint": "可以用 Am Samstagvormittag 开头。schreiben 的完成时用 haben 和不规则过去分词。",
-    "explanation": "Am Samstagvormittag habe ich eine E-Mail geschrieben. 时间成分可放在句首或主句中间。过去分词 geschrieben 放句末。",
+    "hint": "Start with Am Samstagvormittag. Schreiben uses haben and an irregular past participle.",
+    "explanation": "In Am Samstagvormittag habe ich eine E-Mail geschrieben, the time phrase can also go inside the main clause. Geschrieben goes last.",
     "source": "curated"
   }
 ]

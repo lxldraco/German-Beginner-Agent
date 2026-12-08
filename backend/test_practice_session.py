@@ -48,7 +48,7 @@ class PracticeSessionTest(unittest.TestCase):
         self.assertEqual([m["quantity"] for m in view["modules"].values()], [20, 20, 20])
         self.assertEqual(list(view["user"]["accuracy"].values()), [70.2, 75.4, 56.1])
         vocabulary = view["modules"]["vocabulary"]["question"]
-        self.assertEqual(vocabulary["id"], "voc_415d1e2c98d70f4d")
+        self.assertEqual(vocabulary["id"], "voc_3bc08a2a490d0574")
         self.assertFalse(vocabulary["isNew"])
         self.assertNotIn("answers", vocabulary)
         self.send("change_user", targetUserId="sam")
