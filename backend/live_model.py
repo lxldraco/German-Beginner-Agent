@@ -40,7 +40,7 @@ class LiveModel:
                 Thread(target=cls._loop.run_forever, name="gba-model-io", daemon=True).start()
         return asyncio.run_coroutine_threadsafe(coroutine, cls._loop)
 
-    async def request(self, instructions, payload, *, tokens):
+    async def request(self, instructions, payload, *, tokens, schema=None):
         if not self.enabled:
             raise ModelError(NOT_CONFIGURED)
         body = {
@@ -55,6 +55,11 @@ class LiveModel:
             "response_format": {"type": "json_object"},
             "max_completion_tokens": tokens,
         }
+        if schema is not None:
+            body["response_format"] = {
+                "type": "json_schema",
+                "json_schema": {"name": "learner_analysis", "strict": True, "schema": schema},
+            }
         # Keep short grading calls responsive. Full profiles and exercise batches
         # need more time to generate than a single verdict.
         timeout = self.timeout if self.timeout is not None else (18 if tokens <= 500 else 60)

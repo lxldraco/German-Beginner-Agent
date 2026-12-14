@@ -19,7 +19,7 @@ class StubModel:
     def __init__(self, respond):
         self.respond = respond
 
-    async def request(self, instructions, payload, *, tokens):
+    async def request(self, instructions, payload, *, tokens, schema=None):
         return self.respond(payload)
 
 
@@ -30,12 +30,13 @@ def model_analysis(payload, marker, spelling=False):
         evidence.append({"tag": "Spelling", "references": [refs["fenster"], refs["Banhof"]]})
     return {
         "weakness_evidence": evidence,
-        "persona": f"{marker}\n\n- Vocabulary: Recent written forms.\n- Dialog: Tasks completed.\n- Grammar: Mixed forms.",
+        "persona": {"overview": marker, "vocabulary": "Recent written forms.",
+                    "dialog": "Tasks completed.", "grammar": "Mixed forms."},
         "overall_status": "partly_supported",
-        "comparison": [
-            {"category": "Weakness", "claim": "Spelling", "status": "supported", "evidence": "Two spelling errors."},
-            {"category": "Persona", "claim": "Grammar", "status": "insufficient_evidence", "evidence": "Sparse sample."},
-        ],
+        "comparison": {
+            "weakness": {"claim": "Spelling", "status": "supported", "evidence": "Two spelling errors."},
+            "persona": {"claim": "Grammar", "status": "insufficient_evidence", "evidence": "Sparse sample."},
+        },
     }
 
 
