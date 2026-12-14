@@ -277,6 +277,28 @@ class ModelWorkflowTest(unittest.TestCase):
 
 
 class TransportTest(unittest.TestCase):
+    def test_quota_and_rate_limits_are_distinct_and_redacted(self):
+        for code, message in (("credit_balance_exhausted", "quota"),
+                              ("api_key_spend_limit_exceeded", "quota"),
+                              ("rate_limit_exceeded", "busy")):
+            with self.subTest(code=code):
+                def handle(request):
+                    return httpx.Response(429, json={"error": {"code": code, "message": "private"}})
+                model = LiveModel(api_key="fixture", transport=httpx.MockTransport(handle))
+                with self.assertRaisesRegex(ModelError, message) as caught:
+                    model.submit(model.request("Test", {}, tokens=350)).result(timeout=3)
+                self.assertNotIn("private", str(caught.exception))
+
+    def test_generation_timeout_and_explicit_override(self):
+        for tokens, override, expected in ((350, None, 18), (2600, None, 60),
+                                           (6500, None, 60), (2600, 3, 3)):
+            with self.subTest(tokens=tokens, override=override):
+                def handle(request):
+                    self.assertEqual(request.extensions["timeout"]["read"], expected)
+                    return httpx.Response(200, json={"choices": [{"message": {"content": "{}"}}]})
+                model = LiveModel(api_key="fixture", timeout=override, transport=httpx.MockTransport(handle))
+                self.assertEqual(model.submit(model.request("Test", {}, tokens=tokens)).result(timeout=3), {})
+
     def test_http_request_shape_and_quota_error(self):
         def handle(request):
             self.assertEqual(request.url.path, "/v1/chat/completions")

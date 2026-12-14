@@ -20,7 +20,7 @@ class LiveModel:
     _loop = None
     _lock = Lock()
 
-    def __init__(self, api_key=None, model=None, base_url=None, *, timeout=18, transport=None):
+    def __init__(self, api_key=None, model=None, base_url=None, *, timeout=None, transport=None):
         self.api_key = api_key if api_key is not None else os.getenv("OPENAI_API_KEY", "")
         self.model = model or os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
         self.base_url = (base_url or os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")).rstrip("/")
@@ -55,19 +55,34 @@ class LiveModel:
             "response_format": {"type": "json_object"},
             "max_completion_tokens": tokens,
         }
+        # Keep short grading calls responsive. Full profiles and exercise batches
+        # need more time to generate than a single verdict.
+        timeout = self.timeout if self.timeout is not None else (18 if tokens <= 500 else 60)
         try:
-            async with httpx.AsyncClient(transport=self.transport, timeout=self.timeout) as client:
+            async with httpx.AsyncClient(transport=self.transport, timeout=timeout) as client:
                 response = await asyncio.wait_for(client.post(
                     self.base_url + "/chat/completions",
                     headers={"Authorization": f"Bearer {self.api_key}"},
                     json=body,
-                ), timeout=self.timeout)
+                ), timeout=timeout)
                 response.raise_for_status()
         except (asyncio.TimeoutError, httpx.TimeoutException):
             raise ModelError("The model request timed out.") from None
         except httpx.HTTPStatusError as error:
             status = error.response.status_code
             if status == 429:
+                # Only expose fixed messages, never provider text or request data.
+                try:
+                    detail = error.response.json()["error"]
+                    code = detail.get("code") or detail.get("type")
+                except (ValueError, KeyError, TypeError, AttributeError):
+                    code = None
+                if code in ("credit_balance_exhausted", "insufficient_quota",
+                            "organization_usage_limit_exceeded", "api_key_spend_limit_exceeded",
+                            "project_spend_limit_exceeded", "organization_spend_limit_exceeded"):
+                    raise ModelError("The demo's model quota is exhausted.") from None
+                if code in ("rate_limit_exceeded", "rate_limit_error"):
+                    raise ModelError("The model is busy. Please try again in a minute.") from None
                 raise ModelError("The model rate or quota limit was reached.") from None
             if status in (401, 403):
                 raise ModelError("The model service denied access.") from None
