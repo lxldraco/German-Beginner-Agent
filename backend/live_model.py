@@ -4,6 +4,7 @@ import asyncio
 import json
 import os
 from threading import Lock, Thread
+from time import time
 
 import httpx
 
@@ -20,16 +21,18 @@ class LiveModel:
     _loop = None
     _lock = Lock()
 
-    def __init__(self, api_key=None, model=None, base_url=None, *, timeout=None, transport=None):
+    def __init__(self, api_key=None, model=None, base_url=None, *, timeout=None, transport=None, expires_at=None):
         self.api_key = api_key if api_key is not None else os.getenv("OPENAI_API_KEY", "")
         self.model = model or os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
         self.base_url = (base_url or os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")).rstrip("/")
         self.timeout = timeout
         self.transport = transport
+        self.expires_at = expires_at
 
     @property
     def enabled(self):
-        return bool(self.api_key.strip())
+        # Check every request, including queued jobs and long-lived browser sessions.
+        return bool(self.api_key.strip()) and (self.expires_at is None or time() < self.expires_at)
 
     @classmethod
     def submit(cls, coroutine):

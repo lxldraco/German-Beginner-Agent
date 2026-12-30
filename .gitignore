@@ -12,3 +12,6 @@ __pycache__/
 coverage.xml
 coverage.json
 htmlcov/
+
+# Streamlit credentials
+.streamlit/secrets.toml

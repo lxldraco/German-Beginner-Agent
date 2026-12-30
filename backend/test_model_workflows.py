@@ -6,6 +6,7 @@ from copy import deepcopy
 import json
 from threading import Event
 import unittest
+from unittest.mock import patch
 
 import httpx
 
@@ -314,6 +315,19 @@ class ModelWorkflowTest(unittest.TestCase):
 
 
 class TransportTest(unittest.TestCase):
+    def test_expiry_blocks_new_requests_in_an_existing_session(self):
+        def unexpected_request(request):
+            self.fail("An expired key must never reach the transport")
+
+        model = LiveModel(api_key="fixture", expires_at=100, transport=httpx.MockTransport(unexpected_request))
+        with patch(f"{LiveModel.__module__}.time", return_value=99) as now:
+            self.assertTrue(model.enabled)
+            for instant in (100, 101):
+                now.return_value = instant
+                self.assertFalse(model.enabled)
+                with self.assertRaisesRegex(ModelError, "unavailable"):
+                    asyncio.run(model.request("test", {}, tokens=10))
+
     def test_quota_and_rate_limits_are_distinct_and_redacted(self):
         for code, message in (("credit_balance_exhausted", "quota"),
                               ("api_key_spend_limit_exceeded", "quota"),

@@ -1,16 +1,33 @@
 # German Beginner Agent v0.4.1
 
-[![CI on full-app-v0.4.1](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml/badge.svg?branch=full-app-v0.4.1&event=push)](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml?query=branch%3Afull-app-v0.4.1)
+[![CI on main](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml?query=branch%3Amain)
 
-An adaptive German practice agent for A1–A2 vocabulary, dialog, and grammar. It turns a learner's answers into a personalized next-day plan and can compare a model-generated assessment with the learner's starting profile.
+An A1–A2 German tutor that turns today's answers into tomorrow's practice plan. Python ranks review items and checks each plan. An optional language model handles open-ended answers, targeted exercises, and learner analysis.
 
-[Live Demo](https://german-beginner-agent.streamlit.app/) · [Run locally](#run-locally) · [Test and review coverage](#test-and-review-coverage) · [CI results](#ci-results)
+[Live Demo](https://german-beginner-agent.streamlit.app/) · [CI workflow](#continuous-integration) · [Run locally](#run-locally) · [Test coverage](#test-and-review-coverage)
 
-The demo may take a moment to wake up. This branch adds reproducible tests and CI to the v0.4 learning experience.
+**Try it in a minute.** Switch from Alex to Sam in the Dev Handler to see how their progress differs. Select **Analyze User Now** to compare a starting profile with evidence from past mistakes when model access is available. The demo may take a moment to wake up.
 
 ## Runtime architecture
 
 ![German Beginner Agent v0.4 architecture](docs/german-beginner-agent-v0.4-architecture.svg)
+
+## Continuous integration
+
+![GitHub Actions workflow from push or pull request through Ruff and offline tests to a coverage artifact, with a retry loop for failures](docs/ci-workflow.svg)
+
+The [workflow](.github/workflows/ci.yml) runs without model credentials. The v0.4.1 release suite has **37 offline tests** covering planning, model responses, session isolation, and the API cutoff. [See the failure and recovery runs](#ci-results).
+
+Streamlit Community Cloud separately tracks `main` and runs [app.py](ui/streamlit/app.py). Each release keeps the same [public demo URL](https://german-beginner-agent.streamlit.app/).
+
+## Technology stack
+
+| Layer | Tools and responsibilities |
+| --- | --- |
+| Agent Core | Python 3.10+, JSON curricula and learner histories, Markdown guides, rule-based grading and scheduling |
+| Model integration | OpenAI Chat Completions (default `gpt-4.1-mini`), JSON mode, strict JSON Schema for learner analysis, HTTPX, asyncio and cancellable futures |
+| Interface | Streamlit Components v2, JavaScript, HTML, CSS, selected Framework7 styles and SVG icons |
+| Testing and delivery | unittest, pytest, HTTPX MockTransport, pytest-cov, coverage.py, Ruff, GitHub Actions and Streamlit Community Cloud |
 
 ## What I designed and delivered
 
@@ -32,7 +49,7 @@ I designed the agent workflow, learner data model, and Streamlit experience. I t
 
 ## Run locally
 
-Use the `full-app-v0.4.1` checkout for the commands below. The app targets Python 3.10+. To match CI, use Python 3.12. From the repository root on macOS or Linux, create a virtual environment and install the development dependencies, which include the app dependencies.
+The app targets Python 3.10+. To match CI, use Python 3.12. From the repository root on macOS or Linux, create a virtual environment and install the development dependencies, which include the app dependencies.
 
 ```bash
 python3.12 -m venv .venv
@@ -48,6 +65,8 @@ python -m streamlit run ui/streamlit/app.py
 ```
 
 Local grading and curated practice work without a key. To enable optional model features, set `OPENAI_API_KEY` in your environment before starting the app. The default model is `gpt-4.1-mini`. Use `OPENAI_MODEL` and `OPENAI_BASE_URL` for another OpenAI-compatible configuration.
+
+The hosted demo reads its key from Streamlit Secrets and stops starting model requests at 00:00 on February 1, 2027 (Europe/Berlin). Curated practice remains available. Local environment-only keys are independent of this demo window.
 
 ## Test and review coverage
 
@@ -77,7 +96,7 @@ python -m unittest backend.test_practice_session backend.test_day_planner backen
 
 On branch pushes and pull requests, [CI](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml) sets up Python 3.12, installs dependencies, runs Ruff and pytest, then uploads `coverage.xml`. Open a run and select **Artifacts → backend-coverage** to download the report. If the artifact has expired, rerun the coverage command above at the same commit. Deployment is separate.
 
-The [development branch run](https://github.com/lxldraco/German-Beginner-Agent/actions/runs/52767563533) passed all 36 tests. It covered **973 of 1,412 statements (68.91%)** and **239 of 462 branches (51.73%)**.
+The release suite covers **976 of 1,414 backend statements (69.02%)** and **240 of 462 branches (51.95%)**. The earlier runs below predate the API cutoff regression test.
 
 In [draft PR #1](https://github.com/lxldraco/German-Beginner-Agent/pull/1), I added one deliberate assertion failure on a temporary branch to verify that CI reports a failed check and still saves coverage. I then removed that test and confirmed the files matched the original development branch. The PR was closed without merging.
 
@@ -94,6 +113,6 @@ In [draft PR #1](https://github.com/lxldraco/German-Beginner-Agent/pull/1), I ad
 | [`v0.4_data/`](v0.4_data/) | English instructions, German practice content, curriculum, starter profiles, and rules |
 | [`ui/streamlit/`](ui/streamlit/) | Streamlit entry point and practice interface |
 
-`full-app-v0.4.1` contains the engineering update. The runtime diagram shows the v0.4 application on `main`. Historical snapshots are available under `archive/`.
+The runtime diagram shows the v0.4 learning architecture retained in v0.4.1. The CI diagram shows the checks added in this release.
 
 The UI uses selected MIT-licensed Framework7 9.4.0 styles. See the [license](ui/streamlit/frontend/vendor/LICENSE).

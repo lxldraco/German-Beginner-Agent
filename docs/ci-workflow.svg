@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="480" viewBox="0 0 1360 480" role="img" aria-labelledby="title description">
+  <title id="title">Continuous integration for German Beginner Agent</title>
+  <desc id="description">Pushes and pull requests trigger an Ubuntu job. After Python setup and dependency checks, Ruff runs before offline pytest. A test failure still triggers the coverage upload. Fixes are pushed for another run. Streamlit deployment is separate.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#607894"/></marker>
+    <marker id="back" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#995D27"/></marker>
+  </defs>
+  <rect width="1360" height="480" fill="#F4F7FB"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#16263B">
+    <text x="50" y="61" font-size="36" font-weight="700">Continuous integration</text>
+    <text x="1310" y="58" font-size="22" text-anchor="end" fill="#496078">GitHub Actions  /  Ubuntu  /  Python 3.12</text>
+    <path d="M50 86H1310" stroke="#C7D5E4" stroke-width="2"/>
+    <g fill="#FFF" stroke="#BACCE0" stroke-width="2">
+      <rect x="50" y="120" width="258" height="134" rx="14"/>
+      <rect x="358" y="120" width="295" height="134" rx="14"/>
+      <rect x="703" y="120" width="245" height="134" rx="14"/>
+      <rect x="998" y="120" width="312" height="134" rx="14"/>
+    </g>
+    <g stroke="#607894" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M309 187h44"/><path d="M654 187h44"/><path d="M949 187h44"/><path d="M1154 255v58"/>
+    </g>
+    <g font-size="24" font-weight="700" fill="#1554AA">
+      <text x="72" y="161">01   Trigger</text><text x="380" y="161">02   Set up</text>
+      <text x="725" y="161">03   Lint</text><text x="1020" y="161">04   Test offline</text>
+    </g>
+    <g font-size="21">
+      <text x="72" y="199">Branch push or</text><text x="72" y="229">pull request</text>
+      <text x="380" y="199">Check out code</text><text x="380" y="229">Install + pip check</text>
+      <text x="725" y="199">Ruff checks</text><text x="725" y="229">Python in core + UI</text>
+      <text x="1020" y="199">pytest + pytest-cov</text><text x="1020" y="229">Mock LLM and HTTP</text>
+    </g>
+    <path d="M826 255v46H180v-42" stroke="#995D27" stroke-width="3" fill="none" marker-end="url(#back)"/>
+    <path d="M1050 255v46H826" stroke="#995D27" stroke-width="3" fill="none"/>
+    <rect x="50" y="321" width="603" height="115" rx="14" fill="#FFF5E7" stroke="#DDBB90" stroke-width="2"/>
+    <rect x="703" y="321" width="607" height="115" rx="14" fill="#E4F6F2" stroke="#80BEB3" stroke-width="2"/>
+    <text x="73" y="365" fill="#884814" font-size="24" font-weight="700">Failed check → fix and push again</text>
+    <text x="73" y="406" font-size="20">A lint failure stops the job before pytest runs.</text>
+    <text x="726" y="365" fill="#116760" font-size="24" font-weight="700">Upload coverage.xml after tests</text>
+    <text x="726" y="406" font-size="20">Keep the report even when an assertion fails.</text>
+  </g>
+</svg>
