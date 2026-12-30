@@ -1,12 +1,14 @@
-# German Beginner Agent v0.4
+# German Beginner Agent v0.4.1
+
+[![CI on full-app-v0.4.1](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml/badge.svg?branch=full-app-v0.4.1&event=push)](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml?query=branch%3Afull-app-v0.4.1)
 
 An adaptive German practice agent for A1–A2 vocabulary, dialog, and grammar. It turns a learner's answers into a personalized next-day plan and can compare a model-generated assessment with the learner's starting profile.
 
-[Try the Streamlit demo](https://german-beginner-agent.streamlit.app/) · [Direct v0.4 deployment](https://german-beginner-agent-v04.streamlit.app/)
+[Live Demo](https://german-beginner-agent.streamlit.app/) · [Run locally](#run-locally) · [Test and review coverage](#test-and-review-coverage) · [CI results](#ci-results)
 
-The app may take a moment to wake up. Thanks for your patience.
+The demo may take a moment to wake up. This branch adds reproducible tests and CI to the v0.4 learning experience.
 
-## Architecture
+## Runtime architecture
 
 ![German Beginner Agent v0.4 architecture](docs/german-beginner-agent-v0.4-architecture.svg)
 
@@ -30,18 +32,59 @@ I designed the agent workflow, learner data model, and Streamlit experience. I t
 
 ## Run locally
 
-Use Python 3.10 or later from the `main` checkout.
+Use the `full-app-v0.4.1` checkout for the commands below. The app targets Python 3.10+. To match CI, use Python 3.12. From the repository root on macOS or Linux, create a virtual environment and install the development dependencies, which include the app dependencies.
 
 ```bash
-python -m pip install -r ui/streamlit/requirements.txt
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-dev.txt
+python -m pip check
+```
+
+For a demo-only installation, use `python -m pip install -r ui/streamlit/requirements.txt` in the virtual environment. Start the app with the following command and press Ctrl+C to stop it.
+
+```bash
 python -m streamlit run ui/streamlit/app.py
 ```
 
-Set `OPENAI_API_KEY` to enable the optional model features. The default is `gpt-4.1-mini`. Use `OPENAI_MODEL` and `OPENAI_BASE_URL` for another OpenAI-compatible configuration. The public demo supports local grading and curated practice without a key.
+Local grading and curated practice work without a key. To enable optional model features, set `OPENAI_API_KEY` in your environment before starting the app. The default model is `gpt-4.1-mini`. Use `OPENAI_MODEL` and `OPENAI_BASE_URL` for another OpenAI-compatible configuration.
+
+## Test and review coverage
+
+With the development environment active, run the same checks as [GitHub Actions](.github/workflows/ci.yml). Tests use a stub model and HTTPX mock transports. They need no API key or external model service.
 
 ```bash
+python -m ruff check backend ui/streamlit
+python -m pytest backend --cov=backend --cov-branch --cov-report=term-missing --cov-report=xml:coverage.xml
+```
+
+Ruff checks Python files in both directories. The test command prints missed lines and branches and writes `coverage.xml` at the repository root. Coverage includes all 10 backend modules, even those the tests do not import. It excludes test files and the UI. CI enforces lint and test results, with no minimum coverage percentage. Browser interactions and live model quality require separate checks.
+
+**A regression worth trying.** What happens if a learner clicks **Next Day** twice and the model returns unusable exercises? The [recovery test](backend/test_model_workflows.py) asks for 24 new items when Sam has only 10 eligible vocabulary items left. It checks that both clicks share one job, the failed request preserves Day 7 progress, and a review-only retry advances to Day 8 exactly once.
+
+```bash
+python -m pytest -q backend/test_model_workflows.py -k failed_generation_preserves_progress
+```
+
+Pytest collects the existing `unittest.TestCase` methods using the [importlib configuration](pyproject.toml). To inspect the test list or run the same suite with the standard library, use these commands.
+
+```bash
+python -m pytest --collect-only -q backend
 python -m unittest backend.test_practice_session backend.test_day_planner backend.test_model_workflows
 ```
+
+## CI results
+
+On branch pushes and pull requests, [CI](https://github.com/lxldraco/German-Beginner-Agent/actions/workflows/ci.yml) sets up Python 3.12, installs dependencies, runs Ruff and pytest, then uploads `coverage.xml`. Open a run and select **Artifacts → backend-coverage** to download the report. If the artifact has expired, rerun the coverage command above at the same commit. Deployment is separate.
+
+The [development branch run](https://github.com/lxldraco/German-Beginner-Agent/actions/runs/52767563533) passed all 36 tests. It covered **973 of 1,412 statements (68.91%)** and **239 of 462 branches (51.73%)**.
+
+In [draft PR #1](https://github.com/lxldraco/German-Beginner-Agent/pull/1), I added one deliberate assertion failure on a temporary branch to verify that CI reports a failed check and still saves coverage. I then removed that test and confirmed the files matched the original development branch. The PR was closed without merging.
+
+| Validation step | Push | Pull request | Test result |
+| --- | --- | --- | --- |
+| Add the temporary assertion | [Run #2](https://github.com/lxldraco/German-Beginner-Agent/actions/runs/52769294789) | [Run #3](https://github.com/lxldraco/German-Beginner-Agent/actions/runs/52769307284) | 1 intentional failure, 36 passed |
+| Restore the original suite | [Run #4](https://github.com/lxldraco/German-Beginner-Agent/actions/runs/52785694228) | [Run #5](https://github.com/lxldraco/German-Beginner-Agent/actions/runs/52785700254) | 36 passed |
 
 ## Repository guide
 
@@ -51,6 +94,6 @@ python -m unittest backend.test_practice_session backend.test_day_planner backen
 | [`v0.4_data/`](v0.4_data/) | English instructions, German practice content, curriculum, starter profiles, and rules |
 | [`ui/streamlit/`](ui/streamlit/) | Streamlit entry point and practice interface |
 
-`main` is the active v0.4 branch. Historical snapshots are available under `archive/`. The `full-app-v0.3` and `full-app-v0.4` branch names also serve as sources for existing Streamlit deployments.
+`full-app-v0.4.1` contains the engineering update. The runtime diagram shows the v0.4 application on `main`. Historical snapshots are available under `archive/`.
 
 The UI uses selected MIT-licensed Framework7 9.4.0 styles. See the [license](ui/streamlit/frontend/vendor/LICENSE).
