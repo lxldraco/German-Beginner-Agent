@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Python 3.12 checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python --version
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+
+      - name: Run Ruff
+        run: python -m ruff check backend ui/streamlit
+
+      - name: Run offline tests with branch coverage
+        id: tests
+        env:
+          OPENAI_API_KEY: ""
+        run: >-
+          python -m pytest backend --cov=backend --cov-branch
+          --cov-report=term-missing --cov-report=xml:coverage.xml
+
+      - name: Upload coverage report
+        if: ${{ !cancelled() && steps.tests.outcome != 'skipped' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: backend-coverage
+          path: coverage.xml
+          if-no-files-found: error
