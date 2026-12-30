@@ -38,7 +38,7 @@ class PracticeSessionTest(unittest.TestCase):
         rules = ExerciseIdRules(path)
         for example in load_json(path)["examples"]:
             self.assertEqual(rules.exercise_id(example["mode"], example["input"]), example["id"])
-        self.assertEqual(len(load_curated(DATA_ROOT)), 387)
+        self.assertEqual(len(load_curated(DATA_ROOT)), 388)
 
     def test_initial_plans_and_cumulative_accuracy(self):
         view = self.session.view()
@@ -59,9 +59,21 @@ class PracticeSessionTest(unittest.TestCase):
         self.assertEqual(list(view["user"]["accuracy"].values()), [89.2, 87.3, 77.5])
         self.assertTrue(view["modules"]["dialogue"]["question"]["isNew"])
 
+    def test_sam_christmas_dialog_accepts_both_references_locally(self):
+        answers = ["Leider muss ich arbeiten.", "Ich kann nicht, ich muss arbeiten."]
+        for answer in answers:
+            with self.subTest(answer=answer):
+                self.session = PracticeSession()
+                self.send("change_user", targetUserId="sam")
+                question = self.session.question("dialogue")
+                self.assertIn("Kommst du zur Weihnachtsfeier?", question.prompt)
+                self.assertEqual(list(question.answers), answers)
+                self.send("check_answer", "dialogue", answer=answer)
+                self.assertTrue(self.session.view()["modules"]["dialogue"]["feedback"]["correct"])
+
     def test_answers_and_skips_update_live_progress_once(self):
         self.send("change_user", targetUserId="sam")
-        event = self.send("check_answer", "dialogue", answer="  bis!  ")
+        event = self.send("check_answer", "dialogue", answer="  Leider muss ich arbeiten!  ")
         self.session.receive(event)
         self.send("check_answer", "dialogue", answer="already graded")
         self.send("skip_question", "grammar")
@@ -69,7 +81,7 @@ class PracticeSessionTest(unittest.TestCase):
         view = self.session.view()
         feedback = view["modules"]["dialogue"]["feedback"]
         self.assertTrue(feedback["correct"])
-        self.assertEqual(feedback["answer"], "  bis!  ")
+        self.assertEqual(feedback["answer"], "  Leider muss ich arbeiten!  ")
         self.assertIsNone(view["modules"]["grammar"]["feedback"])
         self.send("next_question", "dialogue")
         self.assertIsNone(self.session.view()["modules"]["dialogue"]["question"])
@@ -140,7 +152,7 @@ class PracticeSessionTest(unittest.TestCase):
         self.send("change_user", targetUserId="sam")
         answer = "  etwas anderes "
         self.send("check_answer", "dialogue", answer=answer)
-        self.send("check_answer", "dialogue", answer="bis")
+        self.send("check_answer", "dialogue", answer="Ich kann nicht, ich muss arbeiten.")
         self.assert_progress([20, 19, 19])
         module = self.session.view()["modules"]["dialogue"]
         self.assertEqual(module["pendingAnswer"], answer)

@@ -1154,5 +1154,21 @@
     "hint": "Start with Am Samstagvormittag. Schreiben uses haben and an irregular past participle.",
     "explanation": "In Am Samstagvormittag habe ich eine E-Mail geschrieben, the time phrase can also go inside the main clause. Geschrieben goes last.",
     "source": "curated"
+  },
+  {
+    "id": "dia_c18f5852dd38b06d",
+    "mode": "dialog",
+    "level": "A2",
+    "curr_tag": [
+      "d-a2-alternatives"
+    ],
+    "prompt": "Informal (du). Your friend invites you to a Christmas party. Decline because you have to work. „Kommst du zur Weihnachtsfeier?“",
+    "answers": [
+      "Leider muss ich arbeiten.",
+      "Ich kann nicht, ich muss arbeiten."
+    ],
+    "hint": "Say why you cannot come. You can use müssen.",
+    "explanation": "Leider softens the refusal. With muss, the infinitive arbeiten goes at the end.",
+    "source": "curated"
   }
 ]

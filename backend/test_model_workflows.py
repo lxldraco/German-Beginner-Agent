@@ -141,23 +141,23 @@ class ModelWorkflowTest(unittest.TestCase):
             attempts.append(payload["learner_answer"])
             if len(attempts) == 1:
                 raise ModelError("The model request timed out.")
-            return {"verdict": "accepted", "reason": "The answer gives the same time limit."}
+            return {"verdict": "accepted", "reason": "The answer explains the work conflict."}
 
         session = PracticeSession(model=StubModel(respond))
         self.send(session, "change_user", targetUserId="sam")
         question = session.question("dialogue")
         self.send(session, "show_hint", "dialogue")
-        self.send(session, "check_answer", "dialogue", answer="  bis um  ")
+        self.send(session, "check_answer", "dialogue", answer="  Ich habe leider Spätschicht.  ")
         self.finish_job(session, session.learner.dialog_job.future)
         self.assertIn("timed out", session.view()["model"]["dialogError"])
         self.assertEqual(session.view()["modules"]["dialogue"]["completed"], 19)
         self.send(session, "retry_dialog", "dialogue", answer="changed by client")
         self.finish_job(session, session.learner.dialog_job.future)
         self.send(session, "poll_model")
-        self.assertEqual(attempts, ["  bis um  ", "  bis um  "])
+        self.assertEqual(attempts, ["  Ich habe leider Spätschicht.  ", "  Ich habe leider Spätschicht.  "])
         result = session.view()["modules"]["dialogue"]["feedback"]
         self.assertTrue(result["correct"])
-        self.assertIn("same time limit", result["reason"])
+        self.assertIn("work conflict", result["reason"])
         record = session.learner.agent.day["records"][question.id]
         self.assertEqual(len(record["attempts"]), 1)
         self.assertTrue(record["hint_check"])
@@ -176,7 +176,7 @@ class ModelWorkflowTest(unittest.TestCase):
         session = PracticeSession(model=model)
         self.send(session, "change_user", targetUserId="sam")
         question = session.question("dialogue")
-        self.send(session, "check_answer", "dialogue", answer="bis um")
+        self.send(session, "check_answer", "dialogue", answer="Ich habe leider Spätschicht.")
         old_request = session.learner.dialog_job
         model.enabled = False
         self.send(session, "next_day")
@@ -216,7 +216,7 @@ class ModelWorkflowTest(unittest.TestCase):
         model = ControlledModel()
         session = PracticeSession(model=model)
         self.send(session, "change_user", targetUserId="sam")
-        self.send(session, "check_answer", "dialogue", answer="bis um")
+        self.send(session, "check_answer", "dialogue", answer="Ich habe leider Spätschicht.")
         previous_job = session.learner.dialog_job
         model.enabled = False
         self.send(session, "confirm_settings", quantity=24, newRatio=100)
@@ -224,7 +224,7 @@ class ModelWorkflowTest(unittest.TestCase):
         self.assertTrue(previous_job.future.cancelled())
         self.assertEqual(session.view()["day"], 7)
         self.assertEqual(session.view()["model"]["dialogError"], "")
-        self.assertEqual(session.view()["modules"]["dialogue"]["pendingAnswer"], "bis um")
+        self.assertEqual(session.view()["modules"]["dialogue"]["pendingAnswer"], "Ich habe leider Spätschicht.")
         model.enabled = True
         self.send(session, "retry_dialog", "dialogue")
         self.assertIsNot(session.learner.dialog_job, previous_job)
