@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["backend"]
+# Preserve relative imports in the backend namespace package.
+addopts = "--import-mode=importlib"

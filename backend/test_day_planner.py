@@ -5,7 +5,7 @@ import unittest
 
 from .agent_core import Exercise, MODES, empty_day
 from .day_planner import plan_next_day, practice_evidence, review_priority
-from .settings import TestSettings
+from .settings import TestSettings as PlannerSettings
 
 
 def record(status):
@@ -67,7 +67,7 @@ class DayPlannerTest(unittest.TestCase):
                     "", (), "", "", exercise_id, mode, curr_tag=("topic",)
                 )
 
-        settings = TestSettings(5, old_new_ratio={"old": 1, "new": 1})
+        settings = PlannerSettings(5, old_new_ratio={"old": 1, "new": 1})
         mapping = {"curriculum": {"topic": []}, "exercises": {}}
         draft = plan_next_day([], current, exercises, "A1", [], mapping, settings,
                               shuffle_slots=Random(4).shuffle)
