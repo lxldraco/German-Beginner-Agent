@@ -15,8 +15,6 @@ REPO_ROOT = ROOT.parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from backend.practice_session import PracticeSession
-
 FRONTEND = ROOT / "frontend"
 KEY = "german_practice"
 SESSION = "practice_session"
@@ -25,6 +23,8 @@ st.set_page_config(page_title="German Beginner Agent", layout="wide")
 
 theme = json.loads((ROOT / "theme.json").read_text(encoding="utf-8"))
 if SESSION not in st.session_state:
+    from backend.practice_session import PracticeSession
+
     st.session_state[SESSION] = PracticeSession(os.getenv("GBA_TEST_SETTINGS"))
 icons = {
     file.stem: "data:image/svg+xml;base64," + base64.b64encode(file.read_bytes()).decode()

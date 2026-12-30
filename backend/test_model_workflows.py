@@ -319,7 +319,7 @@ class TransportTest(unittest.TestCase):
                               ("api_key_spend_limit_exceeded", "quota"),
                               ("rate_limit_exceeded", "busy")):
             with self.subTest(code=code):
-                def handle(request):
+                def handle(request, code=code):
                     return httpx.Response(429, json={"error": {"code": code, "message": "private"}})
                 model = LiveModel(api_key="fixture", transport=httpx.MockTransport(handle))
                 with self.assertRaisesRegex(ModelError, message) as caught:
@@ -330,7 +330,7 @@ class TransportTest(unittest.TestCase):
         for tokens, override, expected in ((350, None, 18), (2600, None, 60),
                                            (6500, None, 60), (2600, 3, 3)):
             with self.subTest(tokens=tokens, override=override):
-                def handle(request):
+                def handle(request, expected=expected):
                     self.assertEqual(request.extensions["timeout"]["read"], expected)
                     return httpx.Response(200, json={"choices": [{"message": {"content": "{}"}}]})
                 model = LiveModel(api_key="fixture", timeout=override, transport=httpx.MockTransport(handle))

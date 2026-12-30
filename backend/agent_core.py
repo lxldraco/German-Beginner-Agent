@@ -1,7 +1,6 @@
 """v0.3: keep the v0.2 exercise/learner/tool loop; add persistent adaptive days."""
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
-from collections import Counter
 from copy import deepcopy
 import hashlib
 import os

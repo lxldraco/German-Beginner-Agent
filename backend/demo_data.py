@@ -12,7 +12,7 @@ from .storage import new_profile
 
 DATA_ROOT = Path(__file__).resolve().parents[1] / "v0.4_data"
 LEARNERS = ("Alex", "Sam")
-MODULES = dict(zip(MODES, ("vcb", "dlg", "grm")))
+MODULES = dict(zip(MODES, ("vcb", "dlg", "grm"), strict=True))
 DATA_MODES = {"vocabulary": "vocabulary", "dialog": "dialogue", "grammar": "grammar"}
 
 
