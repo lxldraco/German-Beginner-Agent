@@ -2,3 +2,12 @@
 testpaths = ["backend"]
 # Preserve relative imports in the backend namespace package.
 addopts = "--import-mode=importlib"
+
+[tool.coverage.run]
+source = ["backend"]
+branch = true
+omit = ["backend/test_*.py"]
+
+[tool.coverage.report]
+include_namespace_packages = true
+show_missing = true

@@ -2,6 +2,7 @@
 
 import asyncio
 from concurrent.futures import Future
+from copy import deepcopy
 import json
 from threading import Event
 import unittest
@@ -133,6 +134,41 @@ class ModelWorkflowTest(unittest.TestCase):
                              payload["uncovered"])
         self.send(session, "change_user", targetUserId="sam")
         self.assertTrue(all(q.source == "curated" for q in session.learner.agent.bank.items.values()))
+
+    def test_failed_generation_preserves_progress_and_allows_one_day_retry(self):
+        session = PracticeSession(model=StubModel(lambda payload: {"exercises": None}))
+        self.send(session, "change_user", targetUserId="sam")
+        self.send(session, "check_answer", "grammar", answer="Bussen")
+        self.assertTrue(session.view()["modules"]["grammar"]["feedback"]["correct"])
+        agent = session.learner.agent
+        before = deepcopy(agent.learning)
+        modules = session.view()["modules"]
+
+        # Sam has fewer than 24 unseen vocabulary items for the offline fallback.
+        self.send(session, "confirm_settings", quantity=24, newRatio=100)
+        self.send(session, "next_day")
+        job = session.learner.day_job
+        self.send(session, "next_day")
+        self.assertIs(session.learner.day_job, job)
+        self.finish_job(session, job.future)
+
+        failed = session.view()
+        self.assertFalse(failed["model"]["dayRunning"])
+        self.assertIn("invalid response", failed["model"]["dayNotice"])
+        self.assertIn("Vocabulary", failed["model"]["dayNotice"])
+        self.assertEqual(agent.learning, before)
+        self.assertEqual(failed["modules"], modules)
+
+        # A review-only retry needs no generated items.
+        self.send(session, "confirm_settings", quantity=4, newRatio=0)
+        self.send(session, "next_day")
+        self.finish_job(session, session.learner.day_job.future)
+        retried = session.view()
+        self.assertEqual(retried["day"], 8)
+        self.assertEqual(len(agent.learning["history"]), len(before["history"]) + 1)
+        self.assertEqual(retried["model"]["dayNotice"], "")
+        for module in retried["modules"].values():
+            self.assertEqual((module["quantity"], module["review"]), (4, 100))
 
     def test_dialog_timeout_then_retry_checks_same_answer_and_records_one_result(self):
         attempts = []
